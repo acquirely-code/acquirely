@@ -485,27 +485,6 @@ const markup = `
     <div class="lg-tiers">
       ${tiers.map(tier).join("\n")}
     </div>
-
-    <div class="lg-allin reveal">
-      <div>
-        <span class="lg-allin-tag">Go all-in · Growth Engine</span>
-        <h3>6 months for the price of 5</h3>
-        <p>Most buying decisions run on monthly and quarterly cycles. Six months spans a full one: months 1–2 we fix the leaks and find winning angles, months 3–6 the pipeline compounds. Founding rate locked, priority onboarding, and the Qualified-Lead Floor from day one.</p>
-      </div>
-      <div class="lg-allin-price">
-        <p><s>₹6,00,000</s> <b>₹5,00,000</b> <small>+ GST</small></p>
-        <span>One month free · rate-locked</span>
-        <a class="btn" ${CTA}>Go All-In ${ARROW}</a>
-      </div>
-    </div>
-
-    <div class="lg-floor">
-      <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
-      <div>
-        <h3>The Qualified-Lead Floor <em>Growth Engine &amp; above</em></h3>
-        <p>We agree a monthly number of qualified leads or meetings with you upfront, in writing. If the first 90 days don't clear it, we work free until they do. You carry the ad spend; we carry the risk on our fee. No lock-in after.</p>
-      </div>
-    </div>
   </div>
 </section>
 
