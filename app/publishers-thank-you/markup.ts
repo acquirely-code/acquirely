@@ -24,7 +24,7 @@ const markup = `
     <div class="vid">
       <div class="vid-bar">Watch the Immersion highlights</div>
       <a class="vid-screen" href="https://www.youtube.com/watch?v=5zMJaC-6vKU" target="_blank" rel="noopener" aria-label="Watch Propel Curriculum Immersion conference highlights on YouTube (opens in a new tab)">
-        <img src="/publishers/img/propel-immersion-highlights-poster.jpg" alt="" aria-hidden="true">
+        <img src="/publishers/img/propel-immersion-highlights-poster.jpg" alt="Propel Immersion conference highlights" aria-hidden="true">
         <span class="vid-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg></span>
       </a>
     </div>
@@ -102,7 +102,7 @@ const markup = `
     <div class="tst">
       <figure><img src="/ecommerce/img/26-whatsapp-testimonial-from-karthik-recomm.jpg" alt="WhatsApp testimonial from Karthik recommending Kunal and the Acquirely team" loading="lazy"><figcaption><span>Karthik · founder, Old School Station</span>"Consistent results at scale. Highly recommend."</figcaption></figure>
       <figure><img src="/ecommerce/img/23-whatsapp-creste-team-says-dussehra-kits.jpg" alt="WhatsApp: Creste team says Dussehra kits almost sold out, asks to pause ads" loading="lazy"><figcaption><span>Creste Kids</span>Sold out before Dussehra. The client asked us to pause.</figcaption></figure>
-      <figure><img src="/ecommerce/img/34-whatsapp-payal-patoola-testimonial.jpg" alt="WhatsApp from Payal at Patoola: fewer cancellations, more prepaid orders, higher AOV and stable ROAS after a month with Acquirely" loading="lazy"><figcaption><span>Payal · Patoola</span>"Really encouraging results in just one month."</figcaption></figure>
+      <figure><img src="/ecommerce/img/34-whatsapp-payal-patoola-testimonial.jpg" alt="WhatsApp from Payal at Patoola on results after a month with Acquirely" loading="lazy"><figcaption><span>Payal · Patoola</span>"Really encouraging results in just one month."</figcaption></figure>
     </div>
   </div>
 </section>

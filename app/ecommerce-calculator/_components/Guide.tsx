@@ -53,7 +53,7 @@ export function Guide() {
 
         <h2 id="guide-title" className="sr-only">Ecommerce calculator guide</h2>
 
-        <Figure name="cover" alt="Ecommerce profit breakdown from the calculator: ₹11,61,725 delivered revenue minus ads, product, shipping, RTO and fees leaves ₹3,52,931 net profit" caption="What a store really keeps: the ecommerce calculator's example month, cost by cost." />
+        <Figure name="cover" alt="Ecommerce profit breakdown: ₹11.6 lakh delivered revenue, ₹3.5 lakh net profit" caption="What a store really keeps: the ecommerce calculator's example month, cost by cost." />
 
         <p className="lead">Read this before you raise your ad budget, because a store can show a strong ROAS in Meta Ads and still lose money once shipping, RTO and fees are paid.</p>
 
@@ -136,7 +136,7 @@ Net profit = delivered revenue
         <h3>Revenue is not profit</h3>
         <p>Revenue tells you how much money moved through your store. Profit is what you keep.</p>
         <p>A store doing ₹10 lakh a month in delivered revenue can easily keep less than ₹1 lakh once ads, shipping and returns are paid. Net margin (net profit ÷ delivered revenue) shows whether growth is worth it.</p>
-        <Figure name="revenue-breakdown" alt="Stacked bar of where ₹11.6 lakh delivered revenue goes: ads 30.1%, product 26.7%, shipping 6.9%, fulfilment 2.6%, RTO 1.5%, fees 1.8%, net profit 30.4%" caption="Ads and product cost take more than half of delivered revenue in the example." />
+        <Figure name="revenue-breakdown" alt="Where ₹11.6 lakh of delivered ecommerce revenue goes, by cost" caption="Ads and product cost take more than half of delivered revenue in the example." />
 
         <h2 id="profit-margin">Ecommerce Profit Margin: Gross vs Net</h2>
         <p>The main difference between <strong>gross margin and net margin</strong> is which costs you subtract. Gross margin only removes product cost. Net margin removes every cost, including ads, shipping, RTO, fees and fixed costs.</p>
@@ -162,12 +162,12 @@ Net margin   = net profit ÷ delivered revenue × 100`}</p>
         <h2 id="rto">How RTO Impacts COD Profitability</h2>
         <p>RTO (return to origin) happens when a COD customer refuses the parcel or can&apos;t be reached. By then you have already paid for the ad click, the product pick, the packing and the outbound shipping.</p>
         <p>Then you pay again for the parcel to come back, and you collect nothing. That&apos;s why delivery rate matters so much for COD sellers: a lower rate cuts revenue and adds costs at the same time.</p>
-        <Figure name="rto-cost" alt="One RTO order costs ₹540: ₹350 ad cost, ₹80 forward shipping, ₹30 fulfilment and ₹80 return shipping, with ₹0 revenue" caption="Every refused COD parcel is a loss of about ₹540 in the example, before counting any product damage." />
+        <Figure name="rto-cost" alt="One RTO order costs ₹540 in ads, shipping and fulfilment" caption="Every refused COD parcel is a loss of about ₹540 in the example, before counting any product damage." />
         <Example>Keep every other example value the same and drop COD delivery rate from 70% to 55%. Delivered orders fall from 775 to 670, RTO cost rises from ₹18,000 to ₹26,400, and estimated net profit falls from about ₹3.53 lakh to ₹2.32 lakh. If returned stock also can&apos;t be resold, profit drops to about ₹1.0 lakh.</Example>
 
         <h2 id="cod-vs-prepaid">COD vs Prepaid Orders: What&apos;s the Difference?</h2>
         <p>The main difference between COD and prepaid orders is when the money arrives. Prepaid customers pay at checkout, so most parcels are delivered and the main cost is a gateway fee. COD customers pay on delivery, which lifts conversion but brings more RTO and a flat COD fee.</p>
-        <Figure name="cod-vs-prepaid" alt="All-COD vs all-prepaid: 700 vs 950 delivered orders, ₹24,000 vs ₹4,000 RTO cost, ₹2.68 lakh vs ₹5.52 lakh net profit" caption="At the same ₹350 CPA, the same 1,000 orders earn ₹2.84 lakh more when every order is prepaid." />
+        <Figure name="cod-vs-prepaid" alt="All-COD vs all-prepaid orders: net profit ₹2.68 lakh vs ₹5.52 lakh" caption="At the same ₹350 CPA, the same 1,000 orders earn ₹2.84 lakh more when every order is prepaid." />
         <div className="table-wrap">
           <table className="compare-table">
             <caption className="sr-only">COD vs prepaid orders, using the calculator&apos;s example values</caption>
@@ -213,7 +213,7 @@ Break-even ROAS     = delivered revenue ÷ break-even ad spend`}</p>
         <p>The shortcut ignores RTO, failed deliveries and fees. Counting them, the real break-even is <strong>1.65x</strong> on delivered revenue.</p>
         <p>Meta Ads reports ROAS on every purchase, delivered or not. In those platform terms the same product needs <strong>2.13x</strong> just to break even.</p>
         <p>Run it at the 1.47x the shortcut suggests and you pay about ₹1,020 per order against a break-even CPA of ₹703. Every sale loses money.</p>
-        <Figure name="break-even-roas" alt="Break-even ROAS comparison: 1.47x shortcut, 1.65x real on delivered revenue, 2.13x real in Meta Ads terms" caption="The shortcut target sits well below the real break-even once RTO and platform reporting are counted." />
+        <Figure name="break-even-roas" alt="Break-even ROAS: 1.47x shortcut vs 2.13x real in Meta Ads terms" caption="The shortcut target sits well below the real break-even once RTO and platform reporting are counted." />
 
         <h3>Using the calculator before scaling Meta or Google Ads</h3>
         <ol>
@@ -247,7 +247,7 @@ Break-even ROAS     = delivered revenue ÷ break-even ad spend`}</p>
           <li><strong>COD-heavy sellers</strong>, especially in India, where RTO decides whether a product makes money.</li>
           <li><strong>Media buyers</strong> who need a break-even CPA or ROAS target before scaling Meta or Google Ads.</li>
         </ul>
-        <p>If your numbers show thin or negative headroom, <a href="#calculator">adjust one input at a time</a> to see which lever moves profit most. Want a second pair of eyes? <a href={AUDIT_HREF} target="_blank" rel="noopener nofollow">Ask us for a profitability audit</a>.</p>
+        <p>If your numbers show thin or negative headroom, <a href="#calculator">adjust one input at a time</a> to see which lever moves profit most. Want a second pair of eyes? <a href={AUDIT_HREF} target="_blank" rel="noopener">Ask us for a profitability audit</a>.</p>
 
         <h2 id="faq">Frequently Asked Questions</h2>
         <div className="faq">

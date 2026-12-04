@@ -220,7 +220,7 @@ export default function AuditFormModal({ open, onClose, fontClass = "", ruleset 
             <>
               <div className={`${styles.badge} ${styles.badgeGood}`} aria-hidden="true">✓</div>
               <p className={styles.doneLead}>Thanks! Looks like we could be a great fit. Taking you to pick a time for a 30-minute strategy call…</p>
-              <a className={styles.submit} href={bookingUrl} rel="nofollow">Pick a time now</a>
+              <a className={styles.submit} href={bookingUrl}>Pick a time now</a>
             </>
           ) : (
             <>

@@ -24,7 +24,7 @@ const markup = `
     <div class="vid" data-video="https://fast.wistia.net/embed/iframe/8aoebjki6e?autoPlay=true&playerColor=2949E5">
       <div class="vid-bar">Learn how it works</div>
       <button class="vid-screen" type="button" aria-label="Play: how Acquirely fixes lead quality">
-        <img src="https://fast.wistia.com/embed/medias/8aoebjki6e/swatch" alt="" aria-hidden="true">
+        <img src="https://fast.wistia.com/embed/medias/8aoebjki6e/swatch" alt="Video preview" width="1280" height="720" aria-hidden="true">
         <span class="vid-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg></span>
       </button>
     </div>
@@ -101,12 +101,12 @@ const markup = `
     </div>
     <div class="tst">
       <figure><img src="/publishers/img/ipstudy-meta-ads-manager-323-school-leads.jpg" alt="IP Study Meta Ads Manager: 323 school leads" loading="lazy"><figcaption><span>IP Study · Meta Ads Manager</span>323 school leads in under a month, at under ₹150 each.</figcaption></figure>
-      <figure><img src="/publishers/img/agastya-meta-ads-manager-cost-per-lead-803-to-80.jpg" alt="Agastya Meta Ads Manager, last 30 days: Conclave 2026 form campaign with 729 leads at ₹80.50 per lead, down from ₹803–₹903 on earlier campaigns" loading="lazy"><figcaption><span>Agastya · Meta Ads Manager</span>729 leads at ₹80.50, down from ₹803–₹903.</figcaption></figure>
-      <figure><img src="/ecommerce/img/20-creste-meta-ads-manager-before-and-after.jpg" alt="Creste Meta Ads Manager before and after: all-time account average purchase ROAS 2.07 across 96 campaigns, 3.65 in the last 30 days with Acquirely's Dussehra campaigns" loading="lazy"><figcaption><span>Creste Kids · Meta Ads Manager</span>Purchase ROAS 2.07 → 3.65.</figcaption></figure>
-      <figure><img src="/ecommerce/img/19-patoola-meta-ads-manager-before-and-afte.jpg" alt="Patoola Meta Ads Manager before and after: account average purchase ROAS 3.6 in August 2026, 4.02 in the last 30 days, all campaigns" loading="lazy"><figcaption><span>Patoola · Meta Ads Manager</span>Purchase ROAS 3.6 → 4.02.</figcaption></figure>
+      <figure><img src="/publishers/img/agastya-meta-ads-manager-cost-per-lead-803-to-80.jpg" alt="Agastya Meta Ads Manager: 729 leads at ₹80.50 per lead, down from ₹803" loading="lazy"><figcaption><span>Agastya · Meta Ads Manager</span>729 leads at ₹80.50, down from ₹803–₹903.</figcaption></figure>
+      <figure><img src="/ecommerce/img/20-creste-meta-ads-manager-before-and-after.jpg" alt="Creste Meta Ads Manager: purchase ROAS up from 2.07 to 3.65" loading="lazy"><figcaption><span>Creste Kids · Meta Ads Manager</span>Purchase ROAS 2.07 → 3.65.</figcaption></figure>
+      <figure><img src="/ecommerce/img/19-patoola-meta-ads-manager-before-and-afte.jpg" alt="Patoola Meta Ads Manager: purchase ROAS up from 3.6 to 4.02" loading="lazy"><figcaption><span>Patoola · Meta Ads Manager</span>Purchase ROAS 3.6 → 4.02.</figcaption></figure>
       <figure><img src="/ecommerce/img/26-whatsapp-testimonial-from-karthik-recomm.jpg" alt="WhatsApp testimonial from Karthik recommending Kunal and the Acquirely team" loading="lazy"><figcaption><span>Karthik · founder, Old School Station</span>"Consistent results at scale. Highly recommend."</figcaption></figure>
       <figure><img src="/ecommerce/img/23-whatsapp-creste-team-says-dussehra-kits.jpg" alt="WhatsApp: Creste team says Dussehra kits almost sold out, asks to pause ads" loading="lazy"><figcaption><span>Creste Kids</span>Sold out before Dussehra. The client asked us to pause.</figcaption></figure>
-      <figure><img src="/ecommerce/img/34-whatsapp-payal-patoola-testimonial.jpg" alt="WhatsApp from Payal at Patoola: fewer cancellations, more prepaid orders, higher AOV and stable ROAS after a month with Acquirely" loading="lazy"><figcaption><span>Payal · Patoola</span>"Really encouraging results in just one month."</figcaption></figure>
+      <figure><img src="/ecommerce/img/34-whatsapp-payal-patoola-testimonial.jpg" alt="WhatsApp from Payal at Patoola on results after a month with Acquirely" loading="lazy"><figcaption><span>Payal · Patoola</span>"Really encouraging results in just one month."</figcaption></figure>
     </div>
   </div>
 </section>

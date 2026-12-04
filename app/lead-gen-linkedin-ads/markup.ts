@@ -2,7 +2,7 @@ import { withImgDims } from "@/lib/img-dims";
 import { THEME_TOGGLE } from "../ecommerce/theme";
 // Page markup for /lead-gen-linkedin-ads, a copy of /lead-gen for LinkedIn Ads traffic. Shares ecommerce.css; page-only styles live in lead-gen.css.
 const BOOK = "https://booknow.acquirely.in/LGARC";
-const CTA = `href="${BOOK}" target="_blank" rel="noopener nofollow"`;
+const CTA = `href="${BOOK}" target="_blank" rel="noopener"`;
 const ARROW = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
 const TICK = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
 const LINKEDIN = `<svg width="14" height="14" viewBox="0 0 24 24" fill="#0A66C2"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2S12.8 13.5 12.8 15.1V21H9z"/></svg>`;
@@ -152,7 +152,7 @@ const cases: Case[] = [
   {
     n: "06", stat: "40+", statLabel: "Paid registrations, six weeks before the event",
     proof: shots([
-      { src: "/publishers/img/agastya-meta-ads-manager-cost-per-lead-803-to-80.jpg", alt: "Agastya Meta Ads Manager, last 30 days: Conclave 2026 form campaign with 729 leads at ₹80.50 per lead, down from ₹803–₹903 on earlier campaigns", cap: "Meta Ads Manager", sub: "Last 30 days: 729 leads at ₹80.50, down from ₹803–₹903" },
+      { src: "/publishers/img/agastya-meta-ads-manager-cost-per-lead-803-to-80.jpg", alt: "Agastya Meta Ads Manager: 729 leads at ₹80.50 per lead, down from ₹803", cap: "Meta Ads Manager", sub: "Last 30 days: 729 leads at ₹80.50, down from ₹803–₹903" },
     ]),
     chip: "Nonprofit · Paid event", live: true,
     title: "School leaders paying ₹20K to travel to Kuppam",
@@ -298,7 +298,7 @@ const markup = `
     <div class="vid" data-video="https://fast.wistia.net/embed/iframe/8aoebjki6e?autoPlay=true&playerColor=2949E5">
       <div class="vid-bar">Learn how it works</div>
       <button class="vid-screen" type="button" aria-label="Play: why cheap leads don't close, and what we do instead">
-        <img src="https://fast.wistia.com/embed/medias/8aoebjki6e/swatch" alt="" aria-hidden="true">
+        <img src="https://fast.wistia.com/embed/medias/8aoebjki6e/swatch" alt="Video preview" width="1280" height="720" aria-hidden="true">
         <span class="vid-card"><b>Why cheap leads don't close, and what we do instead</b><small>The lead-quality system, explained</small></span>
         <span class="vid-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg></span>
       </button>
@@ -425,7 +425,7 @@ const markup = `
       <p>The same weekly system behind our ecommerce results, tuned for one goal: more leads your sales team can close, at a cost that makes sense.</p>
     </div>
     <div class="card fly fly-img">
-      <a class="fly-diagram-link" href="/images/a3-flywheel.png" target="_blank" rel="noopener" aria-label="Open the A3 Flywheel diagram full size"><img class="fly-diagram" src="/images/a3-flywheel.png" width="3000" height="1800" loading="lazy" decoding="async" alt="A3 Flywheel account structure: Campaign 1 is a Prospecting CBO running dated Broad Packs of creatives, whose winners are found and scaled; Campaign 2 is a Retention campaign fed by new arrivals and custom offers"></a>
+      <a class="fly-diagram-link" href="/images/a3-flywheel.webp" target="_blank" rel="noopener" aria-label="Open the A3 Flywheel diagram full size"><img class="fly-diagram" src="/images/a3-flywheel.webp" width="2000" height="1200" loading="lazy" decoding="async" alt="A3 Flywheel structure: one Prospecting CBO campaign and one Retention campaign"></a>
       <div class="stages">
         <div class="stage"><span class="code">A1</span><div><h3>Foundation Structure</h3><p>A simple account built around who can actually buy: screened audiences, qualifying questions on the form, and one campaign that tests and scales, instead of five fighting each other.</p></div></div>
         <div class="stage"><span class="code">A2</span><div><h3>Creative Framework</h3><p>A new creative Pack every week, from competitor research, net-new concepts and iterations of proven winners. Every Pack is written to attract buyers and turn away browsers.</p></div></div>
@@ -518,7 +518,7 @@ const markup = `
           <h3>Mausam Arora</h3>
           <p class="role">Co-founder · Funnels &amp; GTM</p>
           <p>12 years building businesses in education: curricula, 300+ books, and distribution to 2,000+ schools. Knows what a qualified lead looks like from the sales side, and builds funnels around it.</p>
-          <a href="https://www.linkedin.com/in/mausamarora/" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
+          <a href="https://www.linkedin.com/in/mausamarora" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
         </div>
       </div>
       <div class="card person">
@@ -527,7 +527,7 @@ const markup = `
           <h3>Kunal Mandal</h3>
           <p class="role">Co-founder · Meta strategy</p>
           <p>₹30Cr+ managed across 30+ brands in ecommerce and leadgen. A hands-on Meta strategist who runs full-funnel systems across Meta and Google.</p>
-          <a href="https://www.linkedin.com/in/kunal-meta-ads/" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
+          <a href="https://www.linkedin.com/in/kunal-meta-ads" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
         </div>
       </div>
     </div>

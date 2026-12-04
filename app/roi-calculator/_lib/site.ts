@@ -14,7 +14,7 @@ export const REVIEWER = {
   name: "Kunal Mandal",
   role: "Co-founder, Meta strategy at Acquirely",
   bio: "₹30Cr+ in ad spend managed across 30+ brands in ecommerce, EdTech and real estate, running full-funnel systems across Meta and Google.",
-  linkedin: "https://www.linkedin.com/in/kunal-meta-ads/",
+  linkedin: "https://www.linkedin.com/in/kunal-meta-ads",
 };
 export const ABOUT_URL = `${SITE_URL}/about-us`;
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
-import kunalmandal from "@/app/assests/kunalmandal.png";
-import mausamarora from "@/app/assests/mausamarora.png";
+import kunalmandal from "@/app/assests/kunalmandal.webp";
+import mausamarora from "@/app/assests/mausamarora.webp";
 import Image, { StaticImageData } from "next/image";
 import {Clock3, Instagram, ShieldCheck, Target, TrendingUp } from "lucide-react";
 
@@ -40,7 +40,7 @@ const founders = [
     role: "Founder, Acquirely",
     title: "GROWTH & STRATEGY HEAD, UMG",
     mainimage: mausamarora,
-    Linkedin: "https://in.linkedin.com/in/mausamarora",
+    Linkedin: "https://www.linkedin.com/in/mausamarora",
     description:
       "Mausam spent 12 years inside education — building curricula, publishing 300+ books, and reaching 2,000+ schools. That journey taught him one thing: great products don't grow themselves. He built Acquirely to turn scattered ad spend into acquisition systems that compound.",
     bullets: [
@@ -54,7 +54,7 @@ const founders = [
     role: "Founder, Acquirely",
     title: "PERFORMANCE MARKETING SPECIALIST",
     mainimage: kunalmandal,
-    Linkedin: "https://in.linkedin.com/in/kunal-meta-ads",
+    Linkedin: "https://www.linkedin.com/in/kunal-meta-ads",
     description:
       "Kunal has managed over ₹30Cr in ad spend across 30+ brands in E-Commerce, EdTech, and Real Estate. He builds acquisition systems that drive predictable revenue, not just traffic. His hands-on approach ensures the A3 Flywheel runs without friction.",
     bullets: [
@@ -71,7 +71,7 @@ const schoolVendorsFounders = [
     role: "Founder · Growth & Strategy",
     title: "GROWTH & STRATEGY",
     mainimage: mausamarora,
-    Linkedin: "https://in.linkedin.com/in/mausamarora",
+    Linkedin: "https://www.linkedin.com/in/mausamarora",
     description:
       "11+ years in education — built products and reached 2,000+ schools. Knows the gatekeepers from the inside.",
     bullets: [],
@@ -81,7 +81,7 @@ const schoolVendorsFounders = [
     role: "Founder · Performance",
     title: "PERFORMANCE",
     mainimage: kunalmandal,
-    Linkedin: "https://in.linkedin.com/in/kunal-meta-ads",
+    Linkedin: "https://www.linkedin.com/in/kunal-meta-ads",
     description:
       "₹30Cr+ ad spend managed across 30+ brands in EdTech, e-com & real estate.",
     bullets: [],

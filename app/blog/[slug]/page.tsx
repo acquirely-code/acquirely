@@ -121,6 +121,8 @@ export default async function BlogPostPage({ params }: Props) {
               title={post.image.title}
               width={post.image.width}
               height={post.image.height}
+              sizes="(min-width: 800px) 720px, 100vw"
+              priority
               className="h-auto w-full rounded-[12px] border border-[var(--b-line)]"
             />
             <figcaption className="mt-3 text-[14px] leading-[20px] text-[var(--b-muted)]">

@@ -17,7 +17,7 @@ const BURGER = `<span class="hm-burger" aria-hidden="true"><svg width="22" heigh
 
 // toggle: show the light/dark switch (homepage and blog; other pages using the shared chrome are light-only).
 // bookAttrs: the "Book a Call" button's link attributes (the homepage passes its inbuilt-form CTA instead).
-export function siteNav(home: boolean, toggle = home, bookAttrs = `href="${BOOK}" target="_blank" rel="noopener nofollow"`) {
+export function siteNav(home: boolean, toggle = home, bookAttrs = `href="${BOOK}" target="_blank" rel="noopener"`) {
   const s = home ? "#" : "/#";
   return `
 <div class="nav">
@@ -72,7 +72,7 @@ export function siteFooter() {
         <div class="brand"><img src="${IMG}/28-acquirely-the-science-behind-scale.png" alt="Acquirely — The Science Behind Scale" loading="lazy" style="height:52px;width:auto"></div>
         <p style="margin-top:10px;max-width:32ch">Your full-funnel growth team for D2C and lead-gen brands. Judged on revenue.</p>
       </div>
-      <div><p class="fh">Services</p><ul><li><a href="/ecommerce">Ecommerce Growth</a></li><li><a href="/lead-gen">Lead generation</a></li></ul></div>
+      <div><p class="fh">Services</p><ul><li><a href="/ecommerce">Ecommerce Growth</a></li><li><a href="/lead-gen">Lead generation</a></li><li><a href="/publishers">Education publishers</a></li><li><a href="/edtech">EdTech for schools</a></li></ul></div>
       <div><p class="fh">Pages</p><ul><li><a href="/about-us">About us</a></li><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/terms-and-conditions">Terms and conditions</a></li></ul></div>
       <div><p class="fh">Contact</p><ul><li><a href="mailto:team@acquirely.in">team@acquirely.in</a></li><li><a href="tel:+917060250253">+91 70602 50253</a></li><li>New Delhi, India</li></ul></div>
     </div>

@@ -52,8 +52,228 @@ const ANDROMEDA_POST = "/blog/meta-andromeda-update-explained";
 const TARGETING_POST = "/blog/broad-targeting-vs-interest-targeting-meta";
 const NOT_SPENDING_POST = "/blog/meta-ads-not-spending";
 const ABO_CBO_POST = "/blog/abo-vs-cbo-meta-ads";
+const OVERLAP_POST = "/blog/audience-overlap-meta-ads";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "audience-overlap-meta-ads",
+    title: "Audience Overlap on Meta Ads: How to Find and Fix It in 5 Easy Steps",
+    metaTitle: "Audience Overlap on Meta Ads: How to Find and Fix It",
+    metaDescription:
+      "Are your Meta campaigns competing with each other? See how to spot audience overlap and fix it in 5 easy steps, with the setup we use for 20+ ad accounts.",
+    excerpt:
+      "Rising Meta Ads costs with no obvious cause? Your own campaigns may be competing for the same people. How to spot audience overlap and fix it in five steps.",
+    date: "2026-12-04",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/audience-overlap-meta-ads.webp",
+    image: {
+      src: "/blog/audience-overlap-meta-ads.webp",
+      alt: "Audience overlap on Meta Ads: how to find and fix it",
+      title: "Audience Overlap on Meta Ads: How to Find and Fix It in 5 Easy Steps",
+      description:
+        "Two Meta Ads audiences overlapping, and the five steps to find and fix it.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "If your Meta Ads costs keep creeping up even though nothing obvious changed, read on, because your own campaigns may be competing against each other.",
+      {
+        type: "callout",
+        text: "**Quick answer: Audience overlap on Meta Ads** happens when two or more of your ad sets can reach the same people at the same time. They end up competing for the same users, splitting delivery and learning, and making results harder to read. You fix it by consolidating overlapping prospecting into one broad campaign and excluding past buyers.",
+      },
+      "In this guide, you will learn how to spot overlap in your account and fix it in five steps. You will also see the real change we made across the 20+ ad accounts we manage at Acquirely for [D2C and ecommerce brands](/ecommerce) and [lead-gen businesses](/lead-gen): we removed an entire campaign to cut overlap.",
+      "You will learn:",
+      {
+        type: "ul",
+        items: [
+          "What audience overlap is, and why it matters more after the Andromeda update",
+          "The warning signs that your campaigns are competing with each other",
+          "A 5-step process to find and fix overlap",
+          "What a clean, low-overlap account structure looks like",
+        ],
+      },
+      `Want the full structure straight away? Read our guide to the [best Meta Ad structure after the Andromeda update](${STRUCTURE_POST}).`,
+      { type: "toc" },
+
+      { type: "h2", text: "What is audience overlap on Meta Ads?" },
+      "**Audience overlap on Meta Ads** is when the same person is eligible to see ads from two or more of your ad sets at the same time. Your ad sets then compete for the same users instead of reaching new ones. The more overlap you have, the more your account works against itself.",
+      "A simple example: you run one campaign targeting broad audiences in India aged 25 to 45, and a second campaign targeting the same broad audience with your best ads. To Meta, those are two ad sets chasing exactly the same people.",
+
+      { type: "h2", text: "Why audience overlap hurts more after Andromeda" },
+      `Before the [Andromeda update](${ANDROMEDA_POST}), many accounts used narrow interest audiences. Overlap was easier to see, because you could compare one interest stack against another.`,
+      "Now most prospecting runs broad. That is the right move, but it creates a new trap: **two broad ad sets in the same country almost always overlap almost completely.** If you split broad prospecting across several campaigns, you are effectively running the same audience more than once.",
+      "Overlap hurts you in four ways:",
+      {
+        type: "ul",
+        items: [
+          "**Your ad sets compete for the same people.** Instead of reaching new buyers, your campaigns fight over the same users.",
+          "**Delivery and learning get split.** Conversion data is spread across several ad sets, so each one learns more slowly.",
+          "**Frequency creeps up.** The same people see your ads from several places, which speeds up creative fatigue.",
+          "**Results become hard to read.** When two campaigns reach the same buyer, it is unclear which one deserves the credit.",
+        ],
+      },
+
+      { type: "h2", text: "Signs your Meta campaigns have audience overlap" },
+      "Overlap rarely shows up as an error. It shows up as slow, unexplained decline. Watch for these signs:",
+      {
+        type: "ul",
+        items: [
+          "☐ **Cost per result rises when you add a campaign**, even though total budget barely changed",
+          "☐ **Frequency climbs** across several campaigns at once",
+          "☐ **The same winning ads** run in more than one prospecting campaign",
+          "☐ **One campaign improves while another drops** by about the same amount, as if they are trading results",
+          "☐ **Several ad sets stay in learning** for longer than expected",
+          "☐ **Total conversions stay flat** while you keep adding ad sets and budget",
+        ],
+      },
+      "If you tick two or more, overlap is a likely cause.",
+
+      { type: "h2", text: "The most common causes of overlap" },
+      {
+        type: "table",
+        head: ["Cause", "Why it creates overlap"],
+        rows: [
+          ["Separate testing and scaling campaigns", "Both target the same broad audience, often with the same winning ads"],
+          ["Several broad prospecting campaigns", "Broad audiences in the same location are almost identical"],
+          ["Many interest ad sets with similar interests", "Interests overlap heavily, and Meta now treats them mostly as suggestions anyway"],
+          ["Lookalikes of different sizes running together", "A 1% lookalike sits inside a 3% lookalike of the same source"],
+          ["Past buyers not excluded from prospecting", "Prospecting and retention end up reaching the same customers"],
+          ['Duplicated ad sets used to "scale"', "Each copy competes with the original for the same people"],
+        ],
+      },
+
+      { type: "h2", text: "How to find and fix audience overlap in 5 easy steps" },
+      { type: "h3", text: "Step 1: Map every active campaign and ad set" },
+      "List every live prospecting and retention campaign in a simple sheet. For each ad set, note:",
+      {
+        type: "ul",
+        items: [
+          "Location, age and gender settings",
+          "Audience type: broad, interests, lookalike or Custom Audience",
+          "Exclusions used",
+          "The main ads running inside it",
+          "Its share of spend and results",
+        ],
+      },
+      'This map alone often reveals the problem. Two "different" campaigns frequently turn out to have the same settings.',
+
+      { type: "h3", text: "Step 2: Check how much your audiences overlap" },
+      "For saved audiences, lookalikes and Custom Audiences, use Meta's **Audience Overlap tool**:",
+      {
+        type: "ol",
+        items: [
+          "Go to **Audiences** in Ads Manager.",
+          "Tick the audiences you want to compare.",
+          "Open the **Actions** menu and choose **Show Audience Overlap**.",
+        ],
+      },
+      "The tool compares saved audiences only, not the targeting set inside each ad set. So for broad ad sets, use common sense instead: if two broad ad sets share the same location and age range, treat them as close to 100% overlap.",
+
+      { type: "h3", text: "Step 3: Check your creative overlap too" },
+      "Audience overlap is worse when the same ads run in several places. Look for winning creatives that appear in more than one prospecting campaign.",
+      "When the same people and the same ads appear in two campaigns, you are paying to run one campaign twice.",
+
+      { type: "h3", text: "Step 4: Consolidate into one prospecting campaign" },
+      "This is the step that fixes it. Move your prospecting into **one Prospecting CBO campaign** with broad targeting, and keep a separate **Retention campaign** for past buyers.",
+      "Then set up your exclusions:",
+      {
+        type: "ul",
+        items: [
+          "**Exclude past buyers** from Prospecting, using your purchaser or customer list Custom Audience",
+          "**Target only past buyers** in Retention",
+        ],
+      },
+      "Inside Prospecting, launch each new weekly batch of creatives in its own ad set, and let CBO move budget to the winners.",
+
+      { type: "h3", text: "Step 5: Migrate gradually and monitor" },
+      "Don't switch everything off in one day. Lower budgets on the old overlapping campaigns step by step as the consolidated campaign takes over.",
+      "For the first two to four weeks, watch:",
+      {
+        type: "ul",
+        items: [
+          "Cost per result",
+          "Frequency",
+          "Total conversions across the account, not just per campaign",
+        ],
+      },
+
+      { type: "h2", text: "How we cut overlap in our own accounts" },
+      "This process came from a real change in our A3 Flywheel framework, which we call **update 1.1**.",
+      "We used to run three campaigns: Prospecting for testing, a separate **Scale campaign** for winners, and Retention. Both Prospecting and Scale targeted largely the same broad audience, and often ran the same winning creatives.",
+      "When we looked closer, two things stood out:",
+      {
+        type: "ol",
+        items: [
+          "**The two campaigns were competing for the same users.** We were creating internal competition for no reason.",
+          "**Prospecting was already scaling the winners.** About **90% of the Prospecting budget** was already going to the strongest creatives. Duplicating them into Scale was usually unnecessary.",
+        ],
+      },
+      "So we removed the Scale campaign and merged testing and scaling into one Prospecting CBO. The new flow is simple:",
+      { type: "callout", text: "**Test new creatives → Identify winners → Let Meta scale them inside the same Prospecting CBO.**" },
+
+      { type: "h2", text: "Before vs after: what a low-overlap account looks like" },
+      {
+        type: "table",
+        head: ["", "❌ High-overlap setup", "✅ Low-overlap setup"],
+        rows: [
+          ["Prospecting campaigns", "Several: testing, scaling, extra broad campaigns", "One Prospecting CBO"],
+          ["Where winners scale", "Duplicated into a scale campaign", "Inside the same Prospecting CBO"],
+          ["Audiences", "Broad and interest ad sets on the same people", "Broad, with past buyers excluded"],
+          ["Past buyers", "Reached by both prospecting and retention", "Reached only by Retention"],
+          ["Same ads in many places", "Yes", "No"],
+          ["Ease of reading results", "Hard: credit is split", "Clear: one campaign per job"],
+        ],
+      },
+
+      { type: "h2", text: "5 mistakes to avoid when fixing overlap" },
+      {
+        type: "ol",
+        items: [
+          "**Pausing all old campaigns at once.** You can lose a big source of conversions overnight. Shift budget gradually.",
+          "**Duplicating ad sets to scale.** Every copy targets the same people as the original. Let CBO scale winners instead.",
+          "**Forgetting the buyer exclusion.** Without it, prospecting budget keeps going to people who already bought.",
+          "**Putting retention audiences inside prospecting.** Warm audiences convert cheaply, so CBO will pour budget into them and hide your real acquisition cost.",
+          "**Adding new ads to old ad sets.** It doesn't reduce overlap, and new creatives get little spend. Use a new ad set for each new batch, with a temporary minimum spend.",
+        ],
+      },
+      `New ads not getting delivery after you consolidate? Read [why your new Meta ads aren't spending](${NOT_SPENDING_POST}). Choosing between budget types? See [ABO vs CBO on Meta Ads](${ABO_CBO_POST}).`,
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is audience overlap in Meta Ads?",
+            a: "Audience overlap in Meta Ads is when two or more of your ad sets can reach the same people at the same time. Instead of finding new buyers, your ad sets compete for the same users. This splits delivery and learning, raises frequency and makes it harder to see which campaign is really working.",
+          },
+          {
+            q: "How do I check audience overlap on Meta?",
+            a: "Check audience overlap on Meta with the Audience Overlap tool. Go to Audiences in Ads Manager, select the saved audiences you want to compare, then choose Show Audience Overlap from the Actions menu. It only compares saved audiences, so treat broad ad sets with the same location and age as fully overlapping.",
+          },
+          {
+            q: "What is a safe level of audience overlap?",
+            a: "There is no official safe level of audience overlap, and broad ad sets in the same country overlap almost completely by default. A better question is whether you run more than one campaign for the same job. Keep one prospecting campaign for new customers and one retention campaign for past buyers.",
+          },
+          {
+            q: "Do separate testing and scaling campaigns cause overlap?",
+            a: "Yes, separate testing and scaling campaigns usually cause overlap when both target the same broad audience. They often run the same winning ads too. In our accounts, CBO was already giving about 90% of the prospecting budget to the winners, so we merged testing and scaling into one Prospecting CBO campaign.",
+          },
+          {
+            q: "Does audience overlap matter with broad targeting?",
+            a: "Yes, audience overlap matters even more with broad targeting. Two broad ad sets in the same location reach almost exactly the same people, so splitting broad prospecting across several campaigns is like running one audience twice. Keep broad prospecting in one campaign, and use separate ad sets inside it for new creative tests.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Want a second pair of eyes on your account?" },
+      "Overlap is one of the most common issues we find in account audits, and one of the quickest to fix.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will map your campaigns, find where they compete with each other and show you a cleaner structure based on the A3 Flywheel.`,
+    ],
+  },
   {
     slug: "abo-vs-cbo-meta-ads",
     title: "ABO vs CBO on Meta Ads: What's the Difference?",
@@ -66,7 +286,7 @@ export const blogPosts: BlogPost[] = [
     author: "Kunal Mandal",
     authorRole: "Co-founder, Acquirely",
     authorBio: KUNAL_BIO,
-    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads/",
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
     authorImage: "/ecommerce/img/kunal-mandal.jpg",
     coverImage: "/blog/abo-vs-cbo-meta-ads.webp",
     image: {
@@ -275,7 +495,7 @@ export const blogPosts: BlogPost[] = [
     author: "Kunal Mandal",
     authorRole: "Co-founder, Acquirely",
     authorBio: KUNAL_BIO,
-    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads/",
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
     authorImage: "/ecommerce/img/kunal-mandal.jpg",
     coverImage: "/blog/meta-ads-not-spending.webp",
     image: {
@@ -440,7 +660,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "broad-targeting-vs-interest-targeting-meta",
-    title: "Broad Targeting vs Interest Targeting on Meta: Which Is Best for You in 2026?",
+    title: "Broad Targeting vs Interest Targeting on Meta: Which Wins in 2026?",
     metaTitle: "Broad vs Interest Targeting on Meta: Which Is Best in 2026?",
     metaDescription:
       "Broad or interest targeting on Meta? Compare both side by side, see what changed in 2026, and learn which one fits your brand, from 20+ ad accounts.",
@@ -450,7 +670,7 @@ export const blogPosts: BlogPost[] = [
     author: "Kunal Mandal",
     authorRole: "Co-founder, Acquirely",
     authorBio: KUNAL_BIO,
-    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads/",
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
     authorImage: "/ecommerce/img/kunal-mandal.jpg",
     coverImage: "/blog/broad-targeting-vs-interest-targeting-meta.webp",
     image: {
@@ -611,7 +831,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "meta-andromeda-update-explained",
-    title: "Meta Andromeda Update Explained: What Changed for Advertisers (With Examples)",
+    title: "Meta Andromeda Update Explained: What Changed for Advertisers",
     metaTitle: "Meta Andromeda Update Explained: What Changed 2026",
     metaDescription:
       "Meta's Andromeda update changed how Facebook and Instagram ads get delivered. Learn what it is, what changed for advertisers, and real examples.",
@@ -621,7 +841,7 @@ export const blogPosts: BlogPost[] = [
     author: "Kunal Mandal",
     authorRole: "Co-founder, Acquirely",
     authorBio: KUNAL_BIO,
-    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads/",
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
     authorImage: "/ecommerce/img/kunal-mandal.jpg",
     coverImage: "/blog/meta-andromeda-update-explained.webp",
     image: {
@@ -818,7 +1038,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "best-meta-ad-structure-after-andromeda-update",
-    title: "Best Meta Ad Structure After the Andromeda Update: The A3 Flywheel (2026)",
+    title: "Best Meta Ad Structure After Andromeda: The A3 Flywheel (2026)",
     metaTitle: "Best Meta Ad Structure After Andromeda Update",
     metaDescription:
       "Interest targeting stopped working after Andromeda. See the Meta Ads structure we now run across 20+ accounts, from creative Packs to day-of-week budgets.",
@@ -828,7 +1048,7 @@ export const blogPosts: BlogPost[] = [
     author: "Kunal Mandal",
     authorRole: "Co-founder, Acquirely",
     authorBio: KUNAL_BIO,
-    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads/",
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
     authorImage: "/ecommerce/img/kunal-mandal.jpg",
     coverImage: "/blog/best-meta-ad-structure-after-andromeda-update.webp",
     image: {
@@ -972,7 +1192,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       "We made the change for two reasons.",
-      "**1. It reduces audience overlap.** Both campaigns were targeting largely the same broad audience, often with the same winning creatives. That makes them compete against each other for the same users in the auction.",
+      `**1. It reduces audience overlap.** Both campaigns were targeting largely the same broad audience, often with the same winning creatives. That makes them compete against each other for the same users in the auction. Here is [how to find and fix audience overlap](${OVERLAP_POST}) in your own account.`,
       "**2. Prospecting was already scaling the winners.** When we checked our accounts, about **90% of the Prospecting budget** was already going to the strongest creatives. Meta was finding the winners on its own. Duplicating them into a Scale campaign was usually unnecessary.",
       "The new flow is much simpler:",
       { type: "callout", text: "**Test new creatives → Identify winners → Let Meta scale them inside the same Prospecting CBO.**" },
@@ -1124,7 +1344,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "meta-ai-ad-tools-conversational-ads",
-    title: "From Static to Conversational: How Meta's New AI Tools Are Rewriting the Playbook",
+    title: "How Meta's New AI Ad Tools Are Rewriting the Playbook",
     metaTitle: "Meta AI Ad Tools 2026: From Static to Conversational Ads",
     metaDescription:
       "Meta's new AI tools turn static ads into conversations. See what's live, what's still testing, and how D2C brands should adapt their Meta Ads playbook.",
@@ -1134,11 +1354,11 @@ export const blogPosts: BlogPost[] = [
     author: "Mausam Arora",
     authorRole: "Co-founder, Acquirely",
     authorBio: MAUSAM_BIO,
-    authorUrl: "https://www.linkedin.com/in/mausamarora/",
+    authorUrl: "https://www.linkedin.com/in/mausamarora",
     authorImage: "/ecommerce/img/mausam-arora-portrait.jpg",
-    coverImage: "/blog/meta-ai-ad-tools-conversational-ads.jpg",
+    coverImage: "/blog/meta-ai-ad-tools-conversational-ads.webp",
     image: {
-      src: "/blog/meta-ai-ad-tools-conversational-ads.jpg",
+      src: "/blog/meta-ai-ad-tools-conversational-ads.webp",
       alt: "Meta AI ad tools turning a static ad into a WhatsApp conversation",
       title: "Meta AI Ad Tools 2026: From Static to Conversational Ads",
       description:

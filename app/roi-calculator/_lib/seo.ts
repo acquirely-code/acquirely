@@ -58,7 +58,7 @@ const OG_TITLE = "Free ROI Calculator for Business Owners - Acquirely";
 const TITLE = OG_TITLE;
 // ~155 characters, second person, keyword in the first words.
 const DESCRIPTION =
-  "Free ROI calculator for business owners. Add your Meta and Google Ads spend, sales salaries and office cost to see your real profit, ROI and cost per customer.";
+  "Free ROI calculator for business owners. Add your ad spend, sales salaries and office cost to see your real profit, ROI and cost per customer.";
 
 export const pageMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),

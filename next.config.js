@@ -43,6 +43,10 @@ const nextConfig = {
               "font-src 'self' data: https://*.wistia.com https://*.wistia.net https://fonts.gstatic.com",
             ].join('; '),
           },
+          { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
         ],
       },
     ];

@@ -79,7 +79,7 @@ const schema = {
       worksFor: { "@id": ORG },
       image: `${SITE_URL}/ecommerce/img/mausam-arora.jpg`,
       knowsAbout: ["Funnel strategy", "Go-to-market strategy", "Education marketing"],
-      sameAs: ["https://www.linkedin.com/in/mausamarora/"],
+      sameAs: ["https://www.linkedin.com/in/mausamarora"],
     },
     {
       "@type": "Person",
@@ -89,7 +89,7 @@ const schema = {
       worksFor: { "@id": ORG },
       image: `${SITE_URL}/ecommerce/img/kunal-mandal.jpg`,
       knowsAbout: ["Meta Ads", "Google Ads", "Full-funnel acquisition", "ROAS scaling"],
-      sameAs: ["https://www.linkedin.com/in/kunal-meta-ads/"],
+      sameAs: ["https://www.linkedin.com/in/kunal-meta-ads"],
     },
     {
       "@type": "AboutPage",

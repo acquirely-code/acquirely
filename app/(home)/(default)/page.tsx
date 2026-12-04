@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import HomeLanding from "./HomeLanding";
+import markup from "./markup";
+import { SITE_URL } from "@/lib/site";
+import { JsonLd, ORG_ID, faqPage, faqsFromHtml, organization } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Performance Marketing Agency for D2C & Lead-Gen - Acquirely",
@@ -7,6 +10,27 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    organization,
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: `${SITE_URL}/`,
+      name: "Acquirely",
+      inLanguage: "en-IN",
+      publisher: { "@id": ORG_ID },
+    },
+    faqPage(faqsFromHtml(markup), `${SITE_URL}/`),
+  ],
+};
+
 export default function HomePage() {
-  return <HomeLanding />;
+  return (
+    <>
+      <JsonLd data={schema} />
+      <HomeLanding />
+    </>
+  );
 }

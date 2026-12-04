@@ -1,6 +1,6 @@
 // /about-us page body (between the shared SiteHeader and SiteFooter). Styles: ./about.css, scoped under .ab.
 const BOOK =
-  "https://forms.acquirely.in/acquirely/form/FunnelReviewCallECom/formperma/muJYVHXbKDbQ7N3xEPr_lrjkOuBMe33JPNULGFJm9Kg";
+  "https://forms.zohopublic.in/acquirely/form/FunnelReviewCallECom/formperma/muJYVHXbKDbQ7N3xEPr_lrjkOuBMe33JPNULGFJm9Kg";
 const IMG = "/ecommerce/img";
 const LINKEDIN = `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2S12.8 13.5 12.8 15.1V21H9z"/></svg>`;
 
@@ -182,7 +182,7 @@ const markup = `
         <p><b style="color:var(--ink)">The A3 Flywheel is our weekly system for scaling Meta and Google Ads.</b> One structure, three systems, run every week, refined across 20+ ad accounts after Meta's Andromeda update.</p>
       </div>
       <div class="card fly fly-img">
-        <a class="fly-diagram-link" href="/images/a3-flywheel.png" target="_blank" rel="noopener" aria-label="Open the A3 Flywheel diagram full size"><img class="fly-diagram" src="/images/a3-flywheel.png" width="3000" height="1800" loading="lazy" decoding="async" alt="A3 Flywheel account structure: Campaign 1 is a Prospecting CBO running dated Broad Packs of creatives, whose winners are found and scaled; Campaign 2 is a Retention campaign fed by new arrivals and custom offers"></a>
+        <a class="fly-diagram-link" href="/images/a3-flywheel.webp" target="_blank" rel="noopener" aria-label="Open the A3 Flywheel diagram full size"><img class="fly-diagram" src="/images/a3-flywheel.webp" width="2000" height="1200" loading="lazy" decoding="async" alt="A3 Flywheel structure: one Prospecting CBO campaign and one Retention campaign"></a>
         <div class="stages">
           <div class="stage"><span class="code">A1</span><div><h3>Foundation Structure</h3><p>Two campaigns, not five. One Prospecting CBO that tests and scales new-customer ads, and one Retention campaign for people who have already bought.</p></div></div>
           <div class="stage"><span class="code">A2</span><div><h3>Creative Framework</h3><p>A new creative Pack every week, built from competitor research, net-new concepts and iterations of proven winners.</p></div></div>
@@ -259,7 +259,7 @@ const markup = `
               <li>Founder-level view of what happens before and after the click</li>
               <li>Specialises in funnel strategy, GTM thinking and scaling systems</li>
             </ul>
-            <a class="li-link" href="https://www.linkedin.com/in/mausamarora/" target="_blank" rel="noopener">${LINKEDIN}Mausam on LinkedIn</a>
+            <a class="li-link" href="https://www.linkedin.com/in/mausamarora" target="_blank" rel="noopener">${LINKEDIN}Mausam on LinkedIn</a>
           </div>
         </article>
         <article class="card person" id="kunal-mandal">
@@ -273,7 +273,7 @@ const markup = `
               <li>Hands-on Meta strategist running full-funnel systems across Meta and Google</li>
               <li>ROAS-focused scaling without wasted spend</li>
             </ul>
-            <a class="li-link" href="https://www.linkedin.com/in/kunal-meta-ads/" target="_blank" rel="noopener">${LINKEDIN}Kunal on LinkedIn</a>
+            <a class="li-link" href="https://www.linkedin.com/in/kunal-meta-ads" target="_blank" rel="noopener">${LINKEDIN}Kunal on LinkedIn</a>
           </div>
         </article>
       </div>
@@ -345,7 +345,7 @@ const markup = `
           <span class="eyebrow">Work with us</span>
           <h2 id="h-final">Want an agency that treats your budget <span class="grad">like its own?</span></h2>
           <p>Book a 30-minute Growth Diagnosis. We'll look at your ads, website and funnel, show you where it's leaking, and tell you straight whether we can help.</p>
-          <a class="btn" href="${BOOK}" target="_blank" rel="noopener nofollow">Book a Growth Diagnosis Call</a>
+          <a class="btn" href="${BOOK}" target="_blank" rel="noopener">Book a Growth Diagnosis Call</a>
         </div>
       </div>
     </div>

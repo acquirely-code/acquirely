@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import mausamarora from "@/app/assests/mausamarora.png";
+import mausamarora from "@/app/assests/mausamarora.webp";
 
 
 // --- Icon Components (Matching the design) ---

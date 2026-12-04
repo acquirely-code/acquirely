@@ -1,7 +1,7 @@
 import { withImgDims } from "@/lib/img-dims";
 import { THEME_TOGGLE } from "../ecommerce/theme";
 // Page markup for /publishers, rendered by PublishersLanding. Shares ecommerce.css; publisher-only styles live in publishers.css.
-const BOOK = "https://forms.acquirely.in/acquirely/form/EdPublishers/formperma/GwtSoRSbGoFfxJLVaDTsaPNIH3wyq5jcgKxrZ7FtU0w";
+const BOOK = "https://forms.zohopublic.in/acquirely/form/EdPublishers/formperma/GwtSoRSbGoFfxJLVaDTsaPNIH3wyq5jcgKxrZ7FtU0w";
 const ARROW = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
 const TICK = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
 const LINKEDIN = `<svg width="14" height="14" viewBox="0 0 24 24" fill="#0A66C2"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2S12.8 13.5 12.8 15.1V21H9z"/></svg>`;
@@ -17,7 +17,7 @@ const markup = `
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <div class="nav-act">${THEME_TOGGLE}<a class="btn blue" href="${BOOK}" target="_blank" rel="noopener nofollow">Book an Appointment</a></div>
+    <div class="nav-act">${THEME_TOGGLE}<a class="btn blue" href="${BOOK}" target="_blank" rel="noopener">Book an Appointment</a></div>
   </div>
 </div>
 
@@ -29,7 +29,7 @@ const markup = `
       <h1><span class="ln">You publish great books.</span> <span class="ln">You sell them <span class="grad">one school visit at a time.</span></span></h1>
       <p class="lede">We get school decision-makers to <b>book calls with you</b> right when they're choosing next year's books.</p>
       <div class="hero-cta">
-        <a class="btn" href="${BOOK}" target="_blank" rel="noopener nofollow">Book a Call to Understand How ${ARROW}</a>
+        <a class="btn" href="${BOOK}" target="_blank" rel="noopener">Book a Call to Understand How ${ARROW}</a>
         <div class="blogos" aria-label="Education brands growing with Acquirely"><span class="bl" style="background:#0A4AA8" title="IP Study Hub"><img src="/publishers/img/logo-ipstudyhub.png" alt="IP Study Hub"></span><span class="bl" style="background:#FFFFFF" title="Propel Curriculum"><img src="/publishers/img/logo-propel.png" alt="Propel Curriculum"></span><span class="bl" style="background:#FFFFFF" title="Agastya International Foundation"><img src="/publishers/img/logo-agastya.png" alt="Agastya International Foundation"></span><span class="bl" style="background:#F8FAFF" title="International Schooling"><img src="/publishers/img/logo-international-schooling.png" alt="International Schooling"></span><span class="bl" style="background:#000000" title="RSA Aviation"><img src="/publishers/img/logo-rsa-aviation.png" alt="RSA Aviation"></span></div>
       </div>
       <div class="trust-row">
@@ -45,7 +45,7 @@ const markup = `
     <div class="vid" data-video="https://fast.wistia.net/embed/iframe/tdxebzm5am?autoPlay=true&playerColor=2949E5">
       <div class="vid-bar">Learn how it works</div>
       <button class="vid-screen" type="button" aria-label="Play: how Acquirely books school decision-makers">
-        <img src="https://fast.wistia.com/embed/medias/tdxebzm5am/swatch" alt="" aria-hidden="true">
+        <img src="https://fast.wistia.com/embed/medias/tdxebzm5am/swatch" alt="Video preview" width="1280" height="720" aria-hidden="true">
         <span class="vid-card"><b>How schools start coming to you</b><small>The publisher growth system, explained</small></span>
         <span class="vid-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg></span>
       </button>
@@ -111,7 +111,7 @@ const markup = `
             <div><dt>2-month result</dt><dd><b>150+ registrations. ₹2.3Cr+ revenue on ₹3L spend.</b></dd></div>
           </dl>
           <p class="story">Instead of hiring salespeople, we proposed that Propel host Immersion, a 3-day residential conference in Delhi for school leaders, priced at ₹20,000. Principals are among the hardest audiences to reach on Meta, and asking them to pay for a conference is harder still. Through the A3 Flywheel, we tested new creative angles every week and scaled the winners. The result: 150+ paid seats at about ₹2,000 each, ₹2Cr+ in curriculum orders after the event, and adoption by City Montessori School, Lucknow, the world’s largest school.</p>
-          <a class="btn line" href="${BOOK}" target="_blank" rel="noopener nofollow">Get the same diagnosis →</a>
+          <a class="btn line" href="${BOOK}" target="_blank" rel="noopener">Get the same diagnosis →</a>
         </div>
       </article>
 
@@ -119,7 +119,7 @@ const markup = `
       <div class="vid pub-case-vid reveal">
         <div class="vid-bar">Watch the Immersion highlights</div>
         <a class="vid-screen" href="https://www.youtube.com/watch?v=5zMJaC-6vKU" target="_blank" rel="noopener" aria-label="Watch Propel Curriculum Immersion conference highlights on YouTube (opens in a new tab)">
-          <img src="/publishers/img/propel-immersion-highlights-poster.jpg" alt="" aria-hidden="true" loading="lazy">
+          <img src="/publishers/img/propel-immersion-highlights-poster.jpg" alt="Propel Immersion conference highlights" aria-hidden="true" loading="lazy">
           <span class="vid-play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg></span>
         </a>
       </div>
@@ -129,7 +129,7 @@ const markup = `
         <div class="case-data">
           <div class="k"><small>Result</small><b class="grad">&lt;₹150</b><span>Cost per school lead, 300+ leads</span></div>
           <div class="proofs">
-            <figure class="proof-shot"><img src="/publishers/img/ipstudy-meta-ads-manager-323-school-leads.jpg" alt="IP Study Meta Ads Manager: Prospecting campaign with 323 website leads at ₹154.56 per lead, last 30 days, 23 Sep – 22 Oct 2026" loading="lazy"><figcaption><b>Meta Ads Manager</b> Last 30 days, 23 Sep – 22 Oct 2026</figcaption></figure>
+            <figure class="proof-shot"><img src="/publishers/img/ipstudy-meta-ads-manager-323-school-leads.jpg" alt="IP Study Meta Ads Manager: 323 school leads at ₹154.56 per lead" loading="lazy"><figcaption><b>Meta Ads Manager</b> Last 30 days, 23 Sep – 22 Oct 2026</figcaption></figure>
             <!-- PROOF: add screenshot 2 (Lead sheet / CRM) here as <figure class="proof-shot">…</figure> -->
             <p class="proof-hint">Tap a screenshot to enlarge</p>
           </div>
@@ -143,7 +143,7 @@ const markup = `
             <div><dt>30-day result</dt><dd><b>300+ genuine leads. About 40% lower cost per school won (projected).</b></dd></div>
           </dl>
           <p class="story">IP Study’s reps visited about 10,000 schools a year. Most samples never reached a decision-maker, and the company kept paying travel, hotel and sampling costs regardless. We flipped the model: Meta Ads find interested schools first. A product expert gives the demo, and reps visit only for scheduled meetings with principals and HoDs. Running on the A3 Flywheel, the campaign delivered 300+ leads in under a month. The projection for this year is 30% higher conversion and about 40% lower cost per school won.</p>
-          <a class="btn line" href="${BOOK}" target="_blank" rel="noopener nofollow">Get the same diagnosis →</a>
+          <a class="btn line" href="${BOOK}" target="_blank" rel="noopener">Get the same diagnosis →</a>
         </div>
       </article>
 
@@ -152,7 +152,7 @@ const markup = `
         <div class="case-data">
           <div class="k"><small>Result</small><b class="grad">40+</b><span>Paid registrations, six weeks before the event</span></div>
           <div class="proofs">
-            <figure class="proof-shot ba-shot"><img src="/publishers/img/agastya-meta-ads-manager-cost-per-lead-803-to-80.jpg" alt="Agastya Foundation Meta Ads Manager: earlier Conclave 2026 campaigns at ₹803 and ₹903 per lead; the current Forms campaign at ₹80.50 per lead with 729 leads, last 30 days" loading="lazy"><figcaption><b>Meta Ads Manager</b> Cost per lead ₹803–₹903 → ₹80.50</figcaption></figure>
+            <figure class="proof-shot ba-shot"><img src="/publishers/img/agastya-meta-ads-manager-cost-per-lead-803-to-80.jpg" alt="Agastya Foundation Meta Ads Manager: cost per lead down from ₹803 to ₹80.50" loading="lazy"><figcaption><b>Meta Ads Manager</b> Cost per lead ₹803–₹903 → ₹80.50</figcaption></figure>
             <!-- PROOF: add screenshot 2 (Registrations dashboard) here as <figure class="proof-shot">…</figure> -->
             <p class="proof-hint">Tap a screenshot to enlarge</p>
           </div>
@@ -166,7 +166,7 @@ const markup = `
             <div><dt>Results so far (live)</dt><dd><b>40+ paid registrations at about ₹5,000 each.</b></dd></div>
           </dl>
           <p class="story">Agastya’s Education Leaders Conclave 2026, The Future of Learning in the AI Era, runs 10–12 December at its campus in Kuppam, Andhra Pradesh. The goal is 100 school founders, principals and academic heads at up to ₹20,000 each. That meant a premium ticket, a trip most attendees had never made, and an ad account with almost no history. Building on the Propel playbook and the A3 Flywheel, we tested new angles every week. Within ₹2L of spend, 40+ leaders had paid, and the campaign is now scaling toward the target.</p>
-          <a class="btn line" href="${BOOK}" target="_blank" rel="noopener nofollow">Get the same diagnosis →</a>
+          <a class="btn line" href="${BOOK}" target="_blank" rel="noopener">Get the same diagnosis →</a>
         </div>
       </article>
     </div>
@@ -277,7 +277,7 @@ const markup = `
         </ul>
 
         <p class="pub-best"><b>Best for:</b> teams with the demo &amp; closing muscle who just need warm meetings with the right people on the calendar.</p>
-        <a class="btn line" href="${BOOK}" target="_blank" rel="noopener nofollow">Start with Lead Engine</a>
+        <a class="btn line" href="${BOOK}" target="_blank" rel="noopener">Start with Lead Engine</a>
       </div>
 
       <!-- Growth Engine -->
@@ -308,7 +308,7 @@ const markup = `
         </ul>
 
         <p class="pub-best"><b>Best for:</b> teams who want the meetings <b>and</b> the follow-up system that turns a demo into a signed order.</p>
-        <a class="btn blue" href="${BOOK}" target="_blank" rel="noopener nofollow">Book an Appointment ${ARROW}</a>
+        <a class="btn blue" href="${BOOK}" target="_blank" rel="noopener">Book an Appointment ${ARROW}</a>
       </div>
     </div>
 
@@ -348,12 +348,9 @@ const markup = `
       <p>Straight from WhatsApp. Cropped for privacy, never edited.</p>
     </div>
     <div class="wins">
-      <!-- TESTIMONIALS: add one block per testimonial; put screenshots in public/publishers/img/. Click-to-enlarge works automatically.
-      <figure class="win"><img src="/publishers/img/FILE.jpg" alt="DESCRIBE THE SCREENSHOT" loading="lazy"><figcaption><span>NAME · ROLE, COMPANY</span>"Short pull quote."</figcaption></figure>
-      -->
       <figure class="win"><img src="/ecommerce/img/26-whatsapp-testimonial-from-karthik-recomm.jpg" alt="WhatsApp testimonial from Karthik recommending Kunal and the Acquirely team" loading="lazy"><figcaption><span>Karthik · founder, Old School Station</span>"Consistent results at scale. Highly recommend."</figcaption></figure>
       <figure class="win"><img src="/ecommerce/img/23-whatsapp-creste-team-says-dussehra-kits.jpg" alt="WhatsApp: Creste team says Dussehra kits almost sold out, asks to pause ads" loading="lazy"><figcaption><span>Creste Kids</span>Sold out before Dussehra. The client asked us to pause.</figcaption></figure>
-      <figure class="win"><img src="/ecommerce/img/34-whatsapp-payal-patoola-testimonial.jpg" alt="WhatsApp from Payal at Patoola: fewer cancellations, more prepaid orders, higher AOV and stable ROAS after a month with Acquirely" loading="lazy"><figcaption><span>Payal · Patoola</span>"Really encouraging results in just one month."</figcaption></figure>
+      <figure class="win"><img src="/ecommerce/img/34-whatsapp-payal-patoola-testimonial.jpg" alt="WhatsApp from Payal at Patoola on results after a month with Acquirely" loading="lazy"><figcaption><span>Payal · Patoola</span>"Really encouraging results in just one month."</figcaption></figure>
     </div>
   </div>
 </section>
@@ -390,7 +387,7 @@ const markup = `
       </div>
     </div>
     <div class="center-cta">
-      <a class="btn" href="${BOOK}" target="_blank" rel="noopener nofollow">Yes, I'm Ready. Book a Call ${ARROW}</a>
+      <a class="btn" href="${BOOK}" target="_blank" rel="noopener">Yes, I'm Ready. Book a Call ${ARROW}</a>
       <small>Not sure? Book anyway. We reply within 24 hours.</small>
     </div>
   </div>
@@ -410,7 +407,7 @@ const markup = `
           <h3>Mausam Arora</h3>
           <p class="role">Co-founder · Growth &amp; Strategy</p>
           <p>12 years in education: curricula, 300+ books published, and distribution to 2,000+ schools. He has sold books to schools himself, and built this system to do it better.</p>
-          <a href="https://www.linkedin.com/in/mausamarora/" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
+          <a href="https://www.linkedin.com/in/mausamarora" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
         </div>
       </div>
       <div class="card person">
@@ -419,7 +416,7 @@ const markup = `
           <h3>Kunal Mandal</h3>
           <p class="role">Co-founder · Performance</p>
           <p>₹30Cr+ ad spend managed across 30+ brands in EdTech, ecommerce and real estate. A hands-on strategist who runs full-funnel systems across Meta and Google.</p>
-          <a href="https://www.linkedin.com/in/kunal-meta-ads/" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
+          <a href="https://www.linkedin.com/in/kunal-meta-ads" target="_blank" rel="noopener">${LINKEDIN}LinkedIn</a>
         </div>
       </div>
     </div>
@@ -459,7 +456,7 @@ const markup = `
       <div style="display:grid;align-content:center">
         <span class="eyebrow">Let's talk</span>
         <h3 style="margin-top:10px">Book a Funnel Review Call</h3>
-        <a class="btn blue" href="${BOOK}" target="_blank" rel="noopener nofollow" style="margin-top:22px;width:100%;padding:16px 22px;font-size:16px">Book Your Free Call! ${ARROW.replace(/18/g, "16")}</a>
+        <a class="btn blue" href="${BOOK}" target="_blank" rel="noopener" style="margin-top:22px;width:100%;padding:16px 22px;font-size:16px">Book Your Free Call! ${ARROW.replace(/18/g, "16")}</a>
         <p class="note"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Only 3 spots this season. We reply within 24 hours.</p>
       </div>
     </div>
@@ -475,7 +472,7 @@ const markup = `
   </div>
 </footer>
 
-<div class="mcta"><a class="btn" href="${BOOK}" target="_blank" rel="noopener nofollow">Book a Call</a></div>
+<div class="mcta"><a class="btn" href="${BOOK}" target="_blank" rel="noopener">Book a Call</a></div>
 `;
 
 export default withImgDims(markup);
