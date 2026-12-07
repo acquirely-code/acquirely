@@ -30,7 +30,7 @@ const markup = `
   <div class="wrap hero-grid">
     <div>
       <span class="audience"><b>For founders</b><span>D2C &amp; ecommerce brands doing <strong>₹10L–₹50L a month</strong></span></span>
-      <h1><span class="ln">Learn why <span class="grad">20+ D2C &amp; ecommerce brands</span> trust</span> <span class="ln">Acquirely to scale their Paid Ads profitably</span></h1>
+      <h1><span class="ln">Why <span class="grad">20+ D2C &amp; ecommerce brands</span> trust</span> <span class="ln">Acquirely to scale ads profitably</span></h1>
       <p class="lede">Our clients have grown revenue up to <b>5x in 90 days</b>, pushed ROAS from <b>2.7 to 4.2</b>, and cut cost per lead by <b>98%</b>, after Meta's Andromeda update broke what used to work.</p>
       <div class="hero-cta">
         <a class="btn" href="https://forms.zohopublic.in/acquirely/form/FunnelReviewCallECom/formperma/muJYVHXbKDbQ7N3xEPr_lrjkOuBMe33JPNULGFJm9Kg" target="_blank" rel="noopener">Book a Growth Diagnosis Call <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>

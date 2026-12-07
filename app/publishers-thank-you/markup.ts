@@ -17,7 +17,7 @@ const markup = `
 <section class="ty-hero">
   <div class="wrap">
     <p class="notice"><b>You're booked:</b> <span id="tyName">A calendar invite and WhatsApp confirmation are on their way. Before we speak, discover…</span></p>
-    <h1>How We Got <strong class="grad">Propel Curriculum 150+ Paid Principal Registrations</strong> in <strong class="grad">Two Months</strong>, at a <strong class="grad">66x Return on Ad Spend</strong></h1>
+    <h1>How We Got <strong class="grad">Propel 150+ Paid Principal Sign-ups</strong> in <strong class="grad">2 Months</strong> at <strong class="grad">66x ROAS</strong></h1>
     <p class="lede"><b>Ten agencies said principals couldn't be reached on Meta.</b> Watch what happened when the right school leaders saw the right message.</p>
 
     <!-- VIDEO: Propel Immersion highlights on YouTube (5zMJaC-6vKU), same as /publishers. Clicking the poster opens the video on YouTube in a new tab. -->

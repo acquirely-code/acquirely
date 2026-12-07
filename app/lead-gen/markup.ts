@@ -284,7 +284,7 @@ const markup = `
   <div class="wrap hero-grid">
     <div>
       <span class="audience"><b>For founders</b><span>Education, fintech, real estate &amp; B2B businesses that <strong>sell through leads</strong></span></span>
-      <h1><span class="ln">Learn why <span class="grad">fast-growing lead-gen businesses</span></span> <span class="ln">trust Acquirely to fill their sales pipeline</span></h1>
+      <h1><span class="ln">Why <span class="grad">growing lead-gen businesses</span></span> <span class="ln">trust Acquirely to fill their pipeline</span></h1>
       <p class="lede">From principals paying <b>₹20K for a conference</b> to fintech registrations at <b>₹13.39</b>, we turn Meta and Google Ads into leads your team actually wants to call.</p>
       <div class="hero-cta">
         <a class="btn" ${CTA}>Book a Lead Quality Audit ${ARROW}</a>

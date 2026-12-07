@@ -18,7 +18,7 @@ const markup = `
 <section class="ty-hero">
   <div class="wrap">
     <p class="notice"><b>You're booked:</b> <span id="tyName">A calendar invite and WhatsApp confirmation are on their way. Before we speak, discover…</span></p>
-    <h1>How We Scaled <strong class="grad">TacTow, a D2C Puzzle Brand,</strong> From <strong class="grad">₹8 Lakh to ₹40 Lakh a Month</strong> With <strong class="grad">Meta Ads in 90 Days</strong></h1>
+    <h1>How We Scaled <strong class="grad">TacTow</strong> From <strong class="grad">₹8 Lakh to ₹40 Lakh a Month</strong> in <strong class="grad">90 Days</strong></h1>
     <p class="lede"><b>Do not spend another rupee on paid ads</b> until you've seen exactly how we restructured this account after Meta's Andromeda update.</p>
 
     <!-- VIDEO: Wistia "E-Commerce October VSL" (media 72oys5y0dy), same as /ecommerce. Clicking the poster swaps in the player. -->

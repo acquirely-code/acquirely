@@ -138,7 +138,7 @@ ${siteNav(true, true, CTA)}
   <div class="wrap hero-grid">
     <div>
       <span class="audience"><b>For founders</b><span><strong>D2C brands</strong> and <strong>lead-gen businesses</strong> who've hit a growth ceiling</span></span>
-      <h1><span class="ln">Learn why <span class="grad">20+ D2C &amp; lead-gen brands</span> trust</span> <span class="ln">Acquirely to run their whole growth funnel</span></h1>
+      <h1><span class="ln">Why <span class="grad">20+ D2C &amp; lead-gen brands</span> trust</span> <span class="ln">Acquirely with their growth funnel</span></h1>
       <p class="lede">Our clients have grown revenue <b>up to 5x in 90 days</b>, lifted qualified leads <b>from 10% to 50%</b>, and scaled ad spend <b>80% at the same cost per lead</b>, with one team running their Meta, Google, LinkedIn, marketplaces, website and conversion.</p>
       <div class="hero-cta">
         <a class="btn" ${CTA}>Book a Growth Diagnosis Call ${ARROW}</a>
