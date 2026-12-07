@@ -25,6 +25,7 @@ export function siteNav(home: boolean, toggle = home, bookAttrs = `href="${BOOK}
     <a class="logo" href="/" aria-label="Acquirely home"><img src="${IMG}/01-acquirely-the-science-behind-scale.png" alt="Acquirely — The Science Behind Scale"></a>
     <nav class="nav-links" aria-label="${home ? "Page sections" : "Main"}">
       <a href="${s}results">Case Studies</a>
+      <a href="/creatives">Portfolio</a>
       <details class="hm-dd">
         <summary><span class="hm-dd-lbl">Services ${CHEVRON}</span>${BURGER}</summary>
         <div class="hm-dd-menu">
@@ -36,6 +37,7 @@ export function siteNav(home: boolean, toggle = home, bookAttrs = `href="${BOOK}
           <a class="hm-dd-all" href="${s}services">See everything we do →</a>
           <div class="hm-dd-mob">
             <a href="${s}results">Case Studies</a>
+            <a href="/creatives">Portfolio</a>
             <a href="/blog">Blog</a>
             <a href="${s}faq">FAQ</a>
           </div>
@@ -73,7 +75,7 @@ export function siteFooter() {
         <p style="margin-top:10px;max-width:32ch">Your full-funnel growth team for D2C and lead-gen brands. Judged on revenue.</p>
       </div>
       <div><p class="fh">Services</p><ul><li><a href="/ecommerce">Ecommerce Growth</a></li><li><a href="/lead-gen">Lead generation</a></li><li><a href="/publishers">Education publishers</a></li><li><a href="/edtech">EdTech for schools</a></li></ul></div>
-      <div><p class="fh">Pages</p><ul><li><a href="/about-us">About us</a></li><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/terms-and-conditions">Terms and conditions</a></li></ul></div>
+      <div><p class="fh">Pages</p><ul><li><a href="/about-us">About us</a></li><li><a href="/creatives">Creative portfolio</a></li><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/terms-and-conditions">Terms and conditions</a></li></ul></div>
       <div><p class="fh">Contact</p><ul><li><a href="mailto:team@acquirely.in">team@acquirely.in</a></li><li><a href="tel:+917060250253">+91 70602 50253</a></li><li>New Delhi, India</li></ul></div>
     </div>
     <div class="fine">

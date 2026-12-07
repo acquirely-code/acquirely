@@ -42,8 +42,8 @@ const stripTags = (html: string) =>
 // Pulls Q&As out of the <details><summary>Q</summary><p>A</p></details> FAQ markup the landing pages render.
 export function faqsFromHtml(html: string): Faq[] {
   return [...html.matchAll(/<details>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g)].map((m) => ({
-    q: stripTags(m[1]),
-    a: stripTags(m[2]),
+    q: stripTags(m[1] ?? ""),
+    a: stripTags(m[2] ?? ""),
   }));
 }
 

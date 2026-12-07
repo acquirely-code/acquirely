@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/ecommerce-calculator`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/roi-calculator`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/about-us`, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/creatives`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/blog`, changeFrequency: "weekly", priority: 0.7 },
   ];
 

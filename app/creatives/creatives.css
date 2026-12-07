@@ -1,0 +1,101 @@
+/* /creatives. Scoped under .crp; colours come from the .ecom variables (ecommerce.css, ecommerce-dark.css), so the
+   page follows the light/dark toggle in the themed SiteHeader. */
+.crp{background:var(--card);color:var(--text);min-height:100vh;padding-top:96px}
+
+/* ---------- Hero: mosaic wall ---------- */
+.crp .crp-hero{padding:24px 0 8px;overflow:hidden}
+.crp .crp-wall{
+  --g:14px;
+  position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:var(--g);align-items:start;
+  width:min(1180px,calc(100% - 40px));margin:0 auto}
+.crp .crp-col{display:flex;flex-direction:column;gap:var(--g);grid-row:1}
+/* Outer columns sit lower and run longer; the middle four are single tiles, leaving room for the heading under them. */
+.crp .crp-col-1,.crp .crp-col-8{margin-top:40px}
+.crp .crp-col-2,.crp .crp-col-7{margin-top:18px}
+.crp .crp-col-3,.crp .crp-col-6{margin-top:36px}
+.crp .crp-col-1{grid-column:1}.crp .crp-col-2{grid-column:2}.crp .crp-col-3{grid-column:3}.crp .crp-col-4{grid-column:4}
+.crp .crp-col-5{grid-column:5}.crp .crp-col-6{grid-column:6}.crp .crp-col-7{grid-column:7}.crp .crp-col-8{grid-column:8}
+.crp .crp-tile{position:relative;display:block;width:100%;padding:0;border:0;cursor:zoom-in;overflow:hidden;border-radius:16px;background:var(--soft) center/cover no-repeat;box-shadow:0 18px 36px -22px rgba(15,23,42,.4);
+  animation:crp-in .7s cubic-bezier(.2,.8,.2,1) both}
+.crp .crp-tile img,.crp .crp-tile video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.crp .crp-tile:hover img,.crp .crp-tile:hover video{transform:scale(1.06)}
+.crp .crp-tile:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+/* A swapped-in creative fades and settles in over the previous one (the tile background). */
+.crp .crp-tile img.crp-swap{animation:crp-swap .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes crp-swap{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+.crp .crp-tile-play{position:absolute;right:8px;bottom:8px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(15,23,42,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.crp .crp-tile-play svg{margin-left:2px}
+.crp .crp-col-1 .crp-tile,.crp .crp-col-8 .crp-tile{animation-delay:.3s}
+.crp .crp-col-2 .crp-tile,.crp .crp-col-7 .crp-tile{animation-delay:.2s}
+.crp .crp-col-3 .crp-tile,.crp .crp-col-6 .crp-tile{animation-delay:.1s}
+@keyframes crp-in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.crp .crp-head{grid-row:1;grid-column:3/7;align-self:end;justify-self:center;text-align:center;position:relative;z-index:1;padding-bottom:6px}
+.crp .crp-pill{display:inline-block;padding:7px 16px;border:1px solid var(--line);border-radius:9999px;background:var(--card);
+  font-size:13px;font-weight:600;color:var(--ink)}
+.crp .crp-head h1{margin-top:14px;font-family:var(--display);font-weight:700;font-size:clamp(20px,2.45vw,36px);line-height:1.12;color:var(--ink);letter-spacing:-.01em}
+.crp .crp-head h1 span{display:block;color:var(--muted)}
+.crp .crp-intro{max-width:720px;text-align:center;margin-top:30px}
+.crp .crp-intro p{font-size:clamp(16px,1.5vw,18px);line-height:1.6;color:var(--muted)}
+.crp .crp-ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 24px;margin-top:24px}
+.crp .crp-link{font-family:var(--display);font-weight:700;font-size:15px;color:var(--ink)}
+.crp .crp-link:hover{color:var(--blue)}
+
+/* ---------- Gallery ---------- */
+.crp .crp-gallery{padding:72px 0 24px}
+.crp .crp-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+.crp .crp-bar h2{font-family:var(--display);font-weight:700;font-size:clamp(24px,2.6vw,32px);color:var(--ink)}
+.crp .crp-tabs{margin:0}
+.crp .crp-tabs small{margin-left:4px;font-size:12px;opacity:.6}
+/* Masonry: each creative keeps its own shape (square, 4:5, 9:16). */
+.crp .crp-grid{columns:4;column-gap:18px}
+.crp .crp-card{break-inside:avoid;margin:0 0 22px;display:inline-block;width:100%}
+.crp .crp-media{position:relative;overflow:hidden;border-radius:16px;background:var(--soft);box-shadow:0 14px 30px -20px rgba(15,23,42,.4)}
+.crp .crp-media button{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.crp .crp-media img,.crp .crp-media iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;display:block}
+.crp .crp-media img{transition:transform .5s ease}
+.crp .crp-media:hover img{transform:scale(1.03)}
+.crp .crp-poster{cursor:pointer!important}
+.crp .crp-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.2);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.5);transition:transform .2s ease}
+.crp .crp-play svg{margin-left:3px}
+.crp .crp-poster:hover .crp-play{transform:translate(-50%,-50%) scale(1.08)}
+.crp .crp-card figcaption{display:grid;gap:2px;padding:10px 4px 0;font-size:13px;line-height:1.35}
+.crp .crp-card figcaption b{font-family:var(--display);font-weight:700;color:var(--ink);font-size:14px}
+.crp .crp-card figcaption span{color:var(--muted)}
+
+/* ---------- CTA ---------- */
+.crp .crp-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin:48px auto 96px;padding:36px 40px;
+  border-radius:20px;background:linear-gradient(120deg,#0f172a,#1e1b4b);color:#cbd5e1}
+.crp .crp-cta h2{font-family:var(--display);font-weight:700;font-size:clamp(22px,2.4vw,30px);color:#fff}
+.crp .crp-cta p{margin-top:8px;max-width:56ch}
+
+/* ---------- Lightbox ---------- */
+.crp .crp-lb{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;background:rgba(2,6,23,.88);cursor:zoom-out;animation:crp-fade .2s ease both}
+@keyframes crp-fade{from{opacity:0}to{opacity:1}}
+.crp .crp-lb img{max-width:min(92vw,900px);max-height:82vh;width:auto;height:auto;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.crp .crp-lb-video{height:min(82vh,calc(92vw * 16 / 9));aspect-ratio:9/16;max-width:92vw;border-radius:12px;overflow:hidden;background:#000;cursor:auto;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.crp .crp-lb-video iframe{width:100%;height:100%;border:0;display:block}
+.crp .crp-lb-cap{color:#cbd5e1;font-size:14px}
+.crp .crp-lb-cap b{color:#fff;font-family:var(--display)}
+.crp .crp-lb-x{position:absolute;top:18px;right:22px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+
+@media (max-width:1100px){.crp .crp-grid{columns:3}}
+@media (max-width:820px){
+  .crp{padding-top:84px}
+  /* Phones: just the four middle columns, heading below them. */
+  .crp .crp-wall{grid-template-columns:repeat(4,minmax(0,1fr));--g:10px}
+  .crp .crp-col-1,.crp .crp-col-2,.crp .crp-col-7,.crp .crp-col-8{display:none}
+  .crp .crp-col-3{grid-column:1}.crp .crp-col-4{grid-column:2}.crp .crp-col-5{grid-column:3}.crp .crp-col-6{grid-column:4}
+  .crp .crp-col-3,.crp .crp-col-6{margin-top:24px}
+  .crp .crp-tile{border-radius:12px}
+  .crp .crp-head{grid-row:2;grid-column:1/-1;margin-top:18px}
+  .crp .crp-head h1{font-size:clamp(24px,7vw,32px)}
+  .crp .crp-grid{columns:2;column-gap:12px}
+  .crp .crp-card{margin-bottom:16px}
+  .crp .crp-card figcaption{font-size:12px}
+  .crp .crp-bar{flex-direction:column;align-items:flex-start}
+  .crp .crp-tabs{width:100%;overflow-x:auto;justify-content:flex-start}
+  .crp .crp-cta{padding:28px 24px;margin-bottom:64px}
+}
+@media (prefers-reduced-motion:reduce){.crp .crp-tile,.crp .crp-tile img.crp-swap,.crp .crp-lb{animation:none}.crp .crp-tile img,.crp .crp-media img{transition:none}}

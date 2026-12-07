@@ -43,7 +43,7 @@ export default function useLandingScripts(rootRef: RefObject<HTMLDivElement | nu
     lbImg.alt = "";
     lb.appendChild(lbImg);
     cleanups.push(() => lb.remove());
-    root.querySelectorAll<HTMLImageElement>(".proof-shot img,.win img,.tst figure img").forEach((im) => {
+    root.querySelectorAll<HTMLImageElement>(".proof-shot img,.win img,.tst figure img,.cr-tile img").forEach((im) => {
       on(im, "click", () => {
         lbImg.src = im.src;
         lbImg.alt = im.alt;
