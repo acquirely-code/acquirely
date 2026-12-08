@@ -53,8 +53,210 @@ const TARGETING_POST = "/blog/broad-targeting-vs-interest-targeting-meta";
 const NOT_SPENDING_POST = "/blog/meta-ads-not-spending";
 const ABO_CBO_POST = "/blog/abo-vs-cbo-meta-ads";
 const OVERLAP_POST = "/blog/audience-overlap-meta-ads";
+const ROAS_DROP_POST = "/blog/stop-roas-drop-winning-ad-fatigue";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "stop-roas-drop-winning-ad-fatigue",
+    title: "How to Stop a ROAS Drop When Your Winning Ad Starts Fatiguing",
+    metaTitle: "How to Stop a ROAS Drop When Your Winning Meta Ad Fatigues",
+    metaDescription:
+      "Your best Meta ad is fading? Don't pause it. Learn how to cut its spend gradually and stop a sharp ROAS drop, with the method we use across 20+ accounts.",
+    excerpt:
+      "Pausing a fading winner often turns a small ROAS dip into a sharp drop. How to scale it down gradually with spend limits, and make sure new creatives can take over.",
+    date: "2026-12-08",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/stop-roas-drop-winning-ad-fatigue.webp",
+    image: {
+      src: "/blog/stop-roas-drop-winning-ad-fatigue.webp",
+      alt: "How to stop a ROAS drop when a winning Meta ad starts fatiguing",
+      title: "How to Stop a ROAS Drop When Your Winning Ad Starts Fatiguing",
+      description: "A winning Meta ad starting to fatigue, and how to protect ROAS while it fades.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "Read this before you pause your best-performing ad, because switching it off is often what turns a small ROAS dip into a sharp drop.",
+      {
+        type: "callout",
+        text: "**Quick answer:** To stop a ROAS drop when your winning ad starts fatiguing, **don't pause it straight away**. Reduce its share of the budget gradually, using an ad set spending limit, so other ad sets can take over. Pausing a creative that drives most of your conversions removes them overnight, and ROAS often falls further.",
+      },
+      "Most advice on creative fatigue says the same thing: when performance drops, refresh or pause the ad. That works for small ads. It can backfire badly for a winner that carries most of your account.",
+      "In this guide, you will learn the method we use across the 20+ ad accounts we manage at Acquirely for [D2C and ecommerce brands](/ecommerce) and [lead-gen businesses](/lead-gen). It is part of our A3 Flywheel, and we call it update 1.2.",
+      "You will learn:",
+      {
+        type: "ul",
+        items: [
+          "Why Meta concentrates budget on a few winners, and why that creates risk",
+          "Why pausing a declining winner can make ROAS worse",
+          "How to scale a fatiguing winner down gradually, step by step",
+          "How to make sure new creatives are ready to take over",
+        ],
+      },
+      `Want the full account setup first? Read our guide to the [best Meta Ad structure after the Andromeda update](${STRUCTURE_POST}).`,
+      { type: "toc" },
+
+      { type: "h2", text: "Why winning Meta ads cause sudden ROAS drops" },
+      "A sudden ROAS drop after a winning ad fatigues usually happens because **too much of your account depends on that one ad**. Meta often gives most of the budget to a handful of winners. When one of them weakens and you pause it, the account loses a big source of conversions all at once.",
+      { type: "h3", text: "The pattern we see again and again" },
+      "Here is what typically happens in a CBO campaign:",
+      {
+        type: "ol",
+        items: [
+          "**Meta concentrates budget.** Around 70% of the campaign budget goes to just three or four creatives.",
+          "**They perform for months.** These ads can deliver strong results for a long time.",
+          "**One starts to slip.** After four or five months, a creative keeps getting the same spend, or even more, while its ROAS slides from 4.5 to 3.5.",
+          "**The instinct is to pause it.** It looks like the obvious fix.",
+          "**ROAS falls further.** After the pause, account ROAS can drop from 3.5 to around 2.",
+        ],
+      },
+      { type: "h3", text: "Why pausing makes it worse" },
+      "A ROAS of 3.5 is lower than before, but it is still producing a large share of your sales. When you pause it:",
+      {
+        type: "ul",
+        items: [
+          "**Those conversions disappear overnight.** Nothing else in the account is ready to replace them.",
+          "**The budget has to go somewhere.** Meta pushes it into ad sets that have never handled that much spend, often at weaker efficiency.",
+          "**Learning gets disrupted.** A big, sudden change to how budget flows can unsettle the whole campaign.",
+        ],
+      },
+      "The key lesson: **a declining ROAS does not always mean a winning creative should be paused immediately.** First, reduce its share of spend gradually, and give other ad sets the chance to absorb the budget.",
+
+      { type: "h2", text: "Signs your winning ad is starting to fatigue" },
+      "Creative fatigue on a winner is usually slow, not sudden. Look for several of these signs together, over a few weeks:",
+      {
+        type: "ul",
+        items: [
+          "☐ **ROAS trending down** week after week, not just one bad day",
+          "☐ **Spend staying the same or rising** while results weaken",
+          "☐ **Frequency climbing** as the same people see the ad again and again",
+          "☐ **Click-through rate falling** compared with the ad's own history",
+          "☐ **Cost per result rising** steadily",
+          "☐ **The ad has run for several months** and still takes a large share of the budget",
+        ],
+      },
+      { type: "h3", text: "When should you act?" },
+      "Act when you see a **sustained trend**, not a single dip. Daily Meta results swing naturally with competition, demand and auction conditions.",
+      "A useful check before you change anything:",
+      {
+        type: "table",
+        head: ["Question", "If yes"],
+        rows: [
+          ["Has ROAS declined for two or more weeks in a row?", "The decline is likely real"],
+          ["Is this creative taking a big share of campaign spend?", "Use the gradual method below, not a pause"],
+          ["Do you have new creatives in the account that are already getting some spend?", "Redistribution will be easier"],
+          ["Is the drop account-wide rather than just this ad?", "Check for seasonality, tracking or offer issues first"],
+        ],
+      },
+
+      { type: "h2", text: "The fix: redistribute spend gradually" },
+      "The fix is to **lower the fatiguing winner's share of spend step by step**, instead of switching it off. You do this with a **maximum ad set spending limit** in your CBO campaign. Each step pushes a little more budget to other ad sets, so the account never loses a big source of conversions all at once.",
+      `How you do it depends on how your ad set is built. (New to budget types? See [ABO vs CBO on Meta Ads](${ABO_CBO_POST}).)`,
+      { type: "h3", text: "Scenario 1: The ad set has one creative" },
+      "This is the simpler case, and why we launch creative batches in separate ad sets.",
+      {
+        type: "ol",
+        items: [
+          "**Check its share of the campaign budget.** For example, the ad set is taking 60% of total campaign spend.",
+          "**Set a maximum spend limit slightly below that.** Around 50% of the campaign budget is a good first step.",
+          "**Lower the limit gradually over time.** Reduce it in small steps, not big jumps.",
+          "**Monitor results after each step.** Watch account ROAS and conversions, not just this ad set.",
+        ],
+      },
+      { type: "h3", text: "Worked example" },
+      "An illustration with round numbers. Adjust the steps to your own account. A Prospecting CBO campaign spends ₹50,000 a day. One fatiguing winner takes about ₹30,000 of it, which is 60%.",
+      {
+        type: "table",
+        head: ["Stage", "Maximum spend limit on the winner", "Share of campaign", "Budget freed for other ad sets"],
+        rows: [
+          ["Today", "No limit", "~60% (₹30,000)", "None"],
+          ["Step 1", "₹25,000", "~50%", "~₹5,000"],
+          ["Step 2", "₹20,000", "~40%", "~₹10,000"],
+          ["Step 3", "₹15,000", "~30%", "~₹15,000"],
+        ],
+      },
+      "Give each step several days before the next one, so you can see how the rest of the account absorbs the budget. Meta treats ad set spending limits as daily averages, so expect some daily variation.",
+      { type: "h3", text: "Scenario 2: The ad set has multiple creatives" },
+      "Ad set spending limits work on the whole ad set, not one ad inside it. So if your winner shares an ad set with other creatives, you need to separate it first.",
+      {
+        type: "ol",
+        items: [
+          "**Duplicate the individual creatives into a new ad set.** Keep them together, but now in a structure you control.",
+          "**Pause the original ad set.**",
+          "**Apply the same gradual spend reduction** to the new ad set, using a maximum spend limit.",
+          "**Monitor delivery and performance closely** as spend shifts between ad sets.",
+        ],
+      },
+      "Avoid abrupt changes at every stage. The aim is a smooth handover, not a sudden switch.",
+      { type: "h3", text: "The core principle" },
+      {
+        type: "callout",
+        text: "**Never switch off a major winning creative abruptly just because its ROAS has started to decline.** Reduce your dependence on it gradually, and let other ad sets take on more spend. You protect today's results while making room for tomorrow's winners.",
+      },
+
+      { type: "h2", text: "Make sure something is ready to take over" },
+      "Gradual redistribution only works if other ad sets can absorb the budget well. That means your creative pipeline has to be running **before** a winner starts to fade.",
+      "We use three creative systems every week:",
+      {
+        type: "ol",
+        items: [
+          "**Competitor-inspired research.** Review the ad libraries of at least five competitors and adapt the angles, hooks and formats that seem to be working.",
+          "**Net-new concepts.** Completely original ideas, new messaging and new visual directions.",
+          "**Winning creative iteration.** Work out why your winner works, then create variations of its hook, opening scene, headline, offer, visuals, copy, CTA or format.",
+        ],
+      },
+      "The third system matters most here. A fresh version of a fading winner is often the best candidate to take over its budget.",
+      `Each new batch goes into its own ad set with a temporary minimum spend, so it actually gets delivery. More on that in [why your new Meta ads aren't spending](${NOT_SPENDING_POST}). You can also see the kind of creatives we test in our [creative portfolio](/creatives).`,
+
+      { type: "h2", text: "5 mistakes that turn a dip into a drop" },
+      {
+        type: "ol",
+        items: [
+          "**Pausing the winner overnight.** The most common mistake, and the most expensive one.",
+          "**Cutting its spend in one big jump.** Going from 60% to 10% in a single change is almost as disruptive as pausing.",
+          "**Reacting to one bad day.** Wait for a sustained trend before changing anything.",
+          "**Having no new creatives ready.** If nothing else in the account can take the budget, redistribution has nowhere to go.",
+          '**Duplicating the winner to "refresh" it.** A copy of the same ad usually fatigues just as fast. Iterate on the idea instead.',
+        ],
+      },
+      "The bigger lesson is about risk. If three or four creatives carry 70% of your results, plan for the day they fade, long before it comes.",
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Should I pause a winning Meta ad when its ROAS drops?",
+            a: "No, you should not pause a winning Meta ad the moment its ROAS drops, especially if it takes a large share of your budget. Pausing removes a major source of conversions overnight, and account ROAS can fall even further. Reduce its share of spend gradually instead, so other ad sets can take over.",
+          },
+          {
+            q: "Why did my ROAS drop after I paused my best ad?",
+            a: "Your ROAS likely dropped after pausing your best ad because that ad was still producing a big share of your conversions, even at lower efficiency. Once it stopped, the budget moved to ad sets that were not ready for that much spend. Gradual redistribution avoids this sudden gap.",
+          },
+          {
+            q: "How do I reduce spend on one Meta ad in a CBO campaign?",
+            a: "To reduce spend on one Meta ad in a CBO campaign, put it in its own ad set and use a maximum ad set spending limit. If the ad shares an ad set with others, duplicate the creatives into a new ad set first, pause the original, then lower the new ad set's limit step by step.",
+          },
+          {
+            q: "How long does a winning Meta ad last?",
+            a: "There is no fixed lifespan for a winning Meta ad. In our accounts, strong winners can perform for several months before ROAS starts to slide, often after four or five months. Watch for a sustained trend in ROAS, frequency and click-through rate rather than relying on a set number of days.",
+          },
+          {
+            q: "How do I know if it's creative fatigue or something else?",
+            a: "Creative fatigue usually shows as one ad declining while frequency rises and click-through rate falls. If ROAS drops across the whole account at the same time, look at other causes first, such as seasonality, tracking issues, offer changes or website problems, before changing your winner's spend.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Worried about a winner that's starting to slip?" },
+      "The right moves depend on how much of your account depends on that ad, and what is ready to replace it.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will review your budget concentration, creative pipeline and structure against the A3 Flywheel, and plan a safe handover.`,
+    ],
+  },
   {
     slug: "audience-overlap-meta-ads",
     title: "Audience Overlap on Meta Ads: How to Find and Fix It in 5 Easy Steps",
@@ -1285,6 +1487,7 @@ export const blogPosts: BlogPost[] = [
       },
       "Avoid abrupt changes that could disrupt results.",
       "**Core principle:** never switch off a major winner abruptly. Reduce dependence on it gradually and let other ad sets take on more spend.",
+      `For the full method, with a worked example and the warning signs to watch, read [how to stop a ROAS drop when your winning ad starts fatiguing](${ROAS_DROP_POST}).`,
 
       { type: "h2", text: "The A3 Flywheel checklist" },
       "Use this as your quick reference:",
