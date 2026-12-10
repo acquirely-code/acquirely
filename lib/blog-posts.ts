@@ -54,8 +54,239 @@ const NOT_SPENDING_POST = "/blog/meta-ads-not-spending";
 const ABO_CBO_POST = "/blog/abo-vs-cbo-meta-ads";
 const OVERLAP_POST = "/blog/audience-overlap-meta-ads";
 const ROAS_DROP_POST = "/blog/stop-roas-drop-winning-ad-fatigue";
+const DAY_BUDGET_POST = "/blog/day-of-week-budgeting-meta-ads";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "day-of-week-budgeting-meta-ads",
+    title: "Day-of-Week Budgeting on Meta Ads: How to Spend More on Your Best Days",
+    metaTitle: "Day-of-Week Budgeting on Meta Ads: Spend More on Best Days",
+    metaDescription:
+      "Stop spending the same on Meta every day. Use 90 days of data to find your best and weakest days, then shift budget, with a full worked example.",
+    excerpt:
+      "Some days of the week earn far more than others. How to find your best and weakest days with 90 days of data, then move budget between them without spending more.",
+    date: "2026-12-10",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/day-of-week-budgeting-meta-ads.webp",
+    image: {
+      src: "/blog/day-of-week-budgeting-meta-ads.webp",
+      alt: "Day-of-week budgeting on Meta Ads: ROAS by weekday",
+      title: "Day-of-Week Budgeting on Meta Ads: How to Spend More on Your Best Days",
+      description: "A weekly calendar comparing Meta Ads performance by day, with the best days highlighted.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "If you spend the same amount on Meta Ads every single day, keep reading, because some of your days are probably earning far more than others, and your budget doesn't know it yet.",
+      {
+        type: "callout",
+        text: "**Quick answer:** **Day-of-week budgeting on Meta Ads** means moving budget away from days that consistently perform worst and towards days that consistently perform best. Use at least 90 days of data, group days into best, neutral and weak, then cut weak days by about 50% and add that budget to your best days. Your weekly total stays the same.",
+      },
+      "We call this **Micro Analysis**. It is the third part of the A3 Flywheel, the framework we run across the 20+ ad accounts we manage at Acquirely.",
+      "In this guide, you will learn:",
+      {
+        type: "ul",
+        items: [
+          "Why Meta performance changes by day of the week",
+          "How to pull and read 90 days of day-of-week data",
+          "How to classify your best, neutral and weak days",
+          "A full worked example, with the new budget split",
+          "How to apply it in Ads Manager without disrupting your campaigns",
+        ],
+      },
+      `Want to see how this fits into a full account setup? Read our guide to the [best Meta Ad structure after the Andromeda update](${STRUCTURE_POST}).`,
+      { type: "toc" },
+
+      { type: "h2", text: "Why does Meta Ads performance change by day of the week?" },
+      "Meta Ads performance changes by day of the week because **your customers behave differently on different days**. Paydays, weekends, work routines and shopping habits all shift when people browse and buy. Competition in the auction also varies by day, so the same budget can buy better or worse results depending on the day.",
+      "Our core logic is simple: **Meta does not perform the same way every day of the week, so why spend the same amount every day?**",
+      "When we analyse a longer period of account data, clear day-of-week patterns often appear. For example:",
+      {
+        type: "ul",
+        items: [
+          "Some days consistently deliver **5+ ROAS**",
+          "Some days consistently sit around **4 ROAS**, close to average",
+          "Some days consistently fall to around **2.5 ROAS**",
+        ],
+      },
+      "If the same days keep winning and the same days keep losing, an equal daily budget is not the most efficient way to spend.",
+
+      { type: "h2", text: "What is Micro Analysis?" },
+      "**Micro Analysis** is our method for **redistributing the same weekly budget** across the days of the week, based on at least 90 days of performance data. We spend less on consistently weak days and more on consistently strong ones.",
+      "The principle behind it:",
+      {
+        type: "callout",
+        text: "**Spend less when historical efficiency is consistently weak, and spend more when the odds of stronger returns are historically higher.**",
+      },
+      "The goal is not to cut your overall budget. It is to spend the same budget more intelligently across the week.",
+
+      { type: "h2", text: "How to find your best days: step by step" },
+      { type: "h3", text: "Step 1: Pull at least 90 days of daily data" },
+      "In Ads Manager, set the date range to the last 90 days or more, then use **Breakdown → By time → Day** to see one row per day. Export it to a spreadsheet with these columns:",
+      {
+        type: "ul",
+        items: [
+          "Date",
+          "Amount spent",
+          "Purchase conversion value (or leads, for lead-gen accounts)",
+          "Purchases or results",
+        ],
+      },
+      "Use the account or main prospecting campaign level, so you are looking at the full picture.",
+      { type: "h3", text: "Why 90 days?" },
+      "You need **at least 90 days of historical data** before calling any day consistently strong or weak. Daily Meta performance naturally swings with competition, demand, seasonality, auction conditions and customer behaviour.",
+      "Ninety days gives you around 13 Mondays, 13 Tuesdays and so on. That is enough to tell a recurring pattern from a temporary blip. A couple of weeks is not.",
+      { type: "h3", text: "Step 2: Group the data by weekday" },
+      'Add a column for the day of the week. In Google Sheets or Excel, **=TEXT(A2,"dddd")** turns a date into its weekday name.',
+      "Then, for each weekday, add up the total spend and total revenue across all 90 days.",
+      { type: "h3", text: "Step 3: Calculate ROAS for each weekday" },
+      "For each weekday, divide **total revenue by total spend**. Don't average the daily ROAS figures, because one tiny-spend day with a lucky sale can distort the average.",
+      "For lead-gen accounts, use cost per lead instead: total spend divided by total leads.",
+      { type: "h3", text: "Step 4: Check that the pattern is consistent" },
+      "A strong total can still come from one or two unusual days, such as a sale or a holiday. So for each weekday, count how many of the 13 weeks it beat or missed that week's average.",
+      "A day that came in below average in most weeks is a genuine weak day. A day that was only weak because of one bad week is not.",
+      { type: "h3", text: "Step 5: Classify every day into three groups" },
+      {
+        type: "table",
+        head: ["Group", "What it means"],
+        rows: [
+          ["🟢 **Best performing days**", "Consistently stronger ROAS and better overall efficiency"],
+          ["🟡 **Neutral days**", "Generally perform around the account average"],
+          ["🔴 **Weak performing days**", "Consistently lower ROAS than the rest of the week"],
+        ],
+      },
+      { type: "h3", text: "Step 6: Move budget from weak days to best days" },
+      "Reduce the budget on weak days by **about 50%**, and add that budget to your best days. Leave neutral days as they are. Your weekly total should stay the same.",
+
+      { type: "h2", text: "Worked example: Micro Analysis on a ₹70,000 weekly budget" },
+      "An illustration with round numbers, so you can follow the maths. Your own days and figures will differ.",
+      "A D2C brand spends **₹10,000 a day**, so ₹70,000 a week. After pulling 90 days of data and grouping it by weekday, here is what it finds.",
+      { type: "h3", text: "Step 1: ROAS by weekday over 90 days" },
+      {
+        type: "table",
+        head: ["Day", "ROAS (90 days)", "Weeks below average (out of 13)", "Group"],
+        rows: [
+          ["Monday", "4.1", "5", "🟡 Neutral"],
+          ["Tuesday", "2.6", "11", "🔴 Weak"],
+          ["Wednesday", "4.0", "6", "🟡 Neutral"],
+          ["Thursday", "4.2", "5", "🟡 Neutral"],
+          ["Friday", "5.2", "2", "🟢 Best"],
+          ["Saturday", "5.4", "1", "🟢 Best"],
+          ["Sunday", "2.5", "12", "🔴 Weak"],
+        ],
+      },
+      "Tuesday and Sunday were below average in almost every week, so they are genuine weak days. Friday and Saturday beat the average in almost every week, so they are genuine best days.",
+      { type: "h3", text: "Step 2: The new budget split" },
+      "Cut each weak day by 50%, and give the freed budget to the best days.",
+      {
+        type: "table",
+        head: ["Day", "Before", "After", "Change"],
+        rows: [
+          ["Monday", "₹10,000", "₹10,000", "No change"],
+          ["Tuesday", "₹10,000", "₹5,000", "−50%"],
+          ["Wednesday", "₹10,000", "₹10,000", "No change"],
+          ["Thursday", "₹10,000", "₹10,000", "No change"],
+          ["Friday", "₹10,000", "₹15,000", "+50%"],
+          ["Saturday", "₹10,000", "₹15,000", "+50%"],
+          ["Sunday", "₹10,000", "₹5,000", "−50%"],
+          ["**Weekly total**", "**₹70,000**", "**₹70,000**", "**Same budget**"],
+        ],
+      },
+      { type: "h3", text: "Step 3: What it could mean for results" },
+      {
+        type: "table",
+        head: ["Metric", "Before", "After (if ROAS holds)"],
+        rows: [
+          ["Weekly spend", "₹70,000", "₹70,000"],
+          ["Weekly revenue", "₹2,80,000", "₹3,07,500"],
+          ["Blended ROAS", "4.0", "About 4.4"],
+        ],
+      },
+      "That is roughly ₹27,500 more revenue a week from the same spend, **if each day's ROAS held at its historical level**.",
+      "In practice, it usually won't hold fully. Spending 50% more on a day often makes that extra spend a little less efficient. Treat this as the best case, and measure the real result over the next few weeks.",
+
+      { type: "h2", text: "How to apply day-of-week budgets in Ads Manager" },
+      "You have two practical options with a daily budget.",
+      { type: "h3", text: "Option 1: Automated rules (recommended)" },
+      "Meta's automated rules can change budgets on a custom schedule. Set up one rule per change, for example:",
+      {
+        type: "ul",
+        items: [
+          "**Tuesday, early morning:** set the campaign daily budget to ₹5,000 (weak day)",
+          "**Wednesday, early morning:** set it back to ₹10,000",
+          "**Friday, early morning:** set it to ₹15,000 (best days, Friday and Saturday)",
+          "**Sunday, early morning:** set it to ₹5,000 (weak day)",
+          "**Monday, early morning:** set it back to ₹10,000",
+        ],
+      },
+      "Check each rule in its first week to make sure it fired at the right time, in your ad account's time zone.",
+      { type: "h3", text: "Option 2: Change budgets manually" },
+      "If you only have a few weak and best days, a calendar reminder and a manual budget change each morning works fine. It is slower, but easy to control.",
+      { type: "h3", text: "Why not use ad scheduling?" },
+      "Meta's ad scheduling, or dayparting, only works with **lifetime budgets**, and it switches delivery on or off. Micro Analysis is about spending **less** on weak days, not zero. Weak days still bring in sales, just less efficiently.",
+      { type: "h3", text: "A note on how Meta paces daily budgets" },
+      "Meta treats a daily budget as an average across the week. It can spend more than your daily budget on a good day and less on a slow one. So Meta already shifts some spend between days. Micro Analysis pushes that further, based on your own 90-day history.",
+
+      { type: "h2", text: "5 mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Using too little data.** Two or three weeks will mislead you. Wait for 90 days.",
+          "**Averaging daily ROAS.** Always divide total revenue by total spend for each weekday.",
+          "**Cutting weak days to zero.** Reduce them by about half instead. They still contribute sales.",
+          "**Cutting the weekly budget by accident.** Every rupee taken from a weak day should move to a best day.",
+          "**Setting it and forgetting it.** Patterns change with seasons, offers and audiences. Recheck your days every one to three months.",
+        ],
+      },
+
+      { type: "h2", text: "When not to use day-of-week budgeting" },
+      {
+        type: "ul",
+        items: [
+          "**New accounts** with less than 90 days of steady data",
+          "**Low-volume accounts** with only a few conversions a week, where daily results are mostly noise",
+          "**Sale periods and festive seasons**, when normal weekday patterns don't apply",
+          "**Accounts with no clear pattern**, where every day sits close to average. If nothing is consistently weak, keep the budget even.",
+        ],
+      },
+      `Want more ways to get efficiency from the same budget? See [how to stop a ROAS drop when your winning ad starts fatiguing](${ROAS_DROP_POST}).`,
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the best day to run Meta Ads?",
+            a: "There is no single best day to run Meta Ads for every brand. It depends on when your own customers browse and buy. The only reliable answer comes from your account: pull at least 90 days of daily data, calculate ROAS for each weekday, and check which days are consistently stronger.",
+          },
+          {
+            q: "How much data do you need for day-of-week budgeting?",
+            a: "You need at least 90 days of data for day-of-week budgeting on Meta Ads. That gives you around 13 of each weekday, enough to separate a real pattern from temporary swings caused by competition, seasonality or auction conditions. Decisions based on two or three weeks are usually misleading.",
+          },
+          {
+            q: "How much should you cut on weak days?",
+            a: "Cut budget on consistently weak days by about 50%, and move that budget to your consistently best days. Don't cut weak days to zero, because they still bring in sales. Neutral days stay the same, and your total weekly budget should not change.",
+          },
+          {
+            q: "Can you schedule Meta ads to run only on certain days?",
+            a: "Yes, but Meta's ad scheduling only works with lifetime budgets, and it turns delivery fully on or off for the chosen days and hours. For day-of-week budgeting with a daily budget, use automated rules that change your budget on set days instead.",
+          },
+          {
+            q: "Does changing budgets every day hurt Meta's learning?",
+            a: "Big, frequent budget changes can disrupt delivery, so keep them moderate and predictable. Micro Analysis uses the same planned changes every week, such as half budget on weak days, rather than random daily edits. Watch results for the first few weeks, and adjust if performance becomes unstable.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Want us to run Micro Analysis on your account?" },
+      "We look at your day-of-week patterns as part of every account review.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will analyse your last 90 days, show you your best and weakest days, and map out a new weekly budget split based on the A3 Flywheel.`,
+    ],
+  },
   {
     slug: "stop-roas-drop-winning-ad-fatigue",
     title: "How to Stop a ROAS Drop When Your Winning Ad Starts Fatiguing",
@@ -1453,6 +1684,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h3", text: "Why do you need 90 days of data?" },
       "You need **at least 90 days of historical data** before calling any day consistently strong or weak. Daily Meta performance swings with competition, demand, seasonality, auction conditions and customer behaviour. Ninety days covers enough Mondays, Tuesdays and every other weekday to separate a real pattern from noise.",
       "The principle is simple. Spend less when efficiency is consistently weak, and spend more when the odds of strong returns are historically higher.",
+      `For the full method, with a worked example and Ads Manager setup, read [day-of-week budgeting on Meta Ads](${DAY_BUDGET_POST}).`,
 
       { type: "h2", text: "What to do when a winning creative's ROAS starts dropping" },
       "This is update 1.2 to the A3 Flywheel, and it protects you from a common mistake.",
