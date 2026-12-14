@@ -134,7 +134,7 @@ const markup = `
       </div>
       <div class="stats">
         <div class="stat"><b>20+</b><span>D2C and lead-gen brands scaled with the A3 Flywheel</span></div>
-        <div class="stat"><b>5x</b><span>Revenue growth for a D2C puzzle brand in one quarter</span></div>
+        <div class="stat"><b>2x</b><span>Revenue growth for a D2C puzzle brand in one quarter</span></div>
         <div class="stat"><b>98.7%</b><span>Drop in cost per lead for a fintech marketplace</span></div>
         <div class="stat"><b>₹30Cr+</b><span>Ad spend managed by the founding team</span></div>
       </div>

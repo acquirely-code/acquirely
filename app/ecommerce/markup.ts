@@ -84,7 +84,7 @@ const markup = `
       <p style="color:var(--orange);font-weight:600;margin-top:10px">Here's what happened next.</p>
       <p style="font-size:14.5px;margin-top:6px">No vanity metrics. Just real numbers from real accounts.</p>
     </div>
-    <div class="rcs"><div class="rc reveal"><div class="rc-who"><b>TacTow</b><small>D2C puzzles · monthly revenue</small></div><div class="rc-mv"><s>₹8L →</s><b>₹40L</b></div><span class="rc-t">90 days</span></div><div class="rc reveal"><div class="rc-who"><b>Gharaana</b><small>Furniture · monthly revenue</small></div><div class="rc-mv"><s>₹20L →</s><b>₹57L</b></div><span class="rc-t">5 months</span></div><div class="rc reveal"><div class="rc-who"><b>Patoola</b><small>Fashion · monthly revenue</small></div><div class="rc-mv"><s>₹3.5L →</s><b>₹10L</b></div><span class="rc-t">2 months</span></div><div class="rc reveal"><div class="rc-who"><b>Creste Kids</b><small>DIY kits · ROAS</small></div><div class="rc-mv"><s>2.07 →</s><b>3.65</b></div><span class="rc-t">2 months</span></div></div>
+    <div class="rcs"><div class="rc reveal"><div class="rc-who"><b>TacTow</b><small>D2C puzzles · monthly revenue</small></div><div class="rc-mv"><s>₹12L →</s><b>₹24L</b></div><span class="rc-t">90 days</span></div><div class="rc reveal"><div class="rc-who"><b>Gharaana</b><small>Furniture · monthly revenue</small></div><div class="rc-mv"><s>₹20L →</s><b>₹57L</b></div><span class="rc-t">5 months</span></div><div class="rc reveal"><div class="rc-who"><b>Patoola</b><small>Fashion · monthly revenue</small></div><div class="rc-mv"><s>₹3.5L →</s><b>₹10L</b></div><span class="rc-t">2 months</span></div><div class="rc reveal"><div class="rc-who"><b>Creste Kids</b><small>DIY kits · ROAS</small></div><div class="rc-mv"><s>2.07 →</s><b>3.65</b></div><span class="rc-t">2 months</span></div></div>
   </div>
 </section>
 
@@ -101,7 +101,7 @@ const markup = `
       <!-- TacTow -->
       <article class="card case reveal">
         <div class="case-data">
-          <div class="k"><small>Result</small><b class="grad">5x</b><span>Monthly revenue in 90 days</span></div>
+          <div class="k"><small>Result</small><b class="grad">2x</b><span>Monthly revenue in 90 days</span></div>
           <div class="proofs">
             <figure class="proof-shot"><img src="/ecommerce/img/15-tactow-shopify-dashboard-26-1-lakh-total.jpg" alt="TacTow Shopify dashboard: ₹26.1 lakh total sales, Sep 13 to Oct 13 2026, up 53%" loading="lazy"><figcaption><b>Shopify</b> Total sales, last 30 days, vs previous period</figcaption></figure>
             <figure class="proof-shot"><img src="/ecommerce/img/16-tactow-meta-ads-manager-768-website-purc.jpg" alt="TacTow Meta Ads Manager: 768 website purchases, ₹22.7 lakh purchase value, 3.83 ROAS, last 30 days" loading="lazy"><figcaption><b>Meta Ads Manager</b> Last 30 days, 13 Sep – 12 Oct 2026</figcaption></figure>
@@ -110,11 +110,11 @@ const markup = `
         </div>
         <div class="case-body">
           <div class="case-top"><span class="num">01</span><span class="chip">Toys &amp; puzzles · D2C</span></div>
-          <h3>From ₹8L to ₹40L per month in 90 days</h3>
+          <h3>From ₹12L to ₹24L per month in 90 days</h3>
           <dl class="facts">
             <div><dt>Client</dt><dd>TacTow, 3D wooden mechanical puzzles made in Bengaluru</dd></div>
-            <div><dt>Starting point</dt><dd>₹8L/month, built by the founder on his own</dd></div>
-            <div><dt>90-day result</dt><dd><b>₹40L/month. 5x revenue in one quarter.</b></dd></div>
+            <div><dt>Starting point</dt><dd>₹12L/month, built by the founder on his own</dd></div>
+            <div><dt>90-day result</dt><dd><b>₹24L/month. 2x revenue in one quarter.</b></dd></div>
           </dl>
           <p class="story">We first worked with TacTow's founder in 2025 on his earlier gaming brand, Old School Station, until a factory fire shut it down. When he launched TacTow and was ready to scale fast, he came back. We consolidated the ad accounts, built spend around the proven hero product, and ran the A3 Flywheel: one Prospecting CBO, a new creative Pack every week, and a creative engine that turned a single winning creator ad into a steady stream of iterations.</p>
           <!-- QUOTE: TacTow founder -->
@@ -490,7 +490,7 @@ const markup = `
       <h2>Questions founders ask us</h2>
     </div>
     <div class="faq">
-      <details><summary>How quickly will I see results?</summary><p>First winning creatives usually show up in 3–6 weeks. Structured scaling follows once we have a baseline. TacTow went 5x in one quarter; Creste moved in two months.</p></details>
+      <details><summary>How quickly will I see results?</summary><p>First winning creatives usually show up in 3–6 weeks. Structured scaling follows once we have a baseline. TacTow doubled revenue in one quarter; Creste moved in two months.</p></details>
       <details><summary>How soon do campaigns go live?</summary><p>As soon as ad account access, pixel checks and your first creative Pack are done. We'll give you an exact date on the diagnosis call.</p></details>
       <details><summary>What if we don't hit our ROAS targets?</summary><p>We give the system 75–90 days, because Micro Analysis needs 90 days of your data. Along the way, every scale or cut decision is shown to you with the numbers behind it, so you always know where you stand.</p></details>
       <details><summary>Are creatives included?</summary><p>Yes. A weekly creative Pack, plus influencer management, is part of the fee. Product shoots and paid creator fees are billed separately.</p></details>
