@@ -55,8 +55,240 @@ const ABO_CBO_POST = "/blog/abo-vs-cbo-meta-ads";
 const OVERLAP_POST = "/blog/audience-overlap-meta-ads";
 const ROAS_DROP_POST = "/blog/stop-roas-drop-winning-ad-fatigue";
 const DAY_BUDGET_POST = "/blog/day-of-week-budgeting-meta-ads";
+const CREATIVE_TEST_POST = "/blog/how-to-test-meta-ad-creatives";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "how-to-test-meta-ad-creatives",
+    title: "How to Test Meta Ad Creatives in 7 Easy Steps",
+    metaTitle: "How to Test Meta Ad Creatives in 7 Easy Steps (2026)",
+    metaDescription:
+      "Learn how to test Meta ad creatives with a weekly Pack system: build distinct ads, launch them in a new ad set, and give each a fair 7-day test.",
+    excerpt:
+      "The weekly creative testing system we run across 20+ ad accounts: build a Pack of genuinely different ads, launch it in its own ad set, and give it a fair 7-day test.",
+    date: "2026-12-14",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/how-to-test-meta-ad-creatives.webp",
+    image: {
+      src: "/blog/how-to-test-meta-ad-creatives.webp",
+      alt: "How to test Meta ad creatives in 7 easy steps",
+      title: "How to Test Meta Ad Creatives in 7 Easy Steps",
+      description: "A marketer reviewing a Pack of three different Meta ad creatives, with the winning ad marked.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "Read this before you launch your next batch of ads, because most creative tests on Meta never get a fair chance to prove anything.",
+      {
+        type: "callout",
+        text: "**Quick answer:** To **test Meta ad creatives**, launch a new batch of genuinely different ads every week, called a **Pack**, in its **own new ad set** inside a broad Prospecting CBO campaign. Give that ad set a minimum spend of about 1× your target Cost Per Result for 7 days, then remove it and let Meta decide which ads win.",
+      },
+      "This is the weekly creative testing system we run across the 20+ ad accounts we manage at Acquirely. It is part of our A3 Flywheel.",
+      "In this guide, you will learn:",
+      {
+        type: "ul",
+        items: [
+          "Why most creative testing on Meta fails",
+          "What a weekly Pack is, and how to build one",
+          "The exact 7-step process, from idea to winner",
+          "A simple weekly calendar you can follow",
+          "How to judge a winner and what to do next",
+        ],
+      },
+      `Want to see where creative testing fits in the full account? Read our guide to the [best Meta Ad structure after the Andromeda update](${STRUCTURE_POST}).`,
+      { type: "toc" },
+
+      { type: "h2", text: "Why most Meta creative testing fails" },
+      "Most Meta creative tests fail for one of three reasons:",
+      {
+        type: "ul",
+        items: [
+          "**The new ads never get spend.** Meta keeps sending budget to older ad sets with a proven history, so new creatives barely deliver.",
+          "**New ads are dropped into old ad sets.** Meta keeps backing the existing winner, and the change can also disrupt it.",
+          '**The "new" ads aren\'t really new.** Ten versions of the same image with different background colours is one idea, not ten. After the Andromeda update, Meta needs genuinely different concepts.',
+        ],
+      },
+      "The result is the same every time: you spend money making creatives, and learn almost nothing from them.",
+
+      { type: "h2", text: "What is a creative Pack?" },
+      "A **Pack** is the batch of new creatives you launch each week. Every Pack goes into its **own new ad set**, with the same broad audience as your other prospecting ad sets.",
+      "Why a new ad set every week, if the audience is the same? Because **you protect what is already working**. Once an ad set has found strong creatives, adding new ones can change how Meta distributes its budget and reduce spend on the winners. A separate ad set lets you test new ideas without disturbing them.",
+      {
+        type: "table",
+        head: ["Element", "How we set it up"],
+        rows: [
+          ["Campaign", "One Prospecting CBO campaign"],
+          ["Audience", "Broad, with all past buyers excluded"],
+          ["New creatives each week", "One Pack"],
+          ["Where a Pack goes", "A brand-new ad set"],
+          ["Fair test", "Minimum spend of about 1× target Cost Per Result for 7 days"],
+          ["Scaling", "Winners scale inside the same campaign through CBO"],
+        ],
+      },
+
+      { type: "h2", text: "How to test Meta ad creatives in 7 easy steps" },
+      { type: "h3", text: "Step 1: Gather ideas from three sources" },
+      "Good tests start with good ideas. Every week, pull ideas from three creative systems:",
+      {
+        type: "ol",
+        items: [
+          "**Competitor-inspired research.** Review the ad libraries of at least five key competitors. Study their creative angles, offers, concepts, hooks, formats and messaging patterns. Don't copy their ads. Spot the patterns that seem to be working, and adapt them to your brand.",
+          "**Net-new concepts.** Completely original ideas that are not based on your winners or on competitors. New messaging, new visual directions and new customer angles.",
+          "**Winning creative iterations.** Take an ad that is already working, work out why, and create variations around the same idea.",
+        ],
+      },
+      "Together, they form a continuous pipeline: **learn from the market → create new concepts → iterate on proven winners.**",
+
+      { type: "h3", text: "Step 2: Build a Pack of genuinely different ads" },
+      "Turn your best ideas into a small batch of ads that are **truly different from each other**, not small tweaks.",
+      "Vary at least one of these between ads:",
+      {
+        type: "table",
+        head: ["Change this", "Example"],
+        rows: [
+          ["The concept", "Founder story vs customer testimonial vs product demo"],
+          ["The hook", "Problem-led opening vs offer-led opening"],
+          ["The format", "Static vs short video vs carousel"],
+          ["The customer angle", "First-time buyer vs gift buyer vs repeat user"],
+          ["The offer", "Bundle vs free shipping vs limited-time price"],
+        ],
+      },
+      "Changing only the background colour or one word in the headline does not count.",
+
+      { type: "h3", text: "Step 3: Name everything clearly" },
+      "A clear naming system makes results easy to read later. Name the ad set by Pack number and launch date, and each ad by its concept, for example:",
+      {
+        type: "ul",
+        items: [
+          "**Ad set:** Pack 14 | 1 Dec",
+          "**Ads:** P14 | Founder story | Video, P14 | Unboxing UGC | Video, P14 | Bundle offer | Static",
+        ],
+      },
+
+      { type: "h3", text: "Step 4: Launch the Pack in a new ad set" },
+      "Create a **new ad set** inside your Prospecting CBO campaign:",
+      {
+        type: "ul",
+        items: [
+          "**Audience:** broad, with the same location and age settings as your other prospecting ad sets",
+          "**Exclusions:** all past buyers, using your customer list or purchaser Custom Audience",
+          "**Ads:** only the new Pack",
+        ],
+      },
+      "Never add the Pack to an existing ad set. That is how new creatives get ignored and old winners get disrupted.",
+
+      { type: "h3", text: "Step 5: Set a minimum spend for 7 days" },
+      "This is the step most advertisers skip, and the reason most tests fail.",
+      "In the new ad set, turn on ad set spending limits and set a **minimum daily spend of about 1× your target Cost Per Result**. Keep it for **7 days**.",
+      "Example: if your target Cost Per Purchase is ₹1,000, set a minimum of about ₹1,000 a day. Over 7 days, the Pack gets roughly ₹7,000 of spend to prove itself.",
+      "Seven days gives the Pack enough delivery to collect data and build early engagement, across every day of the week. If it performs well, Meta often starts spending more than the minimum on it.",
+      `Full details are in our post on [why new Meta ads aren't spending](${NOT_SPENDING_POST}).`,
+
+      { type: "h3", text: "Step 6: Remove the minimum spend and let Meta decide" },
+      "On day 7, remove the minimum spend. From here, the ad set has to earn its budget.",
+      {
+        type: "table",
+        head: ["What happens next", "What it tells you"],
+        rows: [
+          ["✅ Meta keeps spending on the Pack, often more than the old minimum", "The Pack is competitive. It scales inside the same CBO campaign."],
+          ["❌ Spend drops off or stops", "The Pack is not competitive against your current winners. Let it go."],
+        ],
+      },
+      "**Apply the minimum spend only once per ad set.** Never put it back on an ad set that has finished its test. A new idea gets a new ad set and a fresh test.",
+
+      { type: "h3", text: "Step 7: Iterate on the winners and feed the next Pack" },
+      "Look inside each winning Pack. Which individual ads took most of the spend, and why?",
+      {
+        type: "ul",
+        items: [
+          "**Note the winning elements:** the hook, opening scene, headline, offer, visuals, copy, CTA or format",
+          "**Create variations** around the same winning idea for a future Pack",
+          "**Note what lost** so you don't repeat it",
+          "**Feed it all into next week's ideas**",
+        ],
+      },
+      "This closes the loop. Each Pack teaches you something that makes the next one stronger.",
+
+      { type: "h2", text: "A simple weekly testing calendar" },
+      "An example rhythm. Shift the days to suit your team.",
+      {
+        type: "table",
+        head: ["Day", "Task"],
+        rows: [
+          ["Monday", "Review last week's Packs: which ads won, which lost, and why"],
+          ["Tuesday", "Competitor ad library research and new idea list"],
+          ["Wednesday", "Brief the team: net-new concepts and iterations on winners"],
+          ["Thursday", "Produce the creatives"],
+          ["Friday", "Review, approve and upload"],
+          ["Saturday or Monday", "Launch the new Pack in a new ad set, with the 7-day minimum spend"],
+          ["7 days after launch", "Remove the minimum spend on that Pack"],
+        ],
+      },
+      "The key is consistency. One Pack every week gives Meta a steady supply of new ideas and keeps creative fatigue from catching you out.",
+
+      { type: "h2", text: "How to tell if a creative is a winner" },
+      "Judge winners on the result you actually care about, not on early signals alone.",
+      {
+        type: "table",
+        head: ["Metric", "What to look for"],
+        rows: [
+          ["Cost per result or ROAS", "At or better than your target"],
+          ["Share of spend after day 7", "Meta keeps choosing it without a minimum spend"],
+          ["Consistency", "Holds up over a couple of weeks, not just two good days"],
+          ["Click-through rate and hook rate", "Useful for understanding why it works, not for picking winners on their own"],
+        ],
+      },
+      "An ad with a great click-through rate but poor cost per purchase is not a winner. It is a good hook attached to something that doesn't convert. That is still useful: keep the hook and test it with a different offer or angle.",
+
+      { type: "h2", text: "6 creative testing mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Adding new ads to old ad sets.** The new ads get ignored and the old winner can lose spend.",
+          "**Testing tweaks instead of ideas.** A new colour is not a new concept.",
+          "**Skipping the minimum spend.** Without it, many Packs never get enough delivery to be judged.",
+          "**Judging after two days.** Give each Pack the full 7 days.",
+          "**Leaving the minimum spend on forever.** It forces budget into ads Meta doesn't find competitive.",
+          `**Stopping when you find a winner.** Every winner fades eventually. Keep launching Packs, so you are ready when it does. See [how to stop a ROAS drop when your winning ad starts fatiguing](${ROAS_DROP_POST}).`,
+        ],
+      },
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How do you test ad creatives on Meta?",
+            a: "To test ad creatives on Meta, launch each new batch of genuinely different ads in its own new ad set, inside a broad Prospecting CBO campaign. Give it a minimum spend of about 1× your target Cost Per Result for 7 days. Then remove the minimum and let Meta's spend decide the winners.",
+          },
+          {
+            q: "How many creatives should you test at once on Meta?",
+            a: "There is no fixed number of creatives to test at once on Meta. What matters more is how different they are. A small Pack of genuinely distinct concepts, formats and hooks will teach you more than a large batch of near-identical variations. Launch a new Pack every week to keep learning.",
+          },
+          {
+            q: "How long should you test a Meta ad creative?",
+            a: "Test a Meta ad creative for at least 7 days with a fair minimum spend, so it gets real delivery across every day of the week. Judging after one or two days, or after very little spend, tells you almost nothing. After 7 days, remove the minimum and see whether Meta keeps spending on it.",
+          },
+          {
+            q: "Should you use ABO or CBO for creative testing?",
+            a: `You can test creatives fairly in either, but we use CBO, so testing and scaling happen in one campaign. The key is a temporary minimum spend on each new test ad set, which gives you ABO-style fairness while CBO still scales the winners. See our full comparison of [ABO vs CBO](${ABO_CBO_POST}) for more.`,
+          },
+          {
+            q: "Should you put new creatives in a winning ad set?",
+            a: "No, you should not put new creatives in an ad set that already has a winner. Meta usually keeps backing the proven ad, so the new creatives get little delivery, and the change can also reduce spend on the winner. Launch each new Pack in its own new ad set instead.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Want a creative testing system that runs every week?" },
+      "Building Packs consistently is where most brands fall behind.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will review your creative testing setup and show you how to run a weekly Pack system based on the A3 Flywheel.`,
+    ],
+  },
   {
     slug: "day-of-week-budgeting-meta-ads",
     title: "Day-of-Week Budgeting on Meta Ads: How to Spend More on Your Best Days",
@@ -1548,6 +1780,7 @@ export const blogPosts: BlogPost[] = [
       `The Prospecting campaign is where you test and discover new winning creatives. It is also where those winners scale. (Why a campaign budget and not ad set budgets? See [ABO vs CBO on Meta Ads](${ABO_CBO_POST}).)`,
       "Every week, you launch a new batch of creatives. We call each weekly batch a **Pack**.",
       "Each new Pack goes into a brand-new ad set with a broad audience.",
+      `For the full weekly process, from idea sources to judging winners, read [how to test Meta ad creatives in 7 easy steps](${CREATIVE_TEST_POST}).`,
 
       { type: "h3", text: "Why launch a new ad set every week if the audience is the same?" },
       "You launch a new ad set for every Pack **to protect the learning of your existing winners**. Adding new creatives to an ad set that already has strong performers can change how Meta distributes budget and cut spend on ads that are already working.",
