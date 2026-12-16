@@ -56,8 +56,230 @@ const OVERLAP_POST = "/blog/audience-overlap-meta-ads";
 const ROAS_DROP_POST = "/blog/stop-roas-drop-winning-ad-fatigue";
 const DAY_BUDGET_POST = "/blog/day-of-week-budgeting-meta-ads";
 const CREATIVE_TEST_POST = "/blog/how-to-test-meta-ad-creatives";
+const AD_LIBRARY_POST = "/blog/meta-ad-library-competitor-research";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "meta-ad-library-competitor-research",
+    title: "How to Use the Meta Ad Library for Competitor Research (With Examples)",
+    metaTitle: "How to Use the Meta Ad Library for Competitor Research",
+    metaDescription:
+      "Learn how to use the Meta Ad Library to research competitor ads: search, filter, spot likely winners and turn their patterns into your own ads.",
+    excerpt:
+      "Your competitors are already showing you, for free, which ideas they keep paying for. Here is how to search the Meta Ad Library, spot likely winners and adapt the patterns.",
+    date: "2026-12-16",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/meta-ad-library-competitor-research.webp",
+    image: {
+      src: "/blog/meta-ad-library-competitor-research.webp",
+      alt: "How to use the Meta Ad Library for competitor research",
+      title: "How to Use the Meta Ad Library for Competitor Research",
+      description: "A marketer studying competitor ads in the Meta Ad Library, including one that has been active for 4 months.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "Read this before you brief your next batch of ads, because your competitors are already showing you, for free, which ideas they are willing to keep paying for.",
+      {
+        type: "callout",
+        text: "**Quick answer:** To use the **Meta Ad Library for competitor research**, go to facebook.com/ads/library, choose your country and \"All ads\", then search a competitor's page name. Filter to active ads, and look for ads that have been running for weeks or months. Study their angles, offers, hooks and formats, then adapt the patterns into your own ads.",
+      },
+      "We review the ad libraries of at least five key competitors every week for every brand we manage at Acquirely. It is the first of the three creative systems in our A3 Flywheel.",
+      "In this guide, you will learn:",
+      {
+        type: "ul",
+        items: [
+          "What the Meta Ad Library shows, and what it hides",
+          "How to search and filter it, step by step",
+          "What to analyse in each ad, with examples",
+          "How to spot which competitor ads are likely working",
+          "How to turn research into your own ads without copying",
+        ],
+      },
+      `Want to see how competitor research fits into a full testing system? Read [how to test Meta ad creatives in 7 easy steps](${CREATIVE_TEST_POST}).`,
+      { type: "toc" },
+
+      { type: "h2", text: "What is the Meta Ad Library?" },
+      "The **Meta Ad Library** is Meta's free, public database of ads running across Facebook, Instagram, Messenger and Meta's other platforms. Anyone can search it, without an ad account. For each active ad, you can see the creative, the copy, the date it started running, the platforms it runs on, and whether it has multiple versions.",
+
+      { type: "h3", text: "What the Ad Library shows (and what it hides)" },
+      "For regular commercial ads, especially outside the EU, the data is limited. Here is what you can and can't see:",
+      {
+        type: "table",
+        head: ["✅ You can see", "❌ You can't see"],
+        rows: [
+          ["The full creative: image, video or carousel", "Spend or budget"],
+          ["Ad copy, headline and CTA button", "Clicks, conversions or ROAS"],
+          ["The date the ad started running", "Targeting settings"],
+          ["Platforms it runs on", "Ads that have stopped running"],
+          ["Whether it has multiple versions", "Which version performs best"],
+        ],
+      },
+      "Two things to know:",
+      {
+        type: "ul",
+        items: [
+          "**You mostly see active ads only.** Once a commercial ad stops running, it usually disappears from the library. Political and issue ads, and ads shown in the EU, are kept longer and show more detail.",
+          "**There is no performance data.** So you have to read performance from clues, mainly how long an ad has been running. More on that below.",
+        ],
+      },
+
+      { type: "h2", text: "How to search the Meta Ad Library: step by step" },
+      { type: "h3", text: "Step 1: Open the Ad Library" },
+      "Go to **facebook.com/ads/library**. You don't need to log in to an ad account.",
+
+      { type: "h3", text: "Step 2: Choose your country and category" },
+      {
+        type: "ul",
+        items: [
+          "**Country:** pick the market you sell in, such as India, or \"All\" to see every market",
+          "**Ad category:** choose **All ads** for commercial research",
+        ],
+      },
+
+      { type: "h3", text: "Step 3: Search for a competitor" },
+      "Type the competitor's brand or Facebook Page name, and select it from the dropdown. You will see all their active ads for that country.",
+      "You can also search by **keyword** instead of brand. Typing your product category, like \"kids craft kit\" or \"vitamin C serum\", shows you advertisers you may not have known about.",
+
+      { type: "h3", text: "Step 4: Apply filters" },
+      "Open **Filters** to narrow the results:",
+      {
+        type: "table",
+        head: ["Filter", "Best use"],
+        rows: [
+          ["Active status", "Set to **Active ads** to see what they are running right now"],
+          ["Media type", "Images only or videos only, to study one format at a time"],
+          ["Platform", "Instagram only, to see if they are really investing in Reels"],
+          ["Language", "Useful for brands that run ads in Hindi, English and regional languages"],
+          ["Date", "Narrow to ads that started in a specific period, such as a sale season"],
+        ],
+      },
+
+      { type: "h3", text: "Step 5: Open the ad details" },
+      "Click **See ad details** on any ad. You will see the full creative and copy, the start date, the platforms, and any other versions of the same ad.",
+
+      { type: "h3", text: "Step 6: Save what you find" },
+      "Screenshot the ads worth studying and log them in a simple sheet: competitor, start date, format, angle, hook, offer and your notes. This becomes your swipe file, and it grows every week.",
+
+      { type: "h2", text: "How to tell which competitor ads are working" },
+      "The Ad Library won't show you results. But it gives you three strong clues:",
+      {
+        type: "table",
+        head: ["Clue", "What it suggests"],
+        rows: [
+          ["⏳ **Running for weeks or months**", "Brands rarely keep paying for an ad that loses money. A long-running ad is likely a performer."],
+          ["🔁 **Many versions of the same ad**", "The brand is testing and investing around that idea."],
+          ["🔄 **The same concept relaunched in new formats**", "The idea itself is working, so they keep building on it."],
+        ],
+      },
+      "And one clue to treat with caution: **a brand-new ad tells you almost nothing yet.** It could be a winner or a test that gets switched off next week.",
+      "Keep the main limitation in mind. You only see ads that survived. The many failed tests are already gone. Treat every conclusion as a hypothesis to test in your own account, not a fact.",
+
+      { type: "h2", text: "What to analyse in each competitor ad" },
+      "For every ad worth studying, look at six things:",
+      {
+        type: "ol",
+        items: [
+          "**Creative angle:** what is the core idea? A founder story, a problem and solution, social proof, a comparison?",
+          "**Offer:** discount, bundle, free shipping, free gift, or no offer at all?",
+          "**Concept:** what actually happens in the ad? An unboxing, a demo, a before and after?",
+          "**Hook:** what grabs attention in the first line or first 3 seconds?",
+          "**Format:** static image, short video, UGC video, carousel?",
+          "**Messaging pattern:** what promise or pain point keeps coming up across their ads?",
+        ],
+      },
+
+      { type: "h3", text: "Examples: what this looks like in practice" },
+      "Illustrative examples. Use the same lens on real competitors in your category.",
+      "**Example 1: A skincare brand's long-running UGC video**",
+      "You find a UGC-style video that has been running for four months. It opens with a close-up of skin and the line \"I tried this for 30 days\". There are six versions with different creators.",
+      "**What it tells you:** the \"30-day personal result\" angle, told by real customers, is working. **Your move:** test your own customer-led result videos, not a copy of theirs.",
+      "**Example 2: The same offer everywhere**",
+      "Three of the competitor's oldest active ads all lead with a bundle offer, such as \"Buy 2, get 1 free\".",
+      "**What it tells you:** bundles are likely driving their profitable sales. **Your move:** test a bundle offer that fits your own margins and products.",
+      "**Example 3: A format gap**",
+      "A competitor runs almost only static images on Facebook, and very few videos on Instagram.",
+      "**What it tells you:** there may be space for you in short-form video, where they are weak. **Your move:** test Reels-first video concepts.",
+
+      { type: "h3", text: "Look beyond your direct competitors" },
+      "Some of the best ideas come from brands in **adjacent categories**. If you sell kids' craft kits, look at toy brands, educational apps and children's book publishers. They target similar buyers, and their angles are less likely to be copied by your direct competitors.",
+
+      { type: "h2", text: "How to turn competitor research into your own ads" },
+      "The goal is **not to copy creatives exactly**. Copying gives you the same message as your competitor, in the same auction, to the same people. It also puts your brand at risk.",
+      "Instead, take the **pattern** and rebuild it around your own brand:",
+      {
+        type: "table",
+        head: ["What you saw", "What to borrow", "What to make your own"],
+        rows: [
+          ["A long-running founder video", "The founder-led angle", "Your founder, your story, your product"],
+          ["A bundle offer in their oldest ads", "Testing a bundle", "Your products, your pricing, your margins"],
+          ["A strong \"stop scrolling\" hook", "The hook structure", "Your words, your customer's pain point"],
+          ["Heavy use of UGC", "The UGC format", "Your real customers and creators"],
+        ],
+      },
+      "Then put your best adaptations into next week's creative batch, alongside your **net-new concepts** and **iterations on your own winners**. Competitor research reduces guesswork, but it should never be your only source of ideas.",
+
+      { type: "h2", text: "A simple weekly competitor research routine" },
+      {
+        type: "ol",
+        items: [
+          "**Pick at least five key competitors**, plus one or two brands from an adjacent category.",
+          "**Check their active ads** in the Ad Library, once a week, on the same day.",
+          "**Note what's new** since last week, and which ads are still running.",
+          "**Log the long-running ads** in your swipe file, with angle, offer, hook and format.",
+          "**Choose two or three patterns** to adapt into next week's creatives.",
+        ],
+      },
+      "This takes less than an hour a week once the habit is set.",
+
+      { type: "h2", text: "5 mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Copying ads exactly.** Borrow patterns, not creatives.",
+          "**Treating new ads as proof.** A two-day-old ad is a test, not a winner.",
+          "**Only watching direct competitors.** Adjacent categories often have fresher ideas.",
+          "**Checking once and forgetting.** The value comes from tracking changes week after week.",
+          "**Ignoring your own data.** A competitor's winner is a hypothesis. Your account decides if it works for you.",
+        ],
+      },
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Is the Meta Ad Library free to use?",
+            a: "Yes, the Meta Ad Library is completely free to use. You can open it at facebook.com/ads/library and search any brand's active ads without an ad account. It shows the creative, copy, start date and platforms for each ad, but not spend or performance data for regular commercial ads.",
+          },
+          {
+            q: "Can you see a competitor's ad spend in the Meta Ad Library?",
+            a: "No, you cannot see a competitor's ad spend for regular commercial ads in the Meta Ad Library, especially outside the EU. Spend ranges are shown for political and issue ads. For commercial research, use how long an ad has been running and how many versions it has as clues instead.",
+          },
+          {
+            q: "How do you know if a competitor's ad is performing well?",
+            a: "You can't know for sure, but long-running ads are the strongest clue. Brands rarely keep paying for ads that lose money, so an ad active for weeks or months is likely working. Multiple versions of the same idea is another good sign. Treat these as hypotheses to test, not facts.",
+          },
+          {
+            q: "Can you see inactive ads in the Meta Ad Library?",
+            a: "For most commercial ads, you can only see ads that are currently active. Once they stop running, they usually disappear from the library. Political and issue ads, and ads shown in the EU, are kept for longer. That is why tracking competitors weekly matters: you see ideas before they vanish.",
+          },
+          {
+            q: "Is it okay to copy competitor ads from the Ad Library?",
+            a: "No, you should not copy competitor ads exactly. It can put your brand at risk, and it gives you the same message as your competitor in the same auction. Instead, borrow the pattern, such as the angle, offer type or hook structure, and rebuild it around your own brand, products and customers.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Want competitor research built into your weekly process?" },
+      "We run competitor research every week as part of the creative system for every brand we manage.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will review your creative pipeline and show you how competitor research, net-new concepts and winner iterations fit together in the A3 Flywheel.`,
+    ],
+  },
   {
     slug: "how-to-test-meta-ad-creatives",
     title: "How to Test Meta Ad Creatives in 7 Easy Steps",
@@ -141,6 +363,7 @@ export const blogPosts: BlogPost[] = [
           "**Winning creative iterations.** Take an ad that is already working, work out why, and create variations around the same idea.",
         ],
       },
+      `For the first source, follow our guide to [using the Meta Ad Library for competitor research](${AD_LIBRARY_POST}).`,
       "Together, they form a continuous pipeline: **learn from the market → create new concepts → iterate on proven winners.**",
 
       { type: "h3", text: "Step 2: Build a Pack of genuinely different ads" },
