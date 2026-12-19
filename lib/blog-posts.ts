@@ -57,8 +57,209 @@ const ROAS_DROP_POST = "/blog/stop-roas-drop-winning-ad-fatigue";
 const DAY_BUDGET_POST = "/blog/day-of-week-budgeting-meta-ads";
 const CREATIVE_TEST_POST = "/blog/how-to-test-meta-ad-creatives";
 const AD_LIBRARY_POST = "/blog/meta-ad-library-competitor-research";
+const FATIGUE_POST = "/blog/creative-fatigue-meta-ads";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "creative-fatigue-meta-ads",
+    title: "Creative Fatigue on Meta Ads: Signs, Causes and Fixes",
+    metaTitle: "Creative Fatigue on Meta Ads: Signs, Causes and Fixes",
+    metaDescription:
+      "Is your best Meta ad getting more expensive? Learn the signs of creative fatigue, what causes it, and how to fix it without a sudden ROAS drop.",
+    excerpt:
+      "If an ad that used to be your best performer is slowly getting more expensive, creative fatigue is the most common cause. Here are the signs, the causes and the fixes.",
+    date: "2026-12-19",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/creative-fatigue-meta-ads.webp",
+    image: {
+      src: "/blog/creative-fatigue-meta-ads.webp",
+      alt: "Creative fatigue on Meta Ads: signs, causes and fixes",
+      title: "Creative Fatigue on Meta Ads: Signs, Causes and Fixes",
+      description: "A once-winning Meta ad fading, with the signs of creative fatigue and the fixes.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "If an ad that used to be your best performer is slowly getting more expensive, keep reading, because creative fatigue is the most common cause, and it is fixable.",
+      {
+        type: "callout",
+        text: "**Quick answer:** **Creative fatigue on Meta Ads** is when an ad performs worse over time because the same people have seen it too often. Watch for rising frequency, falling click-through rate and rising cost per result over several weeks. Fix it by iterating on the winning idea, scaling the tired ad down gradually and launching new creatives every week.",
+      },
+      "In this guide, you will learn:",
+      {
+        type: "ul",
+        items: [
+          "What creative fatigue is, and how to tell it apart from other problems",
+          "The metrics that reveal fatigue early",
+          "The main causes of creative fatigue on Meta",
+          "How to fix it without causing a sudden ROAS drop",
+          "A weekly system that keeps fatigue from catching you out",
+        ],
+      },
+      "This is the approach we use across the 20+ ad accounts we manage at Acquirely, as part of our A3 Flywheel.",
+      `Is one of your top ads already fading? Jump to the [fixes](#fixes), or read [how to stop a ROAS drop when your winning ad starts fatiguing](${ROAS_DROP_POST}).`,
+      { type: "toc" },
+
+      { type: "h2", text: "What is creative fatigue on Meta Ads?" },
+      "**Creative fatigue** is the gradual drop in an ad's performance as the people it reaches get used to it. After seeing the same ad several times, people scroll past, click less and buy less. Meta then has to pay more to find people who still respond, so your cost per result rises.",
+      "Every ad fatigues eventually. The question is how quickly, and whether you notice before it hurts your account.",
+
+      { type: "h3", text: "Is it creative fatigue, or something else?" },
+      "Not every drop is fatigue. Before you change any ads, check which pattern you are seeing:",
+      {
+        type: "table",
+        head: ["What you see", "Likely cause"],
+        rows: [
+          ["One ad declining while others hold steady, with rising frequency", "🟠 **Creative fatigue**"],
+          ["Every ad and campaign dropping at the same time", "🔵 Account-wide issue: seasonality, tracking, offer, website or stock"],
+          ["A sudden drop overnight", "🔵 Usually technical: tracking, landing page, payment or a big account change"],
+          ["Higher costs across the market during a sale season", "🔵 Auction competition, not your creative"],
+        ],
+      },
+      "Creative fatigue is usually **gradual and specific to one ad or concept**. If everything dropped at once, look elsewhere first.",
+
+      { type: "h2", text: "Signs of creative fatigue on Meta Ads" },
+      "Watch these metrics at the ad level, and compare each ad with **its own history**, not with other ads.",
+      {
+        type: "table",
+        head: ["Metric", "Fatigue sign"],
+        rows: [
+          ["🔁 Frequency", "Climbing steadily, as the same people see the ad again and again"],
+          ["👆 Click-through rate (CTR)", "Falling compared with the ad's first few weeks"],
+          ["⏯️ Hook rate or thumb-stop rate (video)", "Fewer people watching past the first seconds"],
+          ["💸 Cost per result", "Rising week after week"],
+          ["📉 ROAS", "Sliding gradually, while spend stays the same or rises"],
+          ["💬 Comments", "More \"I keep seeing this ad\" style comments"],
+        ],
+      },
+      "There is no single frequency number that means \"fatigued\" for every brand. A large audience can handle more repeats than a small, niche one. What matters is the **trend**: frequency going up while CTR and ROAS go down.",
+
+      { type: "h3", text: "Quick fatigue checklist" },
+      "An ad is likely fatiguing if you can tick three or more of these:",
+      {
+        type: "ul",
+        items: [
+          "Its ROAS has declined for two or more weeks in a row",
+          "Its frequency is clearly higher than a month ago",
+          "Its CTR is noticeably lower than in its first few weeks",
+          "Its cost per result is rising while other ads hold steady",
+          "It has been running for several months",
+          "It still takes a large share of the campaign budget",
+        ],
+      },
+
+      { type: "h2", text: "What causes creative fatigue on Meta?" },
+      { type: "h3", text: "1. Budget concentrated on a few winners" },
+      "In many accounts, Meta puts around **70% of a campaign's budget behind just three or four creatives**. That is great while they work, but it means the same few ads reach the same people over and over. The more you depend on a handful of ads, the faster they wear out.",
+      { type: "h3", text: "2. No steady supply of new creatives" },
+      "If you only make new ads when performance drops, you are always reacting too late. Without a weekly flow of fresh concepts, your account has nothing ready when a winner fades.",
+      { type: "h3", text: "3. \"New\" ads that are really the same ad" },
+      `Changing the background colour or one word in the headline doesn't refresh anything for the viewer. After the [Andromeda update](${ANDROMEDA_POST}), Meta also tends to treat near-identical ads as the same idea. The audience still feels like they are seeing the same ad.`,
+      { type: "h3", text: "4. A small audience for the spend" },
+      "A niche audience or a small market reaches saturation faster. If you spend heavily against a small pool of people, frequency rises quickly.",
+      { type: "h3", text: "5. Several campaigns reaching the same people" },
+      `When multiple campaigns or ad sets target the same audience, often with the same winning ads, the same people see your ads from several places at once. That speeds up fatigue. See [audience overlap on Meta Ads](${OVERLAP_POST}) to fix it.`,
+      { type: "h3", text: "6. Running past buyers through prospecting" },
+      "If past customers are not excluded from prospecting, they keep seeing ads built to win new buyers. Exclude them, and reach them with a separate Retention campaign instead.",
+
+      { type: "h2", text: "How to fix creative fatigue on Meta Ads", id: "fixes" },
+      { type: "h3", text: "Fix 1: Iterate on the winning idea, don't just replace it" },
+      "Your tired ad still contains an idea that worked. Before you drop it, work out **why** it worked, then create fresh variations around the same idea.",
+      "You can change:",
+      {
+        type: "ul",
+        items: [
+          "The hook or opening scene",
+          "The headline or copy",
+          "The visuals or the creator",
+          "The offer or the CTA",
+          "The format: static, video or carousel",
+        ],
+      },
+      "A new version of a proven idea often performs better than a completely untested ad.",
+
+      { type: "h3", text: "Fix 2: Scale a tired winner down gradually" },
+      "If the fatigued ad carries a big share of your budget, **don't pause it overnight**. That can remove a major source of conversions all at once and make ROAS fall further.",
+      `Instead, put it in its own ad set and use a **maximum ad set spending limit**, lowering it step by step so other ad sets can take over. The full method is in [how to stop a ROAS drop when your winning ad starts fatiguing](${ROAS_DROP_POST}).`,
+
+      { type: "h3", text: "Fix 3: Launch new concepts every week" },
+      "The real fix is to never rely on one ad for too long. Launch a new batch of genuinely different creatives every week, which we call a **Pack**, each in its own new ad set with a temporary minimum spend.",
+      "Feed each Pack from three sources:",
+      {
+        type: "ol",
+        items: [
+          `**Competitor-inspired research:** patterns from at least five competitors' [ad libraries](${AD_LIBRARY_POST})`,
+          "**Net-new concepts:** completely original ideas and angles",
+          "**Winner iterations:** fresh versions of what already works",
+        ],
+      },
+      `Step by step: [how to test Meta ad creatives in 7 easy steps](${CREATIVE_TEST_POST}).`,
+
+      { type: "h3", text: "Fix 4: Clean up overlap and exclusions" },
+      "Consolidate prospecting into one broad campaign, and exclude past buyers from it. Fewer places showing the same ads to the same people means slower fatigue.",
+
+      { type: "h2", text: "How to prevent creative fatigue" },
+      {
+        type: "table",
+        head: ["Habit", "How often"],
+        rows: [
+          ["Launch a new creative Pack", "Every week"],
+          ["Review frequency, CTR and cost per result by ad", "Every week"],
+          ["Research competitor ads", "Every week"],
+          ["Check how much budget your top 3 to 4 ads take", "Every two weeks"],
+          ["Build iterations of your current winners", "Before they start to fade"],
+        ],
+      },
+      "The principle is simple: **have tomorrow's winner in testing before today's winner gets tired.**",
+
+      { type: "h2", text: "5 creative fatigue mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Pausing a big winner overnight.** Scale it down gradually instead.",
+          "**Duplicating a tired ad to \"refresh\" it.** A copy fatigues just as fast. Change the creative, not just the ad ID.",
+          "**Reacting to one bad day.** Fatigue is a trend over weeks, not a single dip.",
+          "**Blaming fatigue for everything.** If every ad dropped at once, check tracking, offer, seasonality and website first.",
+          "**Waiting for fatigue before making new ads.** By then, you are already behind.",
+        ],
+      },
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is creative fatigue in Meta Ads?",
+            a: "Creative fatigue in Meta Ads is when an ad's performance declines over time because the same people have seen it too many times. They start scrolling past it, so click-through rate falls and cost per result rises. It is usually gradual, and it affects one ad or concept rather than the whole account.",
+          },
+          {
+            q: "How do you know if your Meta ad has creative fatigue?",
+            a: "You know a Meta ad has creative fatigue when its frequency rises while its click-through rate and ROAS fall, over several weeks. Compare the ad with its own earlier results, not with other ads. If every ad drops at the same time, the cause is more likely tracking, seasonality or your offer.",
+          },
+          {
+            q: "What frequency is too high on Meta Ads?",
+            a: "There is no single frequency that is too high on Meta Ads for every brand. Large audiences can handle more repeats than small, niche ones. Instead of a fixed number, watch the trend: if frequency keeps rising while click-through rate and ROAS keep falling, the ad is likely fatiguing.",
+          },
+          {
+            q: "How often should you refresh Meta ad creatives?",
+            a: "Refresh Meta ad creatives continuously, rather than waiting for ads to fail. We launch a new batch of genuinely different creatives every week, so new winners are already being tested before current ones fade. How long each ad lasts varies, but strong winners can run for several months.",
+          },
+          {
+            q: "Should you pause an ad with creative fatigue?",
+            a: "It depends on how much of your budget it takes. A small ad can be paused safely. But if a fatigued ad still drives a large share of your conversions, pausing it overnight can cause a sharp ROAS drop. Lower its spend gradually with an ad set spending limit instead.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Want a creative system that stays ahead of fatigue?" },
+      "Most fatigue problems are really pipeline problems: not enough new ideas, launched too late.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will review your creative performance and set up a weekly testing system based on the A3 Flywheel.`,
+    ],
+  },
   {
     slug: "meta-ad-library-competitor-research",
     title: "How to Use the Meta Ad Library for Competitor Research (With Examples)",
@@ -451,7 +652,7 @@ export const blogPosts: BlogPost[] = [
           ["7 days after launch", "Remove the minimum spend on that Pack"],
         ],
       },
-      "The key is consistency. One Pack every week gives Meta a steady supply of new ideas and keeps creative fatigue from catching you out.",
+      `The key is consistency. One Pack every week gives Meta a steady supply of new ideas and keeps [creative fatigue](${FATIGUE_POST}) from catching you out.`,
 
       { type: "h2", text: "How to tell if a creative is a winner" },
       "Judge winners on the result you actually care about, not on early signals alone.",
@@ -771,7 +972,7 @@ export const blogPosts: BlogPost[] = [
         type: "callout",
         text: "**Quick answer:** To stop a ROAS drop when your winning ad starts fatiguing, **don't pause it straight away**. Reduce its share of the budget gradually, using an ad set spending limit, so other ad sets can take over. Pausing a creative that drives most of your conversions removes them overnight, and ROAS often falls further.",
       },
-      "Most advice on creative fatigue says the same thing: when performance drops, refresh or pause the ad. That works for small ads. It can backfire badly for a winner that carries most of your account.",
+      `Most advice on [creative fatigue](${FATIGUE_POST}) says the same thing: when performance drops, refresh or pause the ad. That works for small ads. It can backfire badly for a winner that carries most of your account.`,
       "In this guide, you will learn the method we use across the 20+ ad accounts we manage at Acquirely for [D2C and ecommerce brands](/ecommerce) and [lead-gen businesses](/lead-gen). It is part of our A3 Flywheel, and we call it update 1.2.",
       "You will learn:",
       {
@@ -1000,7 +1201,7 @@ export const blogPosts: BlogPost[] = [
         items: [
           "**Your ad sets compete for the same people.** Instead of reaching new buyers, your campaigns fight over the same users.",
           "**Delivery and learning get split.** Conversion data is spread across several ad sets, so each one learns more slowly.",
-          "**Frequency creeps up.** The same people see your ads from several places, which speeds up creative fatigue.",
+          `**Frequency creeps up.** The same people see your ads from several places, which speeds up [creative fatigue](${FATIGUE_POST}).`,
           "**Results become hard to read.** When two campaigns reach the same buyer, it is unclear which one deserves the credit.",
         ],
       },
