@@ -58,8 +58,185 @@ const DAY_BUDGET_POST = "/blog/day-of-week-budgeting-meta-ads";
 const CREATIVE_TEST_POST = "/blog/how-to-test-meta-ad-creatives";
 const AD_LIBRARY_POST = "/blog/meta-ad-library-competitor-research";
 const FATIGUE_POST = "/blog/creative-fatigue-meta-ads";
+const HOOKS_POST = "/blog/meta-ad-hook-examples-d2c";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "meta-ad-hook-examples-d2c",
+    title: "25+ Meta Ad Hook Examples for D2C Brands",
+    metaTitle: "25+ Meta Ad Hook Examples for D2C Brands (2026)",
+    metaDescription:
+      "Ready-to-use Meta ad hooks for D2C brands: 30 templates with examples for skincare, fashion, food and home, plus how to test them on Meta.",
+    excerpt:
+      "The first line of an ad decides whether anyone sees the rest. Here are 30 hook templates in six types, each with a D2C example you can adapt, plus how to test them.",
+    date: "2026-12-21",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/meta-ad-hook-examples-d2c.webp",
+    image: {
+      src: "/blog/meta-ad-hook-examples-d2c.webp",
+      alt: "Meta ad hook examples for D2C brands",
+      title: "25+ Meta Ad Hook Examples for D2C Brands",
+      description: "30 Meta ad hook templates for D2C brands, in six types, with an example for each.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "Save this list before you brief your next batch of ads, because the first line of an ad decides whether anyone sees the rest.",
+      {
+        type: "callout",
+        text: "**Quick answer:** A **Meta ad hook** is the first line of copy, or the first 1 to 3 seconds of a video, that stops someone scrolling. The best hooks for D2C brands name a specific problem, spark curiosity, show proof or lead with a clear offer. Below are 30 hook templates in six types, each with a D2C example you can adapt.",
+      },
+      "We test new hooks every week across the 20+ ad accounts we manage at Acquirely. A strong hook is often the cheapest way to revive an idea that has stopped working.",
+      "In this post, you will get:",
+      {
+        type: "ul",
+        items: [
+          "30 ready-to-adapt hook templates for D2C brands",
+          "Real-style examples for skincare, fashion, food, home and kids' products",
+          "When to use each type of hook",
+          "How to test hooks properly on Meta",
+        ],
+      },
+      "**How to use this list:** pick three or four hooks from different types, adapt them to your product, and test them in the same week. Fill in the [brackets] with your own product, customer and numbers.",
+      { type: "toc" },
+
+      { type: "h2", text: "What makes a good Meta ad hook?" },
+      "A good hook does three things in under three seconds:",
+      {
+        type: "ol",
+        items: [
+          "**Stops the scroll** with a pattern break: a bold line, a surprising visual or a direct question",
+          "**Speaks to one person**, so the right buyer thinks \"this is about me\"",
+          "**Creates a reason to keep watching**, by promising an answer, a result or a reveal",
+        ],
+      },
+      `After the [Andromeda update](${ANDROMEDA_POST}), the hook does even more work. Meta reads what your ad shows and says to work out who it suits. A specific hook, such as one that names a skin type or a parenting problem, helps Meta find the right audience.`,
+
+      { type: "h2", text: "Problem hooks (1 to 5)" },
+      "Problem hooks work because they make the right buyer feel seen in the first second. Use them when your product solves a clear, everyday pain.",
+      `**1. "If you [have this problem], stop scrolling."** Example: "If your skin feels tight an hour after washing, stop scrolling."`,
+      `**2. "Still [doing the frustrating thing]?"** Example: "Still re-ironing your shirts before every meeting?"`,
+      `**3. "The reason your [result] isn't working isn't what you think."** Example: "The reason your hair fall isn't stopping isn't your shampoo."`,
+      `**4. "[Number] signs you need a new [product]."** Example: "3 signs your pillow is the reason you wake up tired."`,
+      `**5. "Every [customer type] knows this feeling."** Example: "Every parent knows the 6 pm 'I'm bored' meltdown."`,
+
+      { type: "h2", text: "Curiosity and pattern-break hooks (6 to 10)" },
+      "Curiosity hooks open a gap the viewer wants to close. Pattern breaks stop the scroll with something unexpected. Both work well for video.",
+      `**6. "I didn't expect this to work."** Example: "I didn't expect a ₹499 serum to beat my ₹3,000 one."`,
+      `**7. "Nobody talks about this [product] mistake."** Example: "Nobody talks about the mistake that ruins non-stick pans."`,
+      `**8. "Watch what happens when [unexpected action]."** Example: "Watch what happens when we pour coffee on this sofa fabric."`,
+      `**9. "This is the [product] [type of person] keep asking about."** Example: "This is the kurta my office keeps asking about."`,
+      `**10. "Don't buy [product category] until you see this."** Example: "Don't buy another water bottle until you see this lid."`,
+
+      { type: "h2", text: "Social proof and result hooks (11 to 15)" },
+      "Proof hooks borrow trust from other customers. Use them once you have real reviews, numbers or repeat buyers. Only use numbers you can back up.",
+      `**11. "[Number] people bought this last month. Here's why."** Example: "12,000 families bought this kit last month. Here's why."`,
+      `**12. "I tried [product] for [time period]. Here's what happened."** Example: "I used this sunscreen every day for 30 days. Here's my skin now."`,
+      `**13. "The [product] with [number] five-star reviews."** Example: "The bedsheet with 4,000+ five-star reviews."`,
+      `**14. "Why our customers come back for a [second/third] one."** Example: "Why 1 in 3 customers comes back for a second puzzle."`,
+      `**15. "Before vs after: [timeframe]."** Example: "Before vs after: two weeks with this hair oil."`,
+
+      { type: "h2", text: "Founder and UGC hooks (16 to 20)" },
+      "People trust people more than brands. Founder and customer-led hooks feel personal, which is why they often perform well as video.",
+      `**16. "I started this brand because [personal reason]."** Example: "I started this brand because I couldn't find snacks my kids would actually eat."`,
+      `**17. "We almost didn't launch this product."** Example: "We almost didn't launch this colour. Now it's our bestseller."`,
+      `**18. "Honest review: [product] after [time]."** Example: "Honest review: this backpack after 6 months of daily commuting."`,
+      `**19. "Things I wish I knew before buying [category]."** Example: "Things I wish I knew before buying my first air fryer."`,
+      `**20. "POV: you finally found [the solution]."** Example: "POV: you finally found jeans that fit your waist and your hips."`,
+
+      { type: "h2", text: "Offer hooks (21 to 24)" },
+      "Offer hooks work best for warm audiences and sale periods. Lead with the offer only when it is genuinely strong, or it can cheapen the brand.",
+      `**21. "[Offer] ends [time]. Here's what's included."** Example: "Our festive bundle ends Sunday. Here's everything inside."`,
+      `**22. "Buy [X], get [Y], but only this week."** Example: "Buy 2 candles, get the third free, but only this week."`,
+      `**23. "Your first [product] for [price]."** Example: "Your first month of protein bars for ₹299."`,
+      `**24. "The bundle our customers build anyway."** Example: "The cleanser, serum and SPF trio most customers end up buying together."`,
+
+      { type: "h2", text: "Comparison and objection hooks (25 to 30)" },
+      "These hooks handle the doubt in the buyer's head before they even voice it. They work well for higher-priced products or crowded categories.",
+      `**25. "[Your product] vs [the usual option]."** Example: "Our wooden puzzle vs another hour on a tablet."`,
+      `**26. "Why is this [product] [higher price]? Here's the honest answer."** Example: "Why is this sofa ₹45,000? Here's what you're actually paying for."`,
+      `**27. "You don't need [expensive alternative]. You need this."** Example: "You don't need a salon blow-dry. You need this brush."`,
+      `**28. "Worried it won't [fit / work / suit you]?"** Example: "Worried it won't fit? Free exchanges on every size."`,
+      `**29. "The gift for the [person] who has everything."** Example: "The gift for the dad who says he doesn't want anything."`,
+      `**30. "Made for [specific person], not everyone."** Example: "Made for curly hair. Not straight, not wavy. Curly."`,
+
+      { type: "h2", text: "Which hook type should you use?" },
+      {
+        type: "table",
+        head: ["Hook type", "Best for", "Watch out for"],
+        rows: [
+          ["😣 Problem", "Products that fix a clear, everyday pain", "Being too negative or vague"],
+          ["🤔 Curiosity and pattern break", "Video ads, new products, crowded feeds", "Clickbait that the ad doesn't pay off"],
+          ["⭐ Social proof and results", "Brands with real reviews and repeat buyers", "Numbers you can't back up"],
+          ["👤 Founder and UGC", "Building trust, telling the brand story", "Scripted lines that don't sound real"],
+          ["🏷️ Offer", "Sale periods, warm audiences, bundles", "Training buyers to wait for discounts"],
+          ["⚖️ Comparison and objection", "Higher prices, crowded categories, gifting", "Naming competitors directly"],
+        ],
+      },
+
+      { type: "h2", text: "How to test hooks on Meta Ads" },
+      "A hook only proves itself with real spend. Here is how to test them properly:",
+      {
+        type: "ol",
+        items: [
+          "**Pick hooks from different types.** Testing three versions of the same problem hook teaches you little. Test a problem hook against a proof hook and a founder hook.",
+          "**Keep the rest of the ad similar** when you want to learn about the hook itself. Change the first line or first 3 seconds, and keep the body, offer and CTA close.",
+          "**Launch them in a new ad set.** Put each week's batch of creatives in its own ad set, so new hooks don't disrupt your current winners.",
+          "**Give them a fair test.** Set a minimum spend of about 1× your target Cost Per Result for 7 days, then remove it and let Meta decide.",
+          "**Judge on results, not just attention.** Hook rate and CTR tell you if the hook stops the scroll. Cost per result and ROAS tell you if it sells.",
+          `**Reuse the winners.** A winning hook can refresh a [tired ad](${FATIGUE_POST}). Try it on top of a different video, offer or format.`,
+        ],
+      },
+      `The full process is in [how to test Meta ad creatives in 7 easy steps](${CREATIVE_TEST_POST}).`,
+
+      { type: "h2", text: "5 hook mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Writing hooks for everyone.** \"Great skincare for all\" speaks to no one. Name the person or the problem.",
+          "**Promising what the ad doesn't deliver.** Clickbait hooks raise CTR, then hurt conversion and trust.",
+          "**Using made-up numbers.** Only use stats, reviews and results you can prove.",
+          "**Putting the hook too late.** In video, the hook must land in the first one to three seconds, on screen and in sound.",
+          `**Copying competitors' hooks word for word.** Borrow the structure, not the words. See [how to use the Meta Ad Library for competitor research](${AD_LIBRARY_POST}).`,
+        ],
+      },
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is a hook in a Meta ad?",
+            a: "A hook in a Meta ad is the opening line of copy, or the first one to three seconds of a video, designed to stop people scrolling. It decides whether anyone sees the rest of your ad. Strong hooks name a specific problem, spark curiosity, show proof or lead with a clear offer.",
+          },
+          {
+            q: "What makes a good ad hook for D2C brands?",
+            a: "A good ad hook for D2C brands is specific, fast and relevant to one type of buyer. It names a real problem, result or person, such as \"for curly hair\" or \"for busy parents\". It also creates a reason to keep watching, and the rest of the ad must deliver on what the hook promises.",
+          },
+          {
+            q: "How long should a video ad hook be?",
+            a: "A video ad hook should land in the first one to three seconds. Show the key visual and say or display the hook line straight away, because most people decide whether to keep watching almost instantly. Use on-screen text as well as sound, since many people watch without audio.",
+          },
+          {
+            q: "How many hooks should you test at once?",
+            a: "Test a few hooks from different types each week, rather than many versions of the same idea. For example, test a problem hook, a proof hook and a founder hook together. Launch them in a new ad set with a fair minimum spend for 7 days, then judge them on cost per result.",
+          },
+          {
+            q: "Can you reuse a winning hook?",
+            a: "Yes, reusing a winning hook is one of the best ways to refresh a fatigued ad. Keep the hook that stopped the scroll, and pair it with a new video, visual, offer or format. That way, you build on a proven idea instead of starting from scratch.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Need more hooks that actually convert?" },
+      "Writing hooks is easy. Finding the ones that sell takes a steady testing system.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will review your creatives and show you how we build and test new hooks every week with the A3 Flywheel.`,
+    ],
+  },
   {
     slug: "creative-fatigue-meta-ads",
     title: "Creative Fatigue on Meta Ads: Signs, Causes and Fixes",
@@ -173,7 +350,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "The hook or opening scene",
+          `The [hook](${HOOKS_POST}) or opening scene`,
           "The headline or copy",
           "The visuals or the creator",
           "The offer or the CTA",
@@ -575,7 +752,7 @@ export const blogPosts: BlogPost[] = [
         head: ["Change this", "Example"],
         rows: [
           ["The concept", "Founder story vs customer testimonial vs product demo"],
-          ["The hook", "Problem-led opening vs offer-led opening"],
+          [`The [hook](${HOOKS_POST})`, "Problem-led opening vs offer-led opening"],
           ["The format", "Static vs short video vs carousel"],
           ["The customer angle", "First-time buyer vs gift buyer vs repeat user"],
           ["The offer", "Bundle vs free shipping vs limited-time price"],
