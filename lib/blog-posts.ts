@@ -59,8 +59,270 @@ const CREATIVE_TEST_POST = "/blog/how-to-test-meta-ad-creatives";
 const AD_LIBRARY_POST = "/blog/meta-ad-library-competitor-research";
 const FATIGUE_POST = "/blog/creative-fatigue-meta-ads";
 const HOOKS_POST = "/blog/meta-ad-hook-examples-d2c";
+const BREAK_EVEN_POST = "/blog/break-even-roas";
+const CALCULATOR_URL = "/ecommerce-calculator";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "break-even-roas",
+    title: "What Is Break-Even ROAS? (With Examples)",
+    metaTitle: "What Is Break-Even ROAS? Formula and Examples (2026)",
+    metaDescription:
+      "Learn what break-even ROAS is, how to calculate it with a simple formula, and see worked examples, including GST and COD adjustments for India.",
+    excerpt:
+      "A \"good\" ROAS can still lose you money on every order. Here is the break-even ROAS formula, three worked D2C examples, and the GST, COD and returns adjustments most brands forget.",
+    date: "2026-12-23",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/break-even-roas.webp",
+    image: {
+      src: "/blog/break-even-roas.webp",
+      alt: "Break-even ROAS formula and examples",
+      title: "What Is Break-Even ROAS? (With Examples)",
+      description: "Break-even ROAS = 1 ÷ profit margin, with worked examples for D2C brands.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "If you are judging your Meta Ads by ROAS alone, read this first, because a \"good\" ROAS can still lose you money on every order.",
+      {
+        type: "callout",
+        text: "**Quick answer:** **Break-even ROAS** is the minimum return on ad spend you need to cover all your costs and make zero profit. The formula is **Break-even ROAS = 1 ÷ profit margin before ad spend**. For example, if you keep 40% of each sale after product, shipping and other costs, your break-even ROAS is 1 ÷ 0.40 = **2.5**.",
+      },
+      "Anything above your break-even ROAS is profit. Anything below it means your ads are losing money, even if the ROAS number looks healthy.",
+      `**Want your number in 30 seconds?** Use our free [ecommerce calculator](${CALCULATOR_URL}). Enter your price and costs, and it works out your margin for you.`,
+      "In this guide, you will learn:",
+      {
+        type: "ul",
+        items: [
+          "What break-even ROAS means, and how it differs from ROAS",
+          "The simple formula, step by step",
+          "Three worked examples for different D2C products",
+          "The adjustments most Indian D2C brands forget: GST, COD and returns",
+          "How to use break-even ROAS to make better Meta Ads decisions",
+        ],
+      },
+      { type: "toc" },
+
+      { type: "h2", text: "What is break-even ROAS?" },
+      "**Break-even ROAS** is the return on ad spend at which your ads pay for themselves exactly. At this point, the profit from each sale covers the ad cost, but nothing is left over. Above it, you make money. Below it, you lose money.",
+      { type: "h3", text: "ROAS vs break-even ROAS" },
+      {
+        type: "table",
+        head: ["", "ROAS", "Break-even ROAS"],
+        rows: [
+          ["What it is", "Revenue ÷ ad spend", "1 ÷ profit margin before ads"],
+          ["What it tells you", "How much revenue each ₹1 of ads brings in", "The minimum ROAS you need to avoid losing money"],
+          ["Where it comes from", "Ads Manager", "Your own costs and margins"],
+          ["Changes with", "Ad performance", "Your pricing and costs"],
+        ],
+      },
+      "ROAS on its own means very little. A ROAS of 2.5 is excellent for a product with a 70% margin, and a loss for a product with a 30% margin. You only know if your ROAS is good when you compare it with your break-even ROAS.",
+
+      { type: "h2", text: "The break-even ROAS formula" },
+      {
+        type: "callout",
+        text: "**Break-even ROAS = 1 ÷ profit margin before ad spend**",
+      },
+      "Where **profit margin before ad spend = (selling price − all costs except ads) ÷ selling price**.",
+      "\"All costs except ads\" usually includes:",
+      {
+        type: "ul",
+        items: [
+          "Product cost (manufacturing or purchase price)",
+          "Packaging",
+          "Shipping and fulfilment",
+          "Payment gateway fees",
+          "Returns, refunds and exchanges",
+          "Any discount you give on the order",
+        ],
+      },
+      { type: "h3", text: "Break-even CPA: the same idea as a cost" },
+      "If you prefer to think in cost per purchase, use this:",
+      "**Break-even CPA = selling price − all costs except ads**",
+      "That is the most you can pay Meta for one sale before you start losing money.",
+
+      { type: "h2", text: "How to calculate break-even ROAS: 4 steps" },
+      {
+        type: "ol",
+        items: [
+          "**Start with your selling price** per order, after any discount, and without GST.",
+          "**Add up every cost except ads:** product, packaging, shipping, payment gateway fees and an allowance for returns.",
+          "**Work out your profit margin:** (price − costs) ÷ price.",
+          "**Divide 1 by that margin.** The result is your break-even ROAS.",
+        ],
+      },
+      `Or skip the maths: enter your numbers in our free [ecommerce calculator](${CALCULATOR_URL}).`,
+
+      { type: "h2", text: "Break-even ROAS examples" },
+      "These are illustrative numbers for three common D2C products. Use your own costs.",
+      { type: "h3", text: "Example 1: A skincare serum (high margin)" },
+      {
+        type: "table",
+        head: ["Item", "Amount"],
+        rows: [
+          ["Selling price (without GST)", "₹1,000"],
+          ["Product cost", "₹200"],
+          ["Packaging", "₹40"],
+          ["Shipping", "₹80"],
+          ["Payment gateway (2%)", "₹20"],
+          ["**Total costs before ads**", "**₹340**"],
+          ["**Profit before ads**", "**₹660**"],
+          ["**Profit margin**", "**66%**"],
+          ["**Break-even ROAS**", "**1 ÷ 0.66 = 1.52**"],
+          ["**Break-even CPA**", "**₹660**"],
+        ],
+      },
+      "This brand starts making profit at any ROAS above about 1.5.",
+      { type: "h3", text: "Example 2: A sofa (low margin, high price)" },
+      {
+        type: "table",
+        head: ["Item", "Amount"],
+        rows: [
+          ["Selling price (without GST)", "₹20,000"],
+          ["Product cost", "₹11,000"],
+          ["Shipping and installation", "₹2,500"],
+          ["Payment gateway (2%)", "₹400"],
+          ["**Total costs before ads**", "**₹13,900**"],
+          ["**Profit before ads**", "**₹6,100**"],
+          ["**Profit margin**", "**30.5%**"],
+          ["**Break-even ROAS**", "**1 ÷ 0.305 = 3.28**"],
+          ["**Break-even CPA**", "**₹6,100**"],
+        ],
+      },
+      "Here, a ROAS of 3 looks fine in Ads Manager, but it is actually losing money.",
+      { type: "h3", text: "Example 3: A kurta (with returns)" },
+      {
+        type: "table",
+        head: ["Item", "Amount"],
+        rows: [
+          ["Selling price (without GST)", "₹1,500"],
+          ["Product cost", "₹600"],
+          ["Packaging", "₹30"],
+          ["Shipping", "₹100"],
+          ["Payment gateway (2%)", "₹30"],
+          ["Returns allowance (10% of price)", "₹150"],
+          ["**Total costs before ads**", "**₹910**"],
+          ["**Profit before ads**", "**₹590**"],
+          ["**Profit margin**", "**39.3%**"],
+          ["**Break-even ROAS**", "**1 ÷ 0.393 = 2.54**"],
+          ["**Break-even CPA**", "**₹590**"],
+        ],
+      },
+      "Without the returns allowance, this brand would think its break-even ROAS was about 2.0, and underestimate it.",
+      { type: "h3", text: "The three examples side by side" },
+      {
+        type: "table",
+        head: ["Product", "Margin", "Break-even ROAS"],
+        rows: [
+          ["Skincare serum", "66%", "1.52"],
+          ["Kurta", "39.3%", "2.54"],
+          ["Sofa", "30.5%", "3.28"],
+        ],
+      },
+      "The same ROAS of 2.5 is a healthy profit for the serum, almost exactly break-even for the kurta, and a loss for the sofa.",
+
+      { type: "h2", text: "3 adjustments most Indian D2C brands forget" },
+      { type: "h3", text: "1. GST in your purchase value" },
+      "Many stores send the **GST-inclusive** order value to Meta. If so, the ROAS in Ads Manager is higher than your real ROAS, because part of that revenue goes to tax, not to you.",
+      "**Fix:** either send purchase values without GST, or raise your break-even ROAS to match what Meta reports.",
+      "Example with 18% GST: the serum's break-even ROAS of 1.52 becomes **1.52 × 1.18 = 1.79** when you compare it with GST-inclusive ROAS in Ads Manager. Check the GST rate for your own products with your accountant.",
+      { type: "h3", text: "2. COD orders that never get delivered (RTO)" },
+      "Meta counts a purchase when the order is placed. But if a cash-on-delivery order is refused or returned to origin, you never get paid, and you often pay shipping both ways.",
+      "**Simple adjustment:** divide your break-even ROAS by the share of orders that actually get delivered.",
+      "Example: with 20% RTO, the serum's break-even ROAS of 1.52 becomes **1.52 ÷ 0.8 = 1.9**. This still ignores the extra return shipping cost, so treat it as the minimum.",
+      "With both GST and 20% RTO, the serum needs a ROAS of about **2.24** in Ads Manager just to break even. That is almost 50% higher than the 1.52 most brands would assume.",
+      { type: "h3", text: "3. Discounts and offers" },
+      "A 20% off sale cuts your margin, so it raises your break-even ROAS. Recalculate it for every major offer. A ROAS that was profitable at full price may not be profitable during a sale.",
+
+      { type: "h2", text: "Break-even ROAS vs target ROAS" },
+      "Break-even means zero profit. Your **target ROAS** should be higher, so you actually make money.",
+      "**Target ROAS = 1 ÷ (profit margin before ads − profit margin you want to keep)**",
+      "Example: the serum has a 66% margin. If you want to keep 20% of revenue as profit after ads, your target ROAS is 1 ÷ (0.66 − 0.20) = **2.17**.",
+      {
+        type: "table",
+        head: ["Metric", "Serum example"],
+        rows: [
+          ["Break-even ROAS", "1.52"],
+          ["Target ROAS for 20% profit", "2.17"],
+          ["ROAS where you lose money", "Below 1.52"],
+        ],
+      },
+      { type: "h3", text: "A note on repeat customers" },
+      "If your customers buy again and again, you may accept a first-order ROAS close to break-even, because the profit comes from later orders. That is a deliberate decision, not an accident. Track it with a separate Retention campaign, so you can see what repeat customers are really worth.",
+
+      { type: "h2", text: "How to use break-even ROAS in your Meta Ads decisions" },
+      "Once you know your break-even and target ROAS, every decision gets easier:",
+      {
+        type: "table",
+        head: ["Your ROAS", "What it means", "What to do"],
+        rows: [
+          ["🟢 Above target ROAS", "Profitable", "Consider scaling, gradually"],
+          ["🟡 Between break-even and target", "Making some money, below goal", "Improve creatives, offer or landing page before scaling"],
+          ["🔴 Below break-even", "Losing money on each sale", "Fix it, or cut spend, unless it is a deliberate first-order loss"],
+        ],
+      },
+      "Use it at every level:",
+      {
+        type: "ul",
+        items: [
+          "**Account level:** is Meta Ads profitable overall?",
+          "**Campaign level:** is prospecting profitable, or only retention?",
+          `**Ad set and creative level:** which new creatives clear break-even after their [test period](${CREATIVE_TEST_POST})?`,
+          `**Day level:** which days of the week consistently fall below break-even? See [day-of-week budgeting on Meta Ads](${DAY_BUDGET_POST}).`,
+        ],
+      },
+      { type: "h3", text: "Use blended numbers, not just Ads Manager" },
+      "Ads Manager only shows the sales Meta can attribute to its ads. For a fuller picture, also check your **blended ROAS**: total store revenue ÷ total ad spend, over the same period. If blended ROAS is above break-even but Meta's reported ROAS is not, your ads may be doing more than Meta can track.",
+
+      { type: "h2", text: "5 break-even ROAS mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Using gross margin only.** Product cost isn't your only cost. Include shipping, packaging, payment fees and returns.",
+          "**Forgetting GST.** If your purchase value includes GST, your real ROAS is lower than Ads Manager shows.",
+          "**Ignoring COD and RTO.** Undelivered orders still count as purchases in Meta.",
+          "**Using one number for every product.** A sofa and a cushion cover have very different margins. Calculate break-even ROAS by product or category.",
+          "**Never updating it.** Costs, shipping rates and discounts change. Recalculate at least every quarter, and before every big sale.",
+        ],
+      },
+      `**Make this easy:** bookmark our free [ecommerce calculator](${CALCULATOR_URL}) and run your numbers whenever your costs or prices change.`,
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is a good break-even ROAS?",
+            a: "There is no universal good break-even ROAS, because it depends entirely on your margins. A product with a 66% margin breaks even at a ROAS of about 1.5, while one with a 30% margin needs about 3.3. A lower break-even ROAS is better, because it gives your ads more room to be profitable.",
+          },
+          {
+            q: "How do you calculate break-even ROAS?",
+            a: "Calculate break-even ROAS by dividing 1 by your profit margin before ad spend. First, subtract all costs except ads, such as product, packaging, shipping, payment fees and returns, from your selling price. Divide that profit by the price to get your margin. Then divide 1 by the margin.",
+          },
+          {
+            q: "What is the difference between ROAS and break-even ROAS?",
+            a: "ROAS is the revenue your ads generate for every ₹1 spent, taken from Ads Manager. Break-even ROAS is the minimum ROAS you need to avoid losing money, worked out from your own costs. You need both: ROAS tells you how ads are performing, and break-even ROAS tells you whether that is profitable.",
+          },
+          {
+            q: "Should break-even ROAS include GST?",
+            a: "Your margin calculation should use revenue without GST, because GST is not your money. But if your store sends GST-inclusive purchase values to Meta, multiply your break-even ROAS by 1 plus the GST rate before comparing it with Ads Manager. At 18% GST, a break-even ROAS of 1.52 becomes about 1.79.",
+          },
+          {
+            q: "What is break-even CPA?",
+            a: "Break-even CPA is the maximum you can pay for one sale before you lose money on it. It equals your selling price minus all costs except ads. For example, if you sell a product for ₹1,000 and your costs are ₹340, your break-even CPA is ₹660.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Not sure if your ads are actually profitable?" },
+      "Most brands we audit are measuring ROAS without a clear break-even number, and some are losing money without realising it.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will work out your real break-even ROAS, including GST and COD, and show you where your Meta budget is and isn't profitable.`,
+    ],
+  },
   {
     slug: "meta-ad-hook-examples-d2c",
     title: "25+ Meta Ad Hook Examples for D2C Brands",
@@ -837,7 +1099,7 @@ export const blogPosts: BlogPost[] = [
         type: "table",
         head: ["Metric", "What to look for"],
         rows: [
-          ["Cost per result or ROAS", "At or better than your target"],
+          ["Cost per result or ROAS", `At or better than your target, and above your [break-even ROAS](${BREAK_EVEN_POST})`],
           ["Share of spend after day 7", "Meta keeps choosing it without a minimum spend"],
           ["Consistency", "Holds up over a couple of weeks, not just two good days"],
           ["Click-through rate and hook rate", "Useful for understanding why it works, not for picking winners on their own"],
@@ -1211,6 +1473,7 @@ export const blogPosts: BlogPost[] = [
         head: ["Question", "If yes"],
         rows: [
           ["Has ROAS declined for two or more weeks in a row?", "The decline is likely real"],
+          [`Is its ROAS still above your [break-even ROAS](${BREAK_EVEN_POST})?`, "It is still making you money, another reason to scale it down rather than pause it"],
           ["Is this creative taking a big share of campaign spend?", "Use the gradual method below, not a pause"],
           ["Do you have new creatives in the account that are already getting some spend?", "Redistribution will be easier"],
           ["Is the drop account-wide rather than just this ad?", "Check for seasonality, tracking or offer issues first"],
