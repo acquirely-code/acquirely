@@ -5,7 +5,7 @@ import { ecomBody as openSans, ecomDisplay as montserrat } from "@/lib/fonts";
 import markup from "./markup";
 import useLandingScripts from "../ecommerce/useLandingScripts";
 import { LEAD_VALUE_INR, UTM_KEYS, type AuditOutcome } from "@/lib/audit-form/rules";
-import { trackAuditLead } from "@/lib/audit-form/tracking";
+import { trackAuditLead, trackMetaQualifiedLead } from "@/lib/audit-form/tracking";
 import { EXPORTER_FIELD_ORDER, EXPORTER_FORM_ID } from "@/lib/exporter-form/rules";
 import "../ecommerce/ecommerce.css";
 import "../publishers/publishers.css";
@@ -80,7 +80,6 @@ export default function ExportersLanding() {
     const contact = $<HTMLFieldSetElement>("exp-contact");
     const progress = $("exp-progress");
     const result = $("exp-result");
-    const packageSelect = $<HTMLSelectElement>("exp-package");
     const errorBox = $("exp-error");
     const note = $("exp-note");
     const submit = $<HTMLButtonElement>("exp-submit");
@@ -151,7 +150,10 @@ export default function ExportersLanding() {
           }
           const outcome: AuditOutcome = answer.outcome && answer.outcome in RESULT_TEXT ? answer.outcome : "nurture";
           // Only for a saved lead (the honeypot answer carries no leadId).
-          if (answer.leadId) trackAuditLead(answer.leadId, outcome, LEAD_VALUE_INR[outcome], LEAD_VALUE_INR.qualified, EXPORTER_FORM_ID);
+          if (answer.leadId) {
+            trackAuditLead(answer.leadId, outcome, LEAD_VALUE_INR[outcome], LEAD_VALUE_INR.qualified, EXPORTER_FORM_ID);
+            if (outcome === "qualified") trackMetaQualifiedLead(answer.leadId, LEAD_VALUE_INR.qualified);
+          }
           const [title, text] = RESULT_TEXT[outcome];
           const titleEl = $("exp-result-title");
           const textEl = $("exp-result-text");
@@ -170,13 +172,31 @@ export default function ExportersLanding() {
         }
       });
 
-      // "Discuss <package>" buttons preselect the package in the form.
-      root.querySelectorAll<HTMLAnchorElement>("[data-package]").forEach((link) =>
+      // After a sent form, any link to it starts a fresh one.
+      root.querySelectorAll<HTMLAnchorElement>('a[href="#book"]').forEach((link) =>
         on(link, "click", () => {
-          if (business.hidden) showStep(1, false);
-          if (packageSelect) packageSelect.value = link.dataset.package || "";
+          if (!result.hidden) showStep(1, false);
         })
       );
+
+      // Hero button: the same form in a popup. It is moved into the dialog and back, so answers carry over.
+      const modal = $<HTMLDialogElement>("exp-modal");
+      const modalBody = $("exp-modal-body");
+      const slot = $("exp-form-slot");
+      if (modal && modalBody && slot) {
+        on($("exp-hero-cta"), "click", (e) => {
+          e.preventDefault();
+          modalBody.append(form);
+          modal.showModal();
+          (business.hidden ? contact : business).querySelector<HTMLElement>("input")?.focus({ preventScroll: true });
+        });
+        on(modal, "close", () => slot.append(form));
+        on($("exp-modal-close"), "click", () => modal.close());
+        // A press on the backdrop lands on the dialog itself.
+        on(modal, "pointerdown", (e) => {
+          if (e.target === modal) modal.close();
+        });
+      }
     }
 
     return () => cleanups.forEach((fn) => fn());

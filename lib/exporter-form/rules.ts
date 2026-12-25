@@ -2,17 +2,24 @@
 // validation and the same fit rules. Safe to import from the browser.
 import type { AuditOutcome } from "@/lib/audit-form/rules";
 
-export const EXPORTING_OPTIONS = ["Yes", "No"] as const;
-export const TURNOVER_OPTIONS = ["Below ₹2 crore", "₹2–5 crore", "₹5–20 crore", "Above ₹20 crore"] as const;
-export const PACKAGE_OPTIONS = ["", "Lead Engine", "Growth Engine", "Done-For-You Engine"] as const;
+// "Current status" question, saved under the key `exporting`.
+export const EXPORTING_OPTIONS = [
+  "I am already exporting",
+  "I have all the documentation to start exporting",
+  "I am not ready to export",
+] as const;
+// This form's own ad spend ranges, budget question and answers; the other audit forms keep theirs in lib/audit-form/rules.ts.
+export const EXPORTER_AD_SPEND_OPTIONS = ["Not running ads yet", "Under ₹1L", "₹1L+"] as const;
+export const EXPORTER_BUDGET_QUESTION =
+  "Our engagement starts at ₹75,000 + GST/month, plus your ad spend (starting from ₹50K). Does that work for you?";
+export const EXPORTER_BUDGET_OPTIONS = ["Yes, that works once I have all the details", "Need to think about it", "Not right now"] as const;
 
 export type ExporterFields = {
   company: string;
   product: string;
   exporting: string;
-  turnover: string;
-  markets: string;
-  package: string;
+  adSpend: string;
+  budget: string;
   name: string;
   role: string;
   email: string;
@@ -22,7 +29,7 @@ export type ExporterFieldName = keyof ExporterFields;
 
 // Sheet/CSV column order for the local CSV. The sheet's own order is set in scripts/exporters-sheet-webhook.gs.
 export const EXPORTER_COLUMNS = [
-  "submittedAt", "id", "outcome", "company", "product", "exporting", "turnover", "markets", "package",
+  "submittedAt", "id", "outcome", "company", "product", "exporting", "adSpend", "budget",
   "name", "role", "email", "phone", "landingPageUrl",
   "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "utm_id",
 ] as const;
@@ -39,10 +46,9 @@ const choice = (options: readonly string[], message: string) => (v: unknown) => 
 const rules: { [K in ExporterFieldName]: (value: unknown) => string | undefined } = {
   company: text(2, 160, "Please enter your company name."),
   product: text(2, 160, "Please enter your product category."),
-  exporting: choice(EXPORTING_OPTIONS, "Please choose an answer."),
-  turnover: choice(TURNOVER_OPTIONS, "Please choose your annual turnover."),
-  markets: text(0, 250, "Please keep target markets under 250 characters."),
-  package: choice(PACKAGE_OPTIONS, "Please choose a package."),
+  exporting: choice(EXPORTING_OPTIONS, "Please choose your current status."),
+  adSpend: choice(EXPORTER_AD_SPEND_OPTIONS, "Please choose your current monthly ad spend."),
+  budget: choice(EXPORTER_BUDGET_OPTIONS, "Please choose an answer."),
   name: text(2, 160, "Please enter your full name."),
   role: text(2, 120, "Please enter your role."),
   email: (v) => {
@@ -72,11 +78,11 @@ export function validateExporter(input: Record<string, unknown>): { data: Export
   return { data, errors };
 }
 
-// Who the audit is for: ₹2 crore+ turnover and existing export activity.
-// Rejected: turnover "Below ₹2 crore". Qualified: ₹2 crore+ and currently exporting. Nurture: ₹2 crore+, not exporting yet.
-export function qualifyExporter(lead: Pick<ExporterFields, "exporting" | "turnover">): AuditOutcome {
-  if (lead.turnover === "Below ₹2 crore") return "rejected";
-  return lead.exporting === "Yes" ? "qualified" : "nurture";
+// Qualified if BOTH: already exporting or has all the documentation, and the budget answer is "Yes, that works once I
+// have all the details". Nurture: anyone else. Nobody is rejected. Ad spend is saved but doesn't affect the bucket.
+export function qualifyExporter(lead: Pick<ExporterFields, "exporting" | "budget">): AuditOutcome {
+  const readyToExport = lead.exporting === EXPORTING_OPTIONS[0] || lead.exporting === EXPORTING_OPTIONS[1];
+  return readyToExport && lead.budget === EXPORTER_BUDGET_OPTIONS[0] ? "qualified" : "nurture";
 }
 
 export const EXPORTER_SHEET = { sheetEnv: "EXPORTERS_SHEET_WEBHOOK_URL", localFile: ".data/exporter-leads.csv" };

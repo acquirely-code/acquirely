@@ -64,6 +64,13 @@ export function trackMetaLead() {
   window.fbq?.("track", "Lead");
 }
 
+// Meta Lead at submit, for a form with no booking step (/exporters). Call for qualified leads only.
+export function trackMetaQualifiedLead(leadId: string, value: number) {
+  if (typeof window === "undefined") return;
+  ensureFbq(META_PIXEL_ID);
+  window.fbq?.("track", "Lead", { value, currency: "INR", lead_bucket: "qualified" }, { eventID: `lead_${leadId}` });
+}
+
 // Button texts the Meta Event setup tool already turns into AddToCart (pixel config "estRules"), as Meta stores them:
 // lowercase, punctuation and the word "a" dropped ("Book a Call" → "book call"). Keep in step with Events Manager.
 export const CODELESS_ADD_TO_CART = new Set([
@@ -89,6 +96,7 @@ export function trackCtaAddToCart(cta: Element) {
 // Meta: InitiateCheckout for qualified only, with the same event ID as the server's Conversions API event
 // (lib/audit-form/meta-capi.ts) so Meta de-duplicates the pair. Lead is NOT sent at submit: it fires once the call is
 // booked, from a Meta Event setup tool rule on /lead-gen-thank-you, or from trackMetaLead on /funnel-review-thank-you.
+// The /exporters form has no booking step, so it also sends trackMetaQualifiedLead below.
 // GA4: generate_lead for every bucket, plus qualify_lead for qualified only.
 export function trackAuditLead(leadId: string, bucket: "qualified" | "nurture" | "rejected", value: number, qualifiedValue: number, formId = "lead_gen_audit") {
   if (typeof window === "undefined") return;

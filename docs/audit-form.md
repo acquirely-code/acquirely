@@ -42,22 +42,23 @@ The two-step **Export Growth Audit** form on `/exporters` posts to `app/api/lead
 
 | Bucket | Rule | Visitor sees |
 | --- | --- | --- |
-| Rejected | Turnover "Below ₹2 crore" | "Thank you for sharing your details… get in touch if there's a suitable opportunity." |
-| Qualified | ₹2 crore+ and currently exporting | "Thanks, we've got your details… back to you within 24 hours to schedule your Export Growth Audit." |
-| Nurture | ₹2 crore+, not exporting yet | "Thanks, we've got your details… back to you shortly." |
+| Qualified | Status "I am already exporting" or "I have all the documentation to start exporting", and budget answer "Yes, that works once I have all the details" | "Thanks, we've got your details… back to you within 24 hours to schedule your Export Growth Audit." |
+| Nurture | Everyone else | "Thanks, we've got your details… back to you shortly." |
+
+It also asks current monthly ad spend and whether ₹75,000 + GST/month plus ad spend (from ₹50K) works. Both are required and saved to the sheet; ad spend doesn't affect the bucket. Nobody is rejected. The hero button opens the same form in a popup; other buttons scroll to it.
 
 There is no booking step: the team follows up from the sheet. Set the sheet up the same way as above, with two differences:
 
 - Paste `scripts/exporters-sheet-webhook.gs` into the new sheet's Apps Script.
 - Put the web app URL in the Cloudflare Worker secret `EXPORTERS_SHEET_WEBHOOK_URL`.
 
-Until it is set, the live form answers "We couldn't save your details just now". Tracking is the same as the audit form (Meta `InitiateCheckout` for qualified only, GA4 `generate_lead` / `qualify_lead` with `form_id: "exporters_audit"`), browser only: no Conversions API event yet. Locally, without the webhook, rows go to `.data/exporter-leads.csv`.
+Until it is set, the live form answers "We couldn't save your details just now". Tracking is the same as the audit form (Meta `InitiateCheckout` plus `Lead`, both for qualified only and both at submit because there is no booking step; GA4 `generate_lead` / `qualify_lead` with `form_id: "exporters_audit"`), browser only: no Conversions API event yet. Locally, without the webhook, rows go to `.data/exporter-leads.csv`.
 
 ## Tracking
 
 Fired only after the server has saved the lead, never on button click.
 
-- **Meta Pixel (browser):** on submit, qualified only: `InitiateCheckout` with value 1000 and eventID `ic_<id>`. `Lead` is not sent from code: a Meta **Event setup tool** rule (URL = `/lead-gen-thank-you`, where Zoho Bookings lands after booking) fires it. The same tool also fires `AddToCart` on several CTA button clicks. Nurture and rejected submissions send no Meta events.
+- **Meta Pixel (browser):** on submit, qualified only: `InitiateCheckout` with value 1000 and eventID `ic_<id>`. Except on `/exporters`, `Lead` is not sent at submit: a Meta **Event setup tool** rule (URL = `/lead-gen-thank-you`, where Zoho Bookings lands after booking) fires it. The same tool also fires `AddToCart` on several CTA button clicks. Nurture and rejected submissions send no Meta events.
 - **Meta Conversions API (server):** the same events with the same `event_id`, so Meta de-duplicates each pair. Includes SHA-256 hashed email, phone (with country code), first/last name and lead ID, plus IP, user agent, `_fbp` and `_fbc` (or one built from `fbclid`). Needs `NEXT_PUBLIC_META_PIXEL_ID` and `META_CAPI_ACCESS_TOKEN`. A CAPI failure is logged and never fails the lead.
 - **GA4:** `generate_lead` with value, currency and `lead_bucket`; for qualified also `qualify_lead`. Mark `generate_lead` / `qualify_lead` as key events in GA4. Needs `NEXT_PUBLIC_GA4_MEASUREMENT_ID`.
 

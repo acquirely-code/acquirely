@@ -1,4 +1,5 @@
 import { withImgDims } from "@/lib/img-dims";
+import { EXPORTER_AD_SPEND_OPTIONS, EXPORTER_BUDGET_OPTIONS, EXPORTER_BUDGET_QUESTION, EXPORTING_OPTIONS } from "@/lib/exporter-form/rules";
 import { THEME_TOGGLE } from "../ecommerce/theme";
 // Page markup for /exporters, rendered by ExportersLanding. Shares ecommerce.css and the plan/guarantee styles in
 // publishers.css; exporter-only styles live in exporters.css. The calculator and the two-step form are wired up in
@@ -7,6 +8,10 @@ import { THEME_TOGGLE } from "../ecommerce/theme";
 const ARROW = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
 const TICK = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
 const LINKEDIN = `<svg width="14" height="14" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2S12.8 13.5 12.8 15.1V21H9z"/></svg>`;
+
+// A required single-choice question in the audit form.
+const radios = (name: string, question: string, options: readonly string[]) =>
+  `<div class="exp-radios" role="radiogroup" aria-labelledby="exp-q-${name}"><p id="exp-q-${name}">${question}</p>${options.map((o) => `<label><input type="radio" name="${name}" value="${o}" required><span>${o}</span></label>`).join("")}</div>`;
 
 const markup = `
 <!-- ============ NAV ============ -->
@@ -31,7 +36,7 @@ const markup = `
       <h1><span class="ln">Grow your export revenue.</span> <span class="ln"><span class="grad">Reach new markets.</span></span></h1>
       <p class="lede">Reach <b>importers, distributors and bulk buyers</b> in your target countries with a digital buyer acquisition system built for your business.</p>
       <div class="hero-cta">
-        <a class="btn" href="#book">Get My Export Growth Plan ${ARROW}</a>
+        <a class="btn" href="#book" id="exp-hero-cta" aria-haspopup="dialog">Get My Export Growth Plan ${ARROW}</a>
       </div>
       <div class="trust-row">
         <span>${TICK}Google, Meta &amp; LinkedIn campaigns</span>
@@ -283,7 +288,7 @@ const markup = `
           <li><b>Conversion tracking and unlimited creative testing</b></li>
           <li><b>Lead scoring, intent screening and phone OTP validation</b></li>
         </ul>
-        <a class="btn line" href="#book" data-package="Lead Engine">Discuss Lead Engine</a>
+        <a class="btn line" href="#book">Discuss Lead Engine</a>
       </div>
 
       <div class="pub-plan feat">
@@ -299,7 +304,7 @@ const markup = `
           <li><b>Closed-deal feedback to Meta and Google, with weekly reporting</b></li>
           <li><b>Eligible for the 90-day exporter commitment <em class="pub-tag">50 enquiries</em></b></li>
         </ul>
-        <a class="btn blue" href="#book" data-package="Growth Engine">Discuss Growth Engine ${ARROW}</a>
+        <a class="btn blue" href="#book">Discuss Growth Engine ${ARROW}</a>
       </div>
 
       <div class="pub-plan">
@@ -314,7 +319,7 @@ const markup = `
           <li><b>Website and landing page build and maintenance</b></li>
           <li><b>Eligible for the 90-day exporter commitment</b></li>
         </ul>
-        <a class="btn line" href="#book" data-package="Done-For-You Engine">Discuss Done-For-You</a>
+        <a class="btn line" href="#book">Discuss Done-For-You</a>
       </div>
     </div>
 
@@ -360,20 +365,18 @@ const markup = `
         </ul>
       </div>
 
+      <div id="exp-form-slot">
       <form class="dform exp-form" id="exp-form" novalidate>
-        <h3>Get My Export Growth Plan</h3>
+        <h3 id="exp-form-title">Get My Export Growth Plan</h3>
         <p class="exp-step" id="exp-progress">Step 1 of 2 · Your business</p>
         <input type="text" name="company_fax" tabindex="-1" autocomplete="off" class="exp-hp" aria-hidden="true">
         <fieldset id="exp-business">
           <legend class="exp-sr">Your business</legend>
           <label>Company name<input name="company" autocomplete="organization" required maxlength="160"></label>
           <label>Product category<input name="product" required maxlength="160" placeholder="For example, engineering castings"></label>
-          <div class="exp-pair">
-            <label>Currently exporting?<select name="exporting" required><option value="">Select one</option><option>Yes</option><option>No</option></select></label>
-            <label>Annual turnover<select name="turnover" required><option value="">Select a range</option><option>Below ₹2 crore</option><option>₹2–5 crore</option><option>₹5–20 crore</option><option>Above ₹20 crore</option></select></label>
-          </div>
-          <label>Target markets <span class="exp-opt">(optional)</span><input name="markets" placeholder="For example, UAE or Germany" maxlength="250"></label>
-          <label>Package interest <span class="exp-opt">(optional)</span><select name="package" id="exp-package"><option value="">Help me choose</option><option>Lead Engine</option><option>Growth Engine</option><option>Done-For-You Engine</option></select></label>
+          <label>Current status<select name="exporting" required><option value="">Select one</option>${EXPORTING_OPTIONS.map((o) => `<option>${o}</option>`).join("")}</select></label>
+          ${radios("adSpend", "Current monthly ad spend (Meta + Google)", EXPORTER_AD_SPEND_OPTIONS)}
+          ${radios("budget", EXPORTER_BUDGET_QUESTION, EXPORTER_BUDGET_OPTIONS)}
           <button type="button" class="btn blue" id="exp-continue">Continue ${ARROW.replace(/18/g, "16")}</button>
         </fieldset>
         <fieldset id="exp-contact" hidden disabled>
@@ -391,6 +394,7 @@ const markup = `
         </div>
         <p class="note" id="exp-note">We reply within 24 hours. Your details are used only to contact you about the audit.</p>
       </form>
+      </div>
     </div>
   </div>
 </section>
@@ -403,6 +407,12 @@ const markup = `
     </div>
   </div>
 </footer>
+
+<!-- The hero button opens the form above in this popup: ExportersLanding moves it in, and back on close. -->
+<dialog class="exp-modal" id="exp-modal" aria-labelledby="exp-form-title">
+  <button type="button" class="exp-modal-x" id="exp-modal-close" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="dcard" id="exp-modal-body"></div>
+</dialog>
 
 <div class="mcta"><a class="btn" href="#book">Get My Export Growth Plan</a></div>
 `;

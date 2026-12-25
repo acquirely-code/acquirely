@@ -4,8 +4,8 @@
 // After pasting a new version: Deploy > Manage deployments > Edit > Version: New version > Deploy (same URL).
 const COLUMNS = [
   ['submittedAt', 'Submitted at'], ['outcome', 'Bucket'], ['company', 'Company name'], ['product', 'Product category'],
-  ['exporting', 'Currently exporting?'], ['turnover', 'Annual turnover'], ['markets', 'Target markets'],
-  ['package', 'Package interest'], ['name', 'Full name'], ['role', 'Role'], ['email', 'Work email'], ['phone', 'Phone'],
+  ['exporting', 'Current status'], ['adSpend', 'Monthly ad spend'], ['budget', '₹75K + GST works?'],
+  ['name', 'Full name'], ['role', 'Role'], ['email', 'Work email'], ['phone', 'Phone'],
   ['landingPageUrl', 'Landing page'], ['utm_source', 'utm_source'], ['utm_medium', 'utm_medium'],
   ['utm_campaign', 'utm_campaign'], ['utm_content', 'utm_content'], ['utm_term', 'utm_term'], ['utm_id', 'utm_id'],
   ['id', 'Lead ID'],
@@ -13,10 +13,12 @@ const COLUMNS = [
 
 // Other header names a column may already have, e.g. one typed in by hand.
 const ALIASES = {
+  exporting: ['Currently exporting?'],
   company: ['Company'],
   product: ['Product', 'Products'],
   phone: ['Phone Number', 'WhatsApp', 'Contact Number'],
   email: ['Email'],
+  adSpend: ['Current monthly ad spend (Meta + Google)', 'Current monthly ad spend', 'Ad spend'],
 };
 
 // The URL is public once deployed: limit length. Each new row is formatted as plain text before writing, so a phone
