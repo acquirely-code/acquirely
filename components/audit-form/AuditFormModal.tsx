@@ -7,6 +7,7 @@ import {
   UTM_KEYS,
   AD_SPEND_OPTIONS,
   AUDIT_FIELD_ORDER,
+  AUDIT_TRAP,
   BUDGET_OPTIONS,
   BUDGET_QUESTION,
   COUNTRY_CODES,
@@ -131,7 +132,7 @@ export default function AuditFormModal({ open, onClose, fontClass = "", ruleset 
     setErrors(errs);
     if (!data) return focusFirstError(errs);
 
-    const honeypot = (event.currentTarget.elements.namedItem("company_fax") as HTMLInputElement | null)?.value || "";
+    const honeypot = (event.currentTarget.elements.namedItem(AUDIT_TRAP) as HTMLInputElement | null)?.value || "";
     const prefilledBookingUrl = bookingUrlFor(bookingBase, data);
     setBookingUrl(prefilledBookingUrl);
     setStatus({ kind: "sending" });
@@ -139,7 +140,7 @@ export default function AuditFormModal({ open, onClose, fontClass = "", ruleset 
       const response = await fetch("/api/lead/audit", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, ruleset, company_fax: honeypot, landingPageUrl: window.location.href, utm: readUtm() }),
+        body: JSON.stringify({ ...data, ruleset, [AUDIT_TRAP]: honeypot, landingPageUrl: window.location.href, utm: readUtm() }),
       });
       const result = (await response.json().catch(() => ({}))) as { ok?: boolean; leadId?: string; outcome?: AuditOutcome; error?: string; reason?: string; detail?: string; fieldErrors?: AuditFieldErrors };
       // The setup problem, for whoever opens the console. Visitors only see the friendly message.
@@ -271,7 +272,7 @@ export default function AuditFormModal({ open, onClose, fontClass = "", ruleset 
           {radios("budget", BUDGET_QUESTION, BUDGET_OPTIONS)}
 
           {/* Honeypot for bots: hidden from people and screen readers. */}
-          <input type="text" name="company_fax" tabIndex={-1} autoComplete="off" className={styles.hp} aria-hidden="true" />
+          <input type="text" name={AUDIT_TRAP} style={{ display: "none" }} tabIndex={-1} autoComplete="off" aria-hidden="true" data-1p-ignore="" data-lpignore="true" data-bwignore="" />
 
           {formError && <p className={styles.formError} role="alert">{formError}</p>}
           <button type="submit" className={styles.submit} disabled={status.kind === "sending"}>

@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { POST } from "@/app/api/lead/audit/route";
-import { AD_SPEND_OPTIONS, BUDGET_OPTIONS, qualifyAudit, qualifyAuditFunnelReview, qualifyAuditLeadGen, rulesetFor, REVENUE_OPTIONS, validateAudit } from "@/lib/audit-form/rules";
+import { AUDIT_TRAP, AD_SPEND_OPTIONS, BUDGET_OPTIONS, qualifyAudit, qualifyAuditFunnelReview, qualifyAuditLeadGen, rulesetFor, REVENUE_OPTIONS, validateAudit } from "@/lib/audit-form/rules";
 import { resetRateLimitForTests as resetStoreForTests } from "@/lib/audit-form/http";
 
 const lead = (overrides: Record<string, unknown> = {}) => ({
@@ -137,15 +137,19 @@ describe("POST /api/lead/audit", () => {
   });
 
   it("silently drops honeypot submissions", async () => {
-    const res = await post({ ...lead(), company_fax: "123" });
+    const res = await post({ ...lead(), [AUDIT_TRAP]: "123" });
     expect(res.data.ok).toBe(true);
     expect(res.data.leadId).toBeUndefined();
     expect(() => readFileSync(file)).toThrow();
   });
 
   it("still sends a qualified person to booking if autofill hits the honeypot", async () => {
-    const res = await post({ ...lead({ budget: "Yes, that works", revenue: "₹10L – ₹50L", adSpend: "₹5L+" }), company_fax: "Acme" });
+    const res = await post({ ...lead({ budget: "Yes, that works", revenue: "₹10L – ₹50L", adSpend: "₹5L+" }), [AUDIT_TRAP]: "Acme" });
     expect(res.data.outcome).toBe("qualified");
+  });
+
+  it("saves the lead when a cached page's autofilled company_fax arrives", async () => {
+    expect((await post({ ...lead(), company_fax: "Acme" })).data.leadId).toBeTruthy();
   });
 
   it("rate-limits one IP", async () => {

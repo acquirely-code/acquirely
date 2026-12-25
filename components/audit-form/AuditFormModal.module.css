@@ -153,8 +153,6 @@
 .submit:focus-visible { outline: 3px solid var(--af-accent); outline-offset: 3px; }
 @media (max-width: 480px) { .submit { justify-self: stretch; } }
 
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-
 .done { display: grid; justify-items: center; gap: 12px; padding: 36px 24px 32px; text-align: center; }
 .done h3 { margin: 4px 0 0; font-family: var(--font-ecom-display, system-ui, sans-serif); font-size: 22px; color: var(--af-ink); }
 .done p { margin: 0; max-width: 460px; font-size: 15.5px; line-height: 1.6; }

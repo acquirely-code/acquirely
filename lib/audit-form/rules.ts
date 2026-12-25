@@ -8,6 +8,10 @@ export const BUDGET_OPTIONS = ["Yes, that works", "Need to think about it", "Not
 
 export const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "utm_id"] as const;
 
+// Spam trap: a hidden field people never see. A submission that fills it is not saved, so autofill must never touch it:
+// keep the name meaningless ("company_fax" could be autofilled for real visitors) and the field display:none.
+export const AUDIT_TRAP = "form_ref";
+
 export const BUDGET_QUESTION = "Our engagements start at ₹75,000 + GST/month, plus your ad spend. Does that work for you?";
 
 // Country codes offered in the phone field. India first and default.

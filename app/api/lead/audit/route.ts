@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { clientIp, json, overLimit, readBody } from "@/lib/audit-form/http";
-import { rulesetFor, UTM_KEYS, validateAudit } from "@/lib/audit-form/rules";
+import { AUDIT_TRAP, rulesetFor, UTM_KEYS, validateAudit } from "@/lib/audit-form/rules";
 import { auditStorageProblem, saveAuditLead, type AuditRecord } from "@/lib/audit-form/server";
 import { sendAuditCapiEvents } from "@/lib/audit-form/meta-capi";
 
@@ -27,7 +27,7 @@ export async function POST(request: Request) {
   // Honeypot: a hidden field people never fill. Nothing is saved or tracked (no leadId), but the answer still
   // carries the real bucket: browser/password-manager autofill can fill it for a real person, and a qualified
   // visitor must still reach the booking page.
-  if (shortText(body.company_fax, 200)) return json({ ok: true, outcome: qualifyAudit(data) });
+  if (shortText(body[AUDIT_TRAP], 200)) return json({ ok: true, outcome: qualifyAudit(data) });
 
   if (overLimit(`ip:${clientIp(request)}`, IP_LIMIT_PER_HOUR, 60 * 60 * 1000)) return json({ ok: false, error: "rate_limited" }, 429);
 
