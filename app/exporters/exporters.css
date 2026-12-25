@@ -1,0 +1,129 @@
+/* Exporter-only additions on top of ecommerce.css and publishers.css (plans, pills, feature ticks). Every rule is
+   under .exp so nothing leaks into other routes. Colours come from the .ecom variables, so dark mode mostly follows. */
+
+/* Hero: the photo with the 50-enquiry pledge under it */
+.exp .exp-visual{width:100%;max-width:980px;margin:0;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(15,23,42,.35)}
+.exp .exp-visual img{width:100%;aspect-ratio:16/8;object-fit:cover}
+@media (max-width:640px){.exp .exp-visual img{aspect-ratio:3/2}
+}
+.exp .exp-pledge{display:flex;align-items:center;gap:20px;padding:20px 24px;border-top:3px solid var(--orange)}
+.exp .exp-pledge > b{flex:none;font-family:var(--display);font-weight:800;font-size:clamp(48px,6vw,68px);line-height:1;letter-spacing:-.03em}
+.exp .exp-pledge > span{font-size:14px;color:var(--muted)}
+.exp .exp-pledge strong{display:block;font-family:var(--display);font-size:clamp(16px,1.8vw,19px);color:var(--ink);line-height:1.3;margin-bottom:4px}
+.exp .exp-pledge a{color:var(--blue-2);font-weight:600}
+@media (max-width:480px){.exp .exp-pledge{flex-direction:column;align-items:flex-start;gap:8px;padding:18px}
+}
+
+/* Card grids: growth goals, how it works */
+.exp .exp-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.exp .exp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){.exp .exp-grid{grid-template-columns:1fr}
+}
+.exp .exp-grid > .card{padding:24px;display:grid;gap:10px;align-content:start}
+.exp .exp-grid h3{font-size:17px}
+.exp .exp-grid p{font-size:14.5px;color:var(--muted)}
+
+/* The reach gap */
+.exp .exp-gaps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1000px;margin-inline:auto}
+@media (max-width:700px){.exp .exp-gaps{grid-template-columns:1fr}
+}
+.exp .exp-gaps .card{padding:24px 26px;border-left:3px solid var(--orange)}
+.exp .exp-gaps h3{font-size:17px;margin-bottom:6px}
+.exp .exp-gaps p{font-size:15px}
+
+/* The opportunity: market cards */
+.exp .rc-t{color:#FDBA74;background:rgba(243,117,19,.14)}
+
+/* Two-column sections: engine, calculator */
+.exp .exp-split{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media (max-width:900px){.exp .exp-split{grid-template-columns:1fr}
+}
+.exp .exp-split > div:first-child h2{font-size:clamp(28px,3.6vw,40px);font-weight:700;margin-top:12px}
+.exp .exp-split > div:first-child > p{font-size:clamp(16px,1.5vw,18px);margin-top:16px}
+.exp .exp-split > div:first-child .btn{margin-top:28px}
+.exp .exp-panel{padding:clamp(22px,3vw,32px)}
+.exp .exp-panel h3{font-size:20px}
+.exp .exp-own{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px}
+.exp .exp-own b{color:var(--ink)}
+.exp .exp-small{font-size:13.5px;color:var(--muted);margin-top:14px}
+.exp .exp-small a{color:var(--blue-2);font-weight:600}
+.exp .exp-center{text-align:center;max-width:720px;margin:28px auto 0}
+
+/* Buyer value calculator */
+.exp .exp-calc{padding:clamp(20px,3vw,30px)}
+.exp .exp-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:460px){.exp .exp-inputs{grid-template-columns:1fr}
+}
+.exp .exp-inputs label{display:grid;gap:6px;font-size:13.5px;font-weight:600;color:var(--ink)}
+.exp .exp-inputs input{font:inherit;font-size:16px;font-weight:400;width:100%;min-width:0;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.exp .exp-inputs input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(43,127,255,.22)}
+.exp .exp-inputs input:invalid{border-color:var(--bad)}
+.exp .exp-results{margin-top:20px;background:var(--dark-card);border:1px solid var(--dark-line);border-radius:12px;padding:6px 18px}
+.exp .exp-results div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding:12px 0}
+.exp .exp-results div + div{border-top:1px solid var(--dark-line)}
+.exp .exp-results span{font-size:14px;color:var(--dark-muted)}
+.exp .exp-results output{font-family:var(--display);font-weight:800;font-size:clamp(18px,2vw,22px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* How it works: numbered steps and the 90-day timeline */
+.exp .exp-steps .num{margin-bottom:4px}
+.exp .exp-timeline{margin-top:28px;background:var(--blue-soft);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,3vw,32px)}
+.exp .exp-timeline h3{font-size:19px}
+.exp .exp-timeline ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:860px){.exp .exp-timeline ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:460px){.exp .exp-timeline ol{grid-template-columns:1fr}
+}
+.exp .exp-timeline li{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:10px;padding:16px;display:grid;gap:4px;align-content:start}
+.exp .exp-timeline li:nth-child(n+3){border-top-color:var(--orange)}
+.exp .exp-timeline li b{font-family:var(--display);color:var(--ink);font-size:15px}
+.exp .exp-timeline li span{font-size:14px;color:var(--muted)}
+
+/* Commitment terms (dark band) */
+.exp .exp-terms{max-width:820px;margin:26px auto 0;text-align:center;font-size:13px;color:var(--dark-muted)}
+
+/* Packages: three plans instead of the publishers' two */
+.exp .exp-plans{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}
+@media (max-width:980px){.exp .exp-plans{grid-template-columns:1fr;max-width:560px}
+}
+.exp .exp-plans .pub-plan{height:100%;grid-template-rows:auto auto auto auto 1fr auto}
+.exp .exp-plans .pub-feats li{grid-template-columns:22px 1fr}
+.exp .exp-plans .pub-feats li::before{grid-row:auto}
+.exp .exp-plans .pub-plan .btn{align-self:end}
+.exp .exp-panel .pub-feats li::before{grid-row:auto}
+
+/* Audit form (dark card) */
+.exp .exp-for{margin-top:24px!important;font-size:12px!important;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)!important}
+.exp .exp-form h3{font-size:22px}
+.exp .exp-form fieldset{border:0;margin:0;padding:0;min-inline-size:0;display:grid;gap:6px}
+.exp .exp-form label{display:grid;gap:6px}
+.exp .exp-step{margin-top:6px!important;font-size:13px!important;font-weight:700;color:var(--blue)!important}
+.exp .exp-opt{font-weight:400;color:var(--dark-muted)}
+.exp .exp-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+@media (max-width:460px){.exp .exp-pair{grid-template-columns:1fr}
+}
+.exp .exp-form select{appearance:none;padding-right:36px;background:#0F141F url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CBD5E1' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 12px center/16px no-repeat}
+.exp .exp-form input::placeholder{color:#64748B}
+.exp .exp-form .btn.blue{margin-top:18px;width:100%;font-size:16px;padding:15px 22px}
+.exp .exp-actions{display:grid;grid-template-columns:auto 1fr;gap:10px;margin-top:18px}
+.exp .exp-actions .btn{margin-top:0!important}
+.exp .exp-form .btn.line{background:transparent;color:#E5E7EB;border:1px solid #2E3546;border-radius:12px;font-size:15px;padding:14px 20px}
+.exp .exp-form .btn.line:hover{border-color:#64748B;transform:none}
+.exp .exp-result{display:grid;gap:10px;margin-top:14px;padding:18px;border:1px solid #2E3546;border-radius:12px;background:#0F141F}
+.exp .exp-result:focus{outline:none}
+.exp .exp-result h3{font-size:18px;color:#4ADE80}
+.exp .exp-result .btn{justify-self:start}
+.exp .exp-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* Dark theme (html[data-theme=dark]) */
+[data-theme=dark] .exp .exp-visual{box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+[data-theme=dark] .exp .exp-pledge a,[data-theme=dark] .exp .exp-small a{color:#60A5FA}
+[data-theme=dark] .exp .exp-timeline{background:#121B2E}
+
+/* Fixes on top of the shared styles */
+.exp [hidden]{display:none!important}
+.exp h3{font-weight:700}
+.exp .dcard h2{font-weight:700}
+.exp .exp-plans .pub-feats{align-content:start}
+.exp .exp-form label{display:block}
+.exp .exp-form label input,.exp .exp-form label select{display:block;margin-top:6px}

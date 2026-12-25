@@ -1,4 +1,5 @@
-/* Publisher-only additions on top of ecommerce.css. Every rule is under .pub so nothing leaks into other routes. */
+/* Publisher additions on top of ecommerce.css. Every rule is under .pub so nothing leaks into other routes.
+   /exporters also carries .pub to reuse the plan, pill and feature-list styles: check it when changing those. */
 
 /* How it works: five steps */
 .pub .pub-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
