@@ -4,12 +4,41 @@ import { useEffect, useRef } from "react";
 import { ecomBody as openSans, ecomDisplay as montserrat } from "@/lib/fonts";
 import markup from "./markup";
 import useLandingScripts from "../ecommerce/useLandingScripts";
+import { LEAD_VALUE_INR, UTM_KEYS, type AuditOutcome } from "@/lib/audit-form/rules";
+import { trackAuditLead } from "@/lib/audit-form/tracking";
+import { EXPORTER_FIELD_ORDER, EXPORTER_FORM_ID } from "@/lib/exporter-form/rules";
 import "../ecommerce/ecommerce.css";
 import "../publishers/publishers.css";
 import "./exporters.css";
 import "../ecommerce/ecommerce-dark.css";
 
 const rupees = new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 2, minimumFractionDigits: 0 });
+
+// UTM values from the URL, or from the cookies the site's lead-tracking script sets on landing.
+function readUtm() {
+  const params = new URLSearchParams(window.location.search);
+  const cookies = Object.fromEntries(document.cookie.split("; ").filter(Boolean).map((c) => {
+    const i = c.indexOf("=");
+    try {
+      return [c.slice(0, i), decodeURIComponent(c.slice(i + 1))];
+    } catch {
+      return [c.slice(0, i), ""];
+    }
+  }));
+  return Object.fromEntries(UTM_KEYS.map((key) => [key, params.get(key) || cookies[key] || ""]));
+}
+
+const SERVER_ERRORS: Record<string, string> = {
+  rate_limited: "Too many attempts from this network. Please try again in a little while.",
+  invalid_fields: "Some details look incomplete. Please check the form and try again.",
+};
+const FALLBACK_ERROR = "We couldn't save your details just now. Please try again in a few minutes, or email team@acquirely.in.";
+
+const RESULT_TEXT: Record<AuditOutcome, [string, string]> = {
+  qualified: ["Thanks, we’ve got your details", "Our team will review them and get back to you within 24 hours to schedule your Export Growth Audit."],
+  nurture: ["Thanks, we’ve got your details", "Our team will review them and get back to you shortly."],
+  rejected: ["Thank you for sharing your details", "Our team will review them and get in touch if there's a suitable opportunity."],
+};
 
 export default function ExportersLanding() {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -45,19 +74,29 @@ export default function ExportersLanding() {
     inputs.forEach((i) => on(i, "input", updateCalc));
     updateCalc();
 
-    // Two-step audit form. Preview only: it validates and sends nothing.
+    // Two-step audit form. Step 2 posts to /api/lead/exporters, which saves the lead to the Exporter Leads sheet.
     const form = $<HTMLFormElement>("exp-form");
     const business = $<HTMLFieldSetElement>("exp-business");
     const contact = $<HTMLFieldSetElement>("exp-contact");
     const progress = $("exp-progress");
     const result = $("exp-result");
     const packageSelect = $<HTMLSelectElement>("exp-package");
+    const errorBox = $("exp-error");
+    const note = $("exp-note");
+    const submit = $<HTMLButtonElement>("exp-submit");
     if (form && business && contact && progress && result) {
+      const showError = (message: string) => {
+        if (!errorBox) return;
+        errorBox.textContent = message;
+        errorBox.hidden = !message;
+      };
       const showStep = (step: 1 | 2 | 3, focus = true) => {
         business.hidden = business.disabled = step !== 1;
         contact.hidden = contact.disabled = step !== 2;
         result.hidden = step !== 3;
         progress.hidden = step === 3;
+        if (note) note.hidden = step === 3;
+        showError("");
         if (step === 3) {
           result.focus();
           return;
@@ -77,16 +116,57 @@ export default function ExportersLanding() {
         if (validateStep(business)) showStep(2);
       });
       on($("exp-back"), "click", () => showStep(1));
-      on($("exp-restart"), "click", () => showStep(1));
-      on(form, "submit", (e) => {
+      let sending = false;
+      on(form, "submit", async (e) => {
         e.preventDefault();
         if (!business.hidden) {
           if (validateStep(business)) showStep(2);
           return;
         }
-        if (!contact.hidden && validateStep(contact)) {
+        if (contact.hidden || sending || !validateStep(contact)) return;
+
+        // Step 1's fieldset is disabled while step 2 shows, and disabled fields drop out of FormData: re-enable it
+        // just for the read.
+        business.disabled = false;
+        const formData = new FormData(form);
+        business.disabled = true;
+        const fields = Object.fromEntries(EXPORTER_FIELD_ORDER.map((name) => [name, String(formData.get(name) ?? "")]));
+        const honeypot = String(formData.get("company_fax") ?? "");
+        sending = true;
+        showError("");
+        if (submit) {
+          submit.disabled = true;
+          submit.textContent = "Sending…";
+        }
+        try {
+          const response = await fetch("/api/lead/exporters", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ ...fields, company_fax: honeypot, landingPageUrl: window.location.href, utm: readUtm() }),
+          });
+          const answer = (await response.json().catch(() => null)) as { ok?: boolean; error?: string; leadId?: string; outcome?: AuditOutcome } | null;
+          if (!response.ok || !answer?.ok) {
+            showError(SERVER_ERRORS[answer?.error || ""] || FALLBACK_ERROR);
+            return;
+          }
+          const outcome: AuditOutcome = answer.outcome && answer.outcome in RESULT_TEXT ? answer.outcome : "nurture";
+          // Only for a saved lead (the honeypot answer carries no leadId).
+          if (answer.leadId) trackAuditLead(answer.leadId, outcome, LEAD_VALUE_INR[outcome], LEAD_VALUE_INR.qualified, EXPORTER_FORM_ID);
+          const [title, text] = RESULT_TEXT[outcome];
+          const titleEl = $("exp-result-title");
+          const textEl = $("exp-result-text");
+          if (titleEl) titleEl.textContent = title;
+          if (textEl) textEl.textContent = text;
           form.reset();
           showStep(3);
+        } catch {
+          showError(FALLBACK_ERROR);
+        } finally {
+          sending = false;
+          if (submit) {
+            submit.disabled = false;
+            submit.textContent = "Get My Growth Plan";
+          }
         }
       });
 

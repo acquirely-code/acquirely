@@ -127,3 +127,6 @@
 .exp .exp-plans .pub-feats{align-content:start}
 .exp .exp-form label{display:block}
 .exp .exp-form label input,.exp .exp-form label select{display:block;margin-top:6px}
+.exp .exp-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.exp .exp-error{margin-top:12px;padding:12px 14px;border:1px solid rgba(248,113,113,.4);border-radius:10px;background:rgba(248,113,113,.08);color:#FCA5A5;font-size:14px}
+.exp .exp-form button[disabled]{opacity:.65;cursor:progress;transform:none}

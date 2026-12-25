@@ -3,8 +3,7 @@ import { THEME_TOGGLE } from "../ecommerce/theme";
 // Page markup for /exporters, rendered by ExportersLanding. Shares ecommerce.css and the plan/guarantee styles in
 // publishers.css; exporter-only styles live in exporters.css. The calculator and the two-step form are wired up in
 // ExportersLanding.tsx.
-// FORM: the audit form is a preview for now. It validates and sends nothing. Wire it to a lead endpoint before
-// sending paid traffic here.
+// FORM: posts to app/api/lead/exporters, which saves to the Exporter Leads sheet (EXPORTERS_SHEET_WEBHOOK_URL).
 const ARROW = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
 const TICK = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
 const LINKEDIN = `<svg width="14" height="14" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11.02 5 2.5 2.5 0 01-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2S12.8 13.5 12.8 15.1V21H9z"/></svg>`;
@@ -364,6 +363,7 @@ const markup = `
       <form class="dform exp-form" id="exp-form" novalidate>
         <h3>Get My Export Growth Plan</h3>
         <p class="exp-step" id="exp-progress">Step 1 of 2 · Your business</p>
+        <input type="text" name="company_fax" tabindex="-1" autocomplete="off" class="exp-hp" aria-hidden="true">
         <fieldset id="exp-business">
           <legend class="exp-sr">Your business</legend>
           <label>Company name<input name="company" autocomplete="organization" required maxlength="160"></label>
@@ -382,14 +382,14 @@ const markup = `
           <label>Role<input name="role" autocomplete="organization-title" required maxlength="120"></label>
           <label>Work email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
           <label>Phone <span class="exp-opt">(optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="35"></label>
-          <div class="exp-actions"><button type="button" class="btn line" id="exp-back">Back</button><button type="submit" class="btn blue">Finish Preview</button></div>
+          <div class="exp-actions"><button type="button" class="btn line" id="exp-back">Back</button><button type="submit" class="btn blue" id="exp-submit">Get My Growth Plan</button></div>
         </fieldset>
+        <p class="exp-error" id="exp-error" role="alert" hidden></p>
         <div id="exp-result" class="exp-result" hidden tabindex="-1">
-          <h3>Preview complete</h3>
-          <p>Your details passed validation. This preview sends no data and books no audit.</p>
-          <button type="button" class="btn line" id="exp-restart">Start Over</button>
+          <h3 id="exp-result-title">Thanks, we’ve got your details</h3>
+          <p id="exp-result-text">Our team will review them and get back to you within 24 hours to schedule your Export Growth Audit.</p>
         </div>
-        <p class="note">Preview mode. Information stays on this page and is cleared when you leave.</p>
+        <p class="note" id="exp-note">We reply within 24 hours. Your details are used only to contact you about the audit.</p>
       </form>
     </div>
   </div>

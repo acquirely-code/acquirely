@@ -61,7 +61,12 @@ export async function saveAuditLead(lead: AuditRecord, target: SheetTarget = DEF
   // One phone cell with the country code, e.g. "+91 9876543210".
   const row: Record<string, string> = Object.fromEntries(AUDIT_COLUMNS.map((column) => [column, String(lead[column] ?? "")]));
   row.phone = `${lead.countryCode} ${lead.phone}`;
+  await appendSheetRow(row, AUDIT_COLUMNS, { ...target, localFile: process.env.AUDIT_LOCAL_FILE || target.localFile });
+}
 
+// Sends one row to the target's Apps Script web app, or in local dev appends it to the target's CSV (columns sets the
+// CSV order; the sheet's order is set in its Apps Script). Throws if the sheet doesn't confirm the save.
+export async function appendSheetRow(row: Record<string, string>, columns: readonly string[], target: SheetTarget) {
   if (webhookUrl(target)) {
     // Apps Script answers with a redirect to the result, which fetch follows. No `cache` option: Cloudflare Workers
     // (where the site runs) throw on it unless a compatibility flag is set, and POSTs are never cached anyway.
@@ -84,9 +89,9 @@ export async function saveAuditLead(lead: AuditRecord, target: SheetTarget = DEF
   }
 
   // Local dev: a CSV that opens directly in Excel. The BOM makes Excel read ₹ correctly.
-  const file = path.resolve(process.cwd(), process.env.AUDIT_LOCAL_FILE || target.localFile);
+  const file = path.resolve(process.cwd(), target.localFile);
   await mkdir(path.dirname(file), { recursive: true });
   const exists = await stat(file).then(() => true, () => false);
-  const header = exists ? "" : `﻿${AUDIT_COLUMNS.join(",")}\r\n`;
-  await appendFile(file, `${header}${AUDIT_COLUMNS.map((column) => csvCell(row[column] ?? "")).join(",")}\r\n`, "utf8");
+  const header = exists ? "" : `\uFEFF${columns.join(",")}\r\n`;
+  await appendFile(file, `${header}${columns.map((column) => csvCell(row[column] ?? "")).join(",")}\r\n`, "utf8");
 }

@@ -36,6 +36,23 @@ It saves to its own sheet. Set it up the same way as above, with two differences
 
 GA4 events from this form carry `form_id: "funnel_review_call"`. Locally, without the webhook, rows go to `.data/funnel-review-leads.csv`.
 
+## Exporters form (/exporters)
+
+The two-step **Export Growth Audit** form on `/exporters` posts to `app/api/lead/exporters` (rules in `lib/exporter-form/rules.ts`) and saves to its own sheet.
+
+| Bucket | Rule | Visitor sees |
+| --- | --- | --- |
+| Rejected | Turnover "Below ₹2 crore" | "Thank you for sharing your details… get in touch if there's a suitable opportunity." |
+| Qualified | ₹2 crore+ and currently exporting | "Thanks, we've got your details… back to you within 24 hours to schedule your Export Growth Audit." |
+| Nurture | ₹2 crore+, not exporting yet | "Thanks, we've got your details… back to you shortly." |
+
+There is no booking step: the team follows up from the sheet. Set the sheet up the same way as above, with two differences:
+
+- Paste `scripts/exporters-sheet-webhook.gs` into the new sheet's Apps Script.
+- Put the web app URL in the Cloudflare Worker secret `EXPORTERS_SHEET_WEBHOOK_URL`.
+
+Until it is set, the live form answers "We couldn't save your details just now". Tracking is the same as the audit form (Meta `InitiateCheckout` for qualified only, GA4 `generate_lead` / `qualify_lead` with `form_id: "exporters_audit"`), browser only: no Conversions API event yet. Locally, without the webhook, rows go to `.data/exporter-leads.csv`.
+
 ## Tracking
 
 Fired only after the server has saved the lead, never on button click.
@@ -57,6 +74,7 @@ There is deliberately no `.env.example`: hosts like Cloudflare read it and deman
 | Variable | Purpose | If blank |
 | --- | --- | --- |
 | `AUDIT_SHEET_WEBHOOK_URL` | Apps Script web app URL (ending `/exec`). Secret: keep it out of git. | Rows go to a local CSV; on a host the form answers "unavailable" |
+| `EXPORTERS_SHEET_WEBHOOK_URL` | Apps Script web app URL for the /exporters Exporter Leads sheet. Secret. | Same as above, for that form |
 | `FUNNEL_REVIEW_SHEET_WEBHOOK_URL` | Apps Script web app URL for the homepage Funnel Review Call sheet. Secret. | Same as above, for that form |
 | `AUDIT_LOCAL_FILE` | Local CSV path, ignored when the webhook is set | `.data/audit-leads.csv` |
 | `NEXT_PUBLIC_AUDIT_BOOKING_URL` | Where qualified leads are sent | `https://booknow.acquirely.in/LGARC/#/LGARC` |
