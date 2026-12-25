@@ -60,9 +60,216 @@ const AD_LIBRARY_POST = "/blog/meta-ad-library-competitor-research";
 const FATIGUE_POST = "/blog/creative-fatigue-meta-ads";
 const HOOKS_POST = "/blog/meta-ad-hook-examples-d2c";
 const BREAK_EVEN_POST = "/blog/break-even-roas";
+const RETENTION_POST = "/blog/meta-ads-retention-campaign";
 const CALCULATOR_URL = "/ecommerce-calculator";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "meta-ads-retention-campaign",
+    title: "Meta Ads Retention Campaigns: How to Get More Repeat Purchases",
+    metaTitle: "Meta Ads Retention Campaigns: How to Get Repeat Purchases",
+    metaDescription:
+      "Learn how to set up a Meta Ads retention campaign for past buyers, what ads to run, and how to measure it, so customers come back and buy again.",
+    excerpt:
+      "The people who already bought from you are often your cheapest next sale. Here is how to set up a Meta Ads retention campaign, five ad types to run in it, and how to measure what it is really worth.",
+    date: "2026-12-25",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/meta-ads-retention-campaign.webp",
+    image: {
+      src: "/blog/meta-ads-retention-campaign.webp",
+      alt: "Meta Ads retention campaign for repeat purchases",
+      title: "Meta Ads Retention Campaigns: How to Get More Repeat Purchases",
+      description: "How to set up, run and measure a Meta Ads retention campaign for past buyers.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "If most of your Meta budget goes into finding new customers, keep reading, because the people who already bought from you are often your cheapest next sale.",
+      {
+        type: "callout",
+        text: "**Quick answer:** A **Meta Ads retention campaign** targets only people who have already bought from your brand, to get them to buy again. Keep it separate from prospecting, build it on a customer list or purchaser audience, and show past buyers different ads: exclusive offers, new arrivals, bundles, cross-sells and repeat-purchase reminders.",
+      },
+      "In this guide, you will learn:",
+      {
+        type: "ul",
+        items: [
+          "Why retention needs its own campaign",
+          "How to set up the audiences and structure, step by step",
+          "Five types of retention ads, with examples",
+          "How to time your ads to your customers' buying cycle",
+          "How to measure what retention is really worth",
+        ],
+      },
+      `This is the second foundation campaign in our A3 Flywheel, which we run across the 20+ ad accounts we manage at Acquirely. The first is a Prospecting CBO campaign for new customers. See the full setup in our guide to the [best Meta Ad structure after the Andromeda update](${STRUCTURE_POST}).`,
+      { type: "toc" },
+
+      { type: "h2", text: "What is a Meta Ads retention campaign?" },
+      "A **Meta Ads retention campaign** is a campaign that only shows ads to your **existing customers**. Its goal is not to find new buyers, but to generate more revenue from people who already trust your brand, by getting them to buy again, buy more, or try another product.",
+      "The objective is simple: **bring past customers back and increase their lifetime value.**",
+
+      { type: "h2", text: "Why retention needs its own campaign" },
+      "In our setup, Prospecting and Retention have completely different jobs:",
+      {
+        type: "table",
+        head: ["", "🎯 Prospecting CBO", "🔁 Retention"],
+        rows: [
+          ["Who it reaches", "Net-new customers only", "Past buyers only"],
+          ["Audience", "Broad, with all past buyers excluded", "Customer list and purchaser audiences"],
+          ["Goal", "Acquire new customers", "Repeat purchases and higher lifetime value"],
+          ["Typical ads", "New creative Packs, problem and proof hooks", "Exclusive offers, new arrivals, bundles, cross-sells"],
+          ["Key metric", "Cost of acquiring a new customer", "Repeat revenue and returning-customer ROAS"],
+        ],
+      },
+      "Keeping them apart matters for three reasons:",
+      {
+        type: "ol",
+        items: [
+          "**Prospecting stays focused on new customers.** If past buyers sit in prospecting, Meta spends acquisition budget on people who already bought, because they are the easiest sales.",
+          "**You see your real acquisition cost.** Mixing repeat buyers into prospecting makes it look cheaper to acquire customers than it really is.",
+          "**Past buyers get the right message.** Someone who already owns your product doesn't need the same ad as someone who has never heard of you.",
+        ],
+      },
+
+      { type: "h2", text: "How to set up a Meta retention campaign in 5 steps" },
+      { type: "h3", text: "Step 1: Build your customer audiences" },
+      "You need an audience made up of people who have bought from you. Use two sources together:",
+      {
+        type: "ul",
+        items: [
+          "**Customer list:** export your past buyers' emails and phone numbers from Shopify, your CRM or your order system, and upload them as a **Custom Audience** in Ads Manager. This covers all-time buyers, including offline or marketplace customers you can contact.",
+          "**Website purchasers:** create a **website Custom Audience** of people who completed a purchase, using your Meta Pixel and Conversions API data. Website audiences can only look back a limited time, so the customer list is what keeps older buyers included.",
+        ],
+      },
+      "Combine both into one \"All past buyers\" audience. Refresh the customer list regularly, at least once a month, so new buyers are added.",
+      { type: "h3", text: "Step 2: Exclude this audience from prospecting" },
+      "Use the same \"All past buyers\" audience as an **exclusion** in your Prospecting campaign. This is what keeps acquisition and retention cleanly separated.",
+      { type: "h3", text: "Step 3: Create the Retention campaign" },
+      {
+        type: "ul",
+        items: [
+          "**Objective:** Sales, optimised for purchases",
+          "**Audience:** your past buyers only",
+          "**Placements:** Advantage+ placements usually work fine",
+          "**Structure:** start with one ad set. If your customer base is large, split it by how recently people bought (see Step 5).",
+        ],
+      },
+      { type: "h3", text: "Step 4: Set a sensible budget" },
+      "Your retention audience is much smaller than your prospecting audience, so it needs much less budget. Spend too much, and the same customers see your ads over and over.",
+      "Start modestly, and increase only while frequency stays reasonable and returning-customer results hold up. Your audience size, not your ambition, sets the ceiling.",
+      { type: "h3", text: "Step 5: Segment by recency (once you have scale)" },
+      "Larger brands can split past buyers by how recently they bought, and show each group a different message:",
+      {
+        type: "table",
+        head: ["Segment", "Who", "What to show"],
+        rows: [
+          ["🆕 Recent buyers", "Bought in the last 30 days", "How-to content, cross-sells, \"complete the set\""],
+          ["⏳ Due to buy again", "Bought around one buying cycle ago", "Replenishment reminders, new arrivals"],
+          ["💤 Lapsed buyers", "Haven't bought in a long time", "Exclusive comeback offers, \"what's new since you've been away\""],
+        ],
+      },
+      "If your customer list is small, keep it as one ad set. Splitting a small audience too far makes each ad set too small to deliver well.",
+
+      { type: "h2", text: "What to run in a retention campaign: 5 ad types" },
+      "Past buyers already know your brand, so the message has to change. These are the five types of retention ads we use most.",
+      { type: "h3", text: "1. Exclusive or custom offers for existing customers" },
+      "Make past buyers feel like insiders, not like everyone else in the feed.",
+      "**Example:** \"You're one of our first 5,000 customers. Here's early access to the winter collection, 48 hours before anyone else.\"",
+      { type: "h3", text: "2. New arrival creatives" },
+      "Give customers a reason to come back by showing them what's new since their last order.",
+      "**Example:** \"New in: the two scents you asked for. Same formula, new fragrance.\"",
+      { type: "h3", text: "3. Bundle offers" },
+      "Bundles raise order value and introduce customers to more of your range.",
+      "**Example:** \"Loved the cleanser? Add the serum and SPF, and save 15% on the full routine.\"",
+      { type: "h3", text: "4. Cross-sell and upsell offers" },
+      "Show products that naturally go with what they already bought, or a premium upgrade.",
+      "**Example:** \"You bought the sofa. Here are the cushion covers made to match it.\"",
+      { type: "h3", text: "5. Repeat-purchase messaging" },
+      "For products that run out, remind customers at the right time to reorder.",
+      "**Example:** \"Your 30-day supply is probably running low. Reorder in two taps.\"",
+      "All examples are illustrations. Adapt them to your products and customers.",
+
+      { type: "h2", text: "Time your ads to your buying cycle" },
+      "Retention works best when the ad arrives around the time a customer is ready to buy again.",
+      {
+        type: "table",
+        head: ["Product type", "Typical buying pattern", "Best retention angle"],
+        rows: [
+          ["Consumables (skincare, supplements, coffee, pet food)", "Regular, predictable reorders", "Replenishment reminders, subscriptions"],
+          ["Fashion and accessories", "Seasonal, driven by new styles", "New arrivals, early access, styling ideas"],
+          ["Kids' products and toys", "Changes as the child grows", "Next-stage products, gifting occasions"],
+          ["Home and furniture", "Infrequent, high value", "Cross-sells, accessories, room completion"],
+          ["Gifting brands", "Around festivals and occasions", "Occasion reminders: Diwali, Rakhi, birthdays"],
+        ],
+      },
+      "Work out your own average time between first and second purchase from your order data. That number tells you when your \"due to buy again\" segment starts.",
+
+      { type: "h2", text: "How to measure a retention campaign" },
+      "Retention ROAS usually looks much higher than prospecting ROAS, because past buyers are easier to convert. That is normal, but it can also be misleading. Some of those customers would have bought again anyway.",
+      "Track these metrics together:",
+      {
+        type: "table",
+        head: ["Metric", "Why it matters"],
+        rows: [
+          ["Retention campaign ROAS", "How efficient the campaign is on Meta's reported numbers"],
+          ["Repeat purchase rate", "The share of customers who buy more than once, across your whole store"],
+          ["Average time to second purchase", "Whether customers come back faster"],
+          ["Average order value of returning customers", "Whether bundles and cross-sells are working"],
+          ["Frequency", "Whether you are showing the same customers too many ads"],
+        ],
+      },
+      "The real test is whether your **overall repeat purchase rate and returning-customer revenue go up** after you start the campaign, not just whether Ads Manager shows a high ROAS.",
+      "If you want to go further, Meta's lift tests can measure how many extra purchases your ads actually caused, compared with a group that didn't see them.",
+
+      { type: "h2", text: "6 retention campaign mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Leaving past buyers in prospecting.** Your prospecting budget drifts to easy repeat sales, and your acquisition cost looks better than it is.",
+          "**Showing customers the same ads as new prospects.** They already know who you are. Show them what's new, what's next, or what goes with what they bought.",
+          "**Overspending on a small audience.** Frequency climbs fast and customers get annoyed. Let audience size set the budget.",
+          "**Discounting every repeat order.** Constant discounts train customers to wait for them. Use exclusivity, early access and bundles too.",
+          "**Never refreshing the customer list.** New buyers won't be in the audience, and they will keep seeing prospecting ads instead.",
+          "**Judging it on ROAS alone.** Check repeat purchase rate and returning-customer revenue across the whole store.",
+        ],
+      },
+      `Working out how much you can afford to spend per order? Read [what is break-even ROAS](${BREAK_EVEN_POST}).`,
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is a retention campaign in Meta Ads?",
+            a: "A retention campaign in Meta Ads is a campaign that shows ads only to people who have already bought from your brand. Its goal is to get them to buy again, buy more or try another product. It runs separately from prospecting, which focuses only on finding new customers.",
+          },
+          {
+            q: "How do you target past customers on Meta?",
+            a: "Target past customers on Meta with Custom Audiences. Upload your customer list of emails and phone numbers, and create a website Custom Audience of people who purchased, using your Meta Pixel. Combine both into one past-buyers audience, and refresh the customer list at least once a month.",
+          },
+          {
+            q: "How much should you spend on retention ads?",
+            a: "Spend on retention ads should be much lower than on prospecting, because your customer audience is much smaller. Start modestly and increase only while frequency stays reasonable and returning-customer results hold up. Overspending on a small audience shows the same customers too many ads and wastes budget.",
+          },
+          {
+            q: "Should you exclude past buyers from prospecting campaigns?",
+            a: "Yes, you should exclude past buyers from prospecting campaigns. Otherwise Meta spends acquisition budget on people who already bought, because they are easier to convert. Excluding them keeps prospecting focused on new customers and shows you your true acquisition cost, while retention handles past buyers.",
+          },
+          {
+            q: "What ads work best for repeat purchases?",
+            a: "The ads that work best for repeat purchases give past buyers a new reason to come back. Exclusive offers, early access to new arrivals, bundles, cross-sells that match their first purchase, and well-timed reorder reminders usually work better than the same ads you show to new prospects.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Want more revenue from customers you already have?" },
+      "Most brands we audit are either missing a retention campaign or mixing past buyers into prospecting.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will review your account and set up a Prospecting and Retention structure based on the A3 Flywheel.`,
+    ],
+  },
   {
     slug: "break-even-roas",
     title: "What Is Break-Even ROAS? (With Examples)",
@@ -1713,7 +1920,7 @@ export const blogPosts: BlogPost[] = [
         type: "ul",
         items: [
           "**Exclude past buyers** from Prospecting, using your purchaser or customer list Custom Audience",
-          "**Target only past buyers** in Retention",
+          `**Target only past buyers** in Retention (see [how to set up a Meta Ads retention campaign](${RETENTION_POST}))`,
         ],
       },
       "Inside Prospecting, launch each new weekly batch of creatives in its own ad set, and let CBO move budget to the winners.",
@@ -2705,7 +2912,7 @@ export const blogPosts: BlogPost[] = [
           "Repeat purchase messaging",
         ],
       },
-      "The goal is to bring past customers back and increase their lifetime value.",
+      `The goal is to bring past customers back and increase their lifetime value. For the full setup, see our guide to [Meta Ads retention campaigns](${RETENTION_POST}).`,
 
       { type: "h3", text: "Why we removed the separate Scale campaign" },
       "The original A3 Flywheel had a third campaign. Winning creatives from Prospecting were moved into a dedicated **Scale campaign** to get more budget.",
