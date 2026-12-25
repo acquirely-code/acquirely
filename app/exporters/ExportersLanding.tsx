@@ -6,7 +6,7 @@ import markup from "./markup";
 import useLandingScripts from "../ecommerce/useLandingScripts";
 import { LEAD_VALUE_INR, UTM_KEYS, type AuditOutcome } from "@/lib/audit-form/rules";
 import { trackAuditLead, trackMetaQualifiedLead } from "@/lib/audit-form/tracking";
-import { EXPORTER_FIELD_ORDER, EXPORTER_FORM_ID } from "@/lib/exporter-form/rules";
+import { EXPORTER_FIELD_ORDER, EXPORTER_FORM_ID, EXPORTER_TRAP } from "@/lib/exporter-form/rules";
 import "../ecommerce/ecommerce.css";
 import "../publishers/publishers.css";
 import "./exporters.css";
@@ -130,7 +130,7 @@ export default function ExportersLanding() {
         const formData = new FormData(form);
         business.disabled = true;
         const fields = Object.fromEntries(EXPORTER_FIELD_ORDER.map((name) => [name, String(formData.get(name) ?? "")]));
-        const honeypot = String(formData.get("company_fax") ?? "");
+        const honeypot = String(formData.get(EXPORTER_TRAP) ?? "");
         sending = true;
         showError("");
         if (submit) {
@@ -141,7 +141,7 @@ export default function ExportersLanding() {
           const response = await fetch("/api/lead/exporters", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ ...fields, company_fax: honeypot, landingPageUrl: window.location.href, utm: readUtm() }),
+            body: JSON.stringify({ ...fields, [EXPORTER_TRAP]: honeypot, landingPageUrl: window.location.href, utm: readUtm() }),
           });
           const answer = (await response.json().catch(() => null)) as { ok?: boolean; error?: string; leadId?: string; outcome?: AuditOutcome } | null;
           if (!response.ok || !answer?.ok) {

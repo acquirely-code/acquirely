@@ -1,5 +1,9 @@
-import { describe, expect, it } from "vitest";
-import { EXPORTER_BUDGET_OPTIONS, EXPORTING_OPTIONS, qualifyExporter, validateExporter } from "@/lib/exporter-form/rules";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { POST } from "@/app/api/lead/exporters/route";
+import { EXPORTER_BUDGET_OPTIONS, EXPORTER_TRAP, EXPORTING_OPTIONS, qualifyExporter, validateExporter } from "@/lib/exporter-form/rules";
+
+const appendSheetRow = vi.hoisted(() => vi.fn());
+vi.mock("@/lib/audit-form/server", () => ({ appendSheetRow, auditStorageProblem: () => null }));
 
 const valid = {
   company: "Shree Castings Pvt Ltd",
@@ -55,5 +59,25 @@ describe("qualifyExporter", () => {
     [notReady, notNow, "nurture"],
   ])("%s + %s: %s", (status, budget, outcome) => {
     expect(qualifyExporter({ exporting: status, budget })).toBe(outcome);
+  });
+});
+
+describe("POST /api/lead/exporters", () => {
+  const post = async (body: object) =>
+    (await POST(new Request("https://acquirely.in/api/lead/exporters", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }))).json();
+  const lead = { ...valid, budget: EXPORTER_BUDGET_OPTIONS[0] };
+  beforeEach(() => appendSheetRow.mockReset());
+
+  it("saves a lead and returns its ID, which the Meta events need", async () => {
+    expect(await post({ ...lead, [EXPORTER_TRAP]: "" })).toMatchObject({ ok: true, outcome: "qualified", leadId: expect.any(String) });
+    expect(appendSheetRow).toHaveBeenCalledOnce();
+  });
+  it("still saves when a cached page's autofilled company_fax arrives", async () => {
+    expect(await post({ ...lead, company_fax: "Acme" })).toHaveProperty("leadId");
+    expect(appendSheetRow).toHaveBeenCalledOnce();
+  });
+  it("drops a submission that fills the spam trap", async () => {
+    expect(await post({ ...lead, [EXPORTER_TRAP]: "x" })).toEqual({ ok: true, outcome: "qualified" });
+    expect(appendSheetRow).not.toHaveBeenCalled();
   });
 });

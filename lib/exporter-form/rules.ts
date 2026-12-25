@@ -86,4 +86,7 @@ export function qualifyExporter(lead: Pick<ExporterFields, "exporting" | "budget
 }
 
 export const EXPORTER_SHEET = { sheetEnv: "EXPORTERS_SHEET_WEBHOOK_URL", localFile: ".data/exporter-leads.csv" };
+// Spam trap: a hidden field people never see. A submission that fills it is answered "thanks" but not saved, so autofill
+// must never touch it: keep the name meaningless ("company_fax" got filled for real visitors) and the field display:none.
+export const EXPORTER_TRAP = "exp_ref";
 export const EXPORTER_FORM_ID = "exporters_audit";

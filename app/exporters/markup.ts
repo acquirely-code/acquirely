@@ -1,5 +1,5 @@
 import { withImgDims } from "@/lib/img-dims";
-import { EXPORTER_AD_SPEND_OPTIONS, EXPORTER_BUDGET_OPTIONS, EXPORTER_BUDGET_QUESTION, EXPORTING_OPTIONS } from "@/lib/exporter-form/rules";
+import { EXPORTER_AD_SPEND_OPTIONS, EXPORTER_BUDGET_OPTIONS, EXPORTER_BUDGET_QUESTION, EXPORTER_TRAP, EXPORTING_OPTIONS } from "@/lib/exporter-form/rules";
 import { THEME_TOGGLE } from "../ecommerce/theme";
 // Page markup for /exporters, rendered by ExportersLanding. Shares ecommerce.css and the plan/guarantee styles in
 // publishers.css; exporter-only styles live in exporters.css. The calculator and the two-step form are wired up in
@@ -369,7 +369,7 @@ const markup = `
       <form class="dform exp-form" id="exp-form" novalidate>
         <h3 id="exp-form-title">Get My Export Growth Plan</h3>
         <p class="exp-step" id="exp-progress">Step 1 of 2 · Your business</p>
-        <input type="text" name="company_fax" tabindex="-1" autocomplete="off" class="exp-hp" aria-hidden="true">
+        <input type="text" name="${EXPORTER_TRAP}" hidden tabindex="-1" autocomplete="off" aria-hidden="true" data-1p-ignore data-lpignore="true" data-bwignore>
         <fieldset id="exp-business">
           <legend class="exp-sr">Your business</legend>
           <label>Company name<input name="company" autocomplete="organization" required maxlength="160"></label>

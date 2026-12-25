@@ -2,7 +2,7 @@ import { randomUUID } from "node:crypto";
 import { clientIp, json, overLimit, readBody } from "@/lib/audit-form/http";
 import { UTM_KEYS } from "@/lib/audit-form/rules";
 import { appendSheetRow, auditStorageProblem } from "@/lib/audit-form/server";
-import { EXPORTER_COLUMNS, EXPORTER_SHEET, qualifyExporter, validateExporter } from "@/lib/exporter-form/rules";
+import { EXPORTER_COLUMNS, EXPORTER_SHEET, EXPORTER_TRAP, qualifyExporter, validateExporter } from "@/lib/exporter-form/rules";
 
 export const dynamic = "force-dynamic";
 
@@ -24,7 +24,7 @@ export async function POST(request: Request) {
   if (!data) return json({ ok: false, error: "invalid_fields", fieldErrors: errors }, 422);
 
   // Honeypot: a hidden field people never fill. Nothing is saved; the answer looks like a success.
-  if (shortText(body.company_fax, 200)) return json({ ok: true, outcome: qualifyExporter(data) });
+  if (shortText(body[EXPORTER_TRAP], 200)) return json({ ok: true, outcome: qualifyExporter(data) });
 
   if (overLimit(`exp:${clientIp(request)}`, IP_LIMIT_PER_HOUR, 60 * 60 * 1000)) return json({ ok: false, error: "rate_limited" }, 429);
 
