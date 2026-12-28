@@ -61,9 +61,249 @@ const FATIGUE_POST = "/blog/creative-fatigue-meta-ads";
 const HOOKS_POST = "/blog/meta-ad-hook-examples-d2c";
 const BREAK_EVEN_POST = "/blog/break-even-roas";
 const RETENTION_POST = "/blog/meta-ads-retention-campaign";
+const CLICKS_NO_SALES_POST = "/blog/meta-ads-clicks-no-sales";
 const CALCULATOR_URL = "/ecommerce-calculator";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "meta-ads-clicks-no-sales",
+    title: "Why Your Meta Ads Get Clicks but No Sales: A Funnel Checklist",
+    metaTitle: "Meta Ads Getting Clicks but No Sales? A Funnel Checklist",
+    metaDescription:
+      "Getting clicks on Meta Ads but no sales? Use this 30-point funnel checklist to find the leak, from tracking and landing pages to offer and checkout.",
+    excerpt:
+      "If your Meta Ads get plenty of clicks but hardly any sales, the problem usually isn't your ads. Use this 30-point checklist to find where your funnel is leaking, and what to fix first.",
+    date: "2026-12-28",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/meta-ads-clicks-no-sales.webp",
+    image: {
+      src: "/blog/meta-ads-clicks-no-sales.webp",
+      alt: "Why Meta ads get clicks but no sales: funnel checklist",
+      title: "Why Your Meta Ads Get Clicks but No Sales: A Funnel Checklist",
+      description: "A 30-point checklist to find where Meta Ads traffic leaks between the click and the sale.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "If your Meta Ads are getting plenty of clicks but hardly any sales, read this before you change another ad, because the problem usually isn't your ads at all.",
+      {
+        type: "callout",
+        text: "**Quick answer:** When **Meta ads get clicks but no sales**, the leak is usually after the click: broken tracking, low-quality clicks, a landing page that doesn't match the ad, a slow mobile page, an unclear offer or a checkout with too much friction. Check each funnel stage in order, starting with tracking, to find exactly where buyers drop off.",
+      },
+      "At Acquirely, we say it plainly to founders: **you don't have an ads problem, you have a funnel problem.** Ads can only bring people to the door. What happens next decides whether they buy.",
+      "In this guide, you will get:",
+      {
+        type: "ul",
+        items: [
+          "A simple way to find which stage of your funnel is leaking",
+          "A 30-point checklist across tracking, traffic, landing page, offer, trust and checkout",
+          "The order to fix things in, so you don't waste time",
+          "A worked example of diagnosing a real-style funnel",
+        ],
+      },
+      "Run through this checklist before you blame the creative, change targeting or cut budget.",
+      { type: "toc" },
+
+      { type: "h2", text: "First, find where your funnel is leaking" },
+      "Before fixing anything, find the stage where people drop off. In Ads Manager, add these columns for your prospecting campaign over the last 14 to 30 days:",
+      {
+        type: "ol",
+        items: [
+          "**Link clicks**",
+          "**Landing page views**",
+          "**Adds to cart**",
+          "**Checkouts initiated**",
+          "**Purchases**",
+        ],
+      },
+      "Then look at the biggest drop between two steps. That is where to start.",
+      {
+        type: "table",
+        head: ["Where the big drop is", "What it usually means", "Start with"],
+        rows: [
+          ["Link clicks → Landing page views", "People click but leave before the page loads, or clicks are accidental", "Page speed, traffic quality"],
+          ["Landing page views → Adds to cart", "People arrive but aren't convinced", "Ad-to-page match, landing page, offer"],
+          ["Adds to cart → Checkouts initiated", "Interest is there, but something stops them", "Price, shipping cost, trust"],
+          ["Checkouts initiated → Purchases", "They want to buy, but checkout is failing them", "Checkout friction, payment options, tracking"],
+          ["Clicks and carts look fine, but no purchases appear at all", "Sales may be happening but not being tracked", "Tracking"],
+        ],
+      },
+      "Also compare your **store's own orders** with the purchases Meta reports. If your store shows sales that Meta doesn't, the problem may be tracking, not your funnel.",
+
+      { type: "h2", text: "The 30-point funnel checklist" },
+      "Work through it in order. Each stage depends on the one before it.",
+      { type: "h3", text: "Stage 1: Tracking (points 1 to 5)" },
+      "If tracking is broken, you might be getting sales and not seeing them, and Meta can't optimise for buyers it can't see.",
+      {
+        type: "ul",
+        items: [
+          "☐ **1.** The Meta Pixel fires on every key page: product, cart, checkout and thank-you page",
+          "☐ **2.** The Purchase event fires once per order, with the correct order value and currency",
+          "☐ **3.** Conversions API is set up, so purchases are still tracked when browsers block the pixel",
+          "☐ **4.** Purchases aren't counted twice, for example by both a theme and an app",
+          "☐ **5.** Your campaign is optimising for Purchase, not for link clicks or landing page views",
+        ],
+      },
+      "**Quick test:** place a test order yourself and check that it shows up correctly in Events Manager.",
+      { type: "h3", text: "Stage 2: Traffic quality (points 6 to 10)" },
+      "Not all clicks are equal. Some clicks come from people who were never going to buy.",
+      {
+        type: "ul",
+        items: [
+          "☐ **6.** Landing page views are reasonably close to link clicks. A big gap means people leave before the page even loads.",
+          "☐ **7.** Your campaign objective is Sales, not Traffic. Traffic campaigns find people who click, not people who buy.",
+          "☐ **8.** Check results by placement. If one placement brings lots of cheap clicks but no sales, look closer at it.",
+          "☐ **9.** Past buyers are excluded from prospecting, so you can see true new-customer performance",
+          "☐ **10.** Your audience location matches where you actually ship",
+        ],
+      },
+      { type: "h3", text: "Stage 3: Ad-to-page match (points 11 to 14)" },
+      "The ad makes a promise. The page has to keep it within seconds.",
+      {
+        type: "ul",
+        items: [
+          "☐ **11.** The product in the ad is the first thing people see on the landing page",
+          "☐ **12.** The offer in the ad, such as a discount or bundle, appears clearly on the page",
+          "☐ **13.** The headline on the page continues the message of the ad, not a generic homepage line",
+          "☐ **14.** The ad links to a product or landing page, not your homepage, unless the ad is about your whole range",
+        ],
+      },
+      "**Example:** an ad promises \"Buy 2, get 1 free\" on a skincare serum, but the link goes to the homepage, with a different hero product and no mention of the offer. Most people leave.",
+      { type: "h3", text: "Stage 4: Landing page (points 15 to 19)" },
+      "Most Meta traffic is on mobile. Test every point on your own phone, on mobile data, not office Wi-Fi.",
+      {
+        type: "ul",
+        items: [
+          "☐ **15.** The page loads fast on mobile. Slow pages lose people before they see anything.",
+          "☐ **16.** Price, main benefit and the \"Add to cart\" button are visible without scrolling far",
+          "☐ **17.** Product photos and videos clearly show what people get, including size and scale",
+          "☐ **18.** The page answers the obvious questions: who it's for, how to use it, what's included",
+          "☐ **19.** No pop-ups block the page in the first few seconds",
+        ],
+      },
+      { type: "h3", text: "Stage 5: Offer and price (points 20 to 23)" },
+      "Sometimes the page works fine, but the offer doesn't give people enough reason to buy now.",
+      {
+        type: "ul",
+        items: [
+          "☐ **20.** The price is clear, with no surprises later",
+          "☐ **21.** Shipping costs are shown early. Unexpected shipping fees at checkout are a classic reason people leave.",
+          "☐ **22.** There is a clear reason to buy now, such as a bundle, a gift or a limited-time offer, used honestly",
+          "☐ **23.** Your price makes sense next to similar products, or the page explains why it is worth more",
+        ],
+      },
+      { type: "h3", text: "Stage 6: Trust (points 24 to 26)" },
+      "Cold traffic from Meta often hasn't heard of you. They need reasons to trust a new brand.",
+      {
+        type: "ul",
+        items: [
+          "☐ **24.** Real reviews, ratings or customer photos are visible on the product page",
+          "☐ **25.** The return, exchange and refund policy is easy to find and easy to understand",
+          "☐ **26.** Contact details are clear: a phone number, WhatsApp, email or an address",
+        ],
+      },
+      { type: "h3", text: "Stage 7: Checkout (points 27 to 30)" },
+      "People who reach checkout already want to buy. Don't lose them now.",
+      {
+        type: "ul",
+        items: [
+          "☐ **27.** Guest checkout is allowed. Forcing account creation adds friction.",
+          "☐ **28.** Popular payment options are available, such as UPI, cards and, where it makes sense for you, cash on delivery",
+          "☐ **29.** The checkout has as few steps and form fields as possible",
+          "☐ **30.** You have tested the full checkout yourself recently, on mobile, from ad click to thank-you page",
+        ],
+      },
+      `And for brands that see lots of abandoned carts: make sure you have a [Retention](${RETENTION_POST}) or remarketing setup, plus email or WhatsApp follow-ups, so interested visitors get a reminder.`,
+
+      { type: "h2", text: "What to fix first" },
+      "Don't try to fix all 30 points at once. Work in this order:",
+      {
+        type: "ol",
+        items: [
+          "**Tracking.** If it is broken, every other number is wrong. Fix it first.",
+          "**The biggest leak.** Use the stage table above, and fix the step with the largest drop.",
+          "**Quick wins.** Shipping cost shown early, guest checkout, reviews on the page and ad-to-page match are usually fast to fix.",
+          "**Bigger projects.** Page speed, a new landing page or a new offer take longer, but often have the biggest impact.",
+          "**Then the ads.** Once the funnel works, new creatives and more budget actually turn into sales.",
+        ],
+      },
+
+      { type: "h2", text: "Worked example: diagnosing a leaking funnel" },
+      "An illustration with round numbers.",
+      "A D2C brand sees 2,000 link clicks in 30 days, but only 8 sales. Here is its funnel:",
+      {
+        type: "table",
+        head: ["Step", "Number", "Kept from previous step"],
+        rows: [
+          ["Link clicks", "2,000", ""],
+          ["Landing page views", "1,300", "65%"],
+          ["Adds to cart", "120", "9%"],
+          ["Checkouts initiated", "60", "50%"],
+          ["Purchases", "8", "13%"],
+        ],
+      },
+      "**What stands out:** half of the people who add to cart start checkout, which is healthy. But only 8 of 60 people who start checkout finish it. Most visitors never add to cart, so a low number there is expected. Losing 52 of 60 people who were ready to pay is the leak to fix first.",
+      "**What the team found when testing checkout on a phone:**",
+      {
+        type: "ul",
+        items: [
+          "A shipping fee appeared only on the last step",
+          "Cash on delivery was not available, even though many of their customers prefer it",
+          "The checkout forced people to create an account",
+        ],
+      },
+      "**What they changed:** showed shipping cost on the product page, added cash on delivery, and turned on guest checkout.",
+      "The ads didn't change at all. The funnel did.",
+
+      { type: "h2", text: "5 mistakes to avoid" },
+      {
+        type: "ol",
+        items: [
+          "**Blaming the ads first.** If people click but don't buy, the ad has already done its job of getting attention.",
+          "**Changing everything at once.** Fix one stage at a time, so you know what worked.",
+          "**Testing on desktop only.** Most of your Meta traffic is on mobile.",
+          "**Optimising campaigns for clicks.** Meta will find you people who click, not people who buy.",
+          "**Ignoring tracking.** A broken Purchase event can make a working funnel look broken, and stop Meta from learning who your buyers are.",
+        ],
+      },
+      `Once your funnel is fixed, check that each sale is profitable with [what is break-even ROAS](${BREAK_EVEN_POST}), and keep feeding it fresh ads with [how to test Meta ad creatives](${CREATIVE_TEST_POST}).`,
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Why are my Meta ads getting clicks but no sales?",
+            a: "Your Meta ads are likely getting clicks but no sales because something after the click is stopping people. Common causes are broken purchase tracking, low-quality clicks, a landing page that doesn't match the ad, a slow mobile page, unclear pricing or shipping costs, and a complicated checkout. Check tracking first.",
+          },
+          {
+            q: "How do I check if my Meta Pixel is tracking purchases?",
+            a: "Check your Meta Pixel by placing a test order and confirming the Purchase event appears in Events Manager with the correct value. Then compare your store's orders with the purchases Meta reports for the same period. If your store shows sales that Meta doesn't, your tracking needs fixing, ideally with Conversions API as well.",
+          },
+          {
+            q: "What is a good conversion rate for Meta Ads traffic?",
+            a: "There is no single good conversion rate for Meta Ads traffic, because it depends on your product, price and audience. Instead of chasing a benchmark, compare each funnel step with your own history, and find the step with the biggest drop. That step is where improvements will have the most impact.",
+          },
+          {
+            q: "Should I change my ads if I'm getting clicks but no sales?",
+            a: "Not first. If people are clicking, your ads are already doing the job of getting attention. Check tracking, landing page, offer, trust and checkout before changing creatives. Only change the ads if they promise something the page doesn't deliver, or if they attract the wrong people.",
+          },
+          {
+            q: "Why do people add to cart but not buy?",
+            a: "People usually add to cart but don't buy because of a surprise or friction at checkout. Common causes include shipping costs shown too late, missing payment options such as UPI or cash on delivery, forced account creation, too many form fields, or not enough trust in a brand they don't know yet.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Want a second pair of eyes on your funnel?" },
+      "We check the full funnel, not just the ads, in every account review.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will find where your Meta traffic is leaking, from click to checkout, and show you what to fix first.`,
+    ],
+  },
   {
     slug: "meta-ads-retention-campaign",
     title: "Meta Ads Retention Campaigns: How to Get More Repeat Purchases",
@@ -656,7 +896,7 @@ export const blogPosts: BlogPost[] = [
           "**Keep the rest of the ad similar** when you want to learn about the hook itself. Change the first line or first 3 seconds, and keep the body, offer and CTA close.",
           "**Launch them in a new ad set.** Put each week's batch of creatives in its own ad set, so new hooks don't disrupt your current winners.",
           "**Give them a fair test.** Set a minimum spend of about 1× your target Cost Per Result for 7 days, then remove it and let Meta decide.",
-          "**Judge on results, not just attention.** Hook rate and CTR tell you if the hook stops the scroll. Cost per result and ROAS tell you if it sells.",
+          `**Judge on results, not just attention.** Hook rate and CTR tell you if the hook stops the scroll. Cost per result and ROAS tell you if it sells. If you get [clicks but no sales](${CLICKS_NO_SALES_POST}), check the funnel before you blame the hook.`,
           `**Reuse the winners.** A winning hook can refresh a [tired ad](${FATIGUE_POST}). Try it on top of a different video, offer or format.`,
         ],
       },
@@ -2723,7 +2963,7 @@ export const blogPosts: BlogPost[] = [
           "**Consolidate your structure.** Fewer campaigns chasing the same audience means less internal competition. We now run just two: a Prospecting CBO and a Retention campaign.",
           "**Ship distinct concepts every week.** Treat creative like a production line. New angles, new hooks, new formats, not just new colours.",
           "**Give new creatives a fair test.** Use a temporary minimum spend so new ads get enough delivery to prove themselves, then let Meta decide.",
-          "**Clean up your tracking.** Andromeda can only learn from the signals you send. Check that your Pixel and Conversions API are passing purchase or lead events correctly.",
+          `**Clean up your tracking.** Andromeda can only learn from the signals you send. Check that your Pixel and Conversions API are passing purchase or lead events correctly. Our [funnel checklist for clicks but no sales](${CLICKS_NO_SALES_POST}) covers the tracking checks.`,
         ],
       },
       `Want the full setup, with budgets and rules? Read our step-by-step guide to the [best Meta Ad structure after the Andromeda update](${STRUCTURE_POST}).`,
