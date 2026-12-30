@@ -62,9 +62,232 @@ const HOOKS_POST = "/blog/meta-ad-hook-examples-d2c";
 const BREAK_EVEN_POST = "/blog/break-even-roas";
 const RETENTION_POST = "/blog/meta-ads-retention-campaign";
 const CLICKS_NO_SALES_POST = "/blog/meta-ads-clicks-no-sales";
+const LEAD_QUALITY_POST = "/blog/improve-lead-quality-meta-lead-ads";
 const CALCULATOR_URL = "/ecommerce-calculator";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "improve-lead-quality-meta-lead-ads",
+    title: "How to Improve Lead Quality from Meta Lead Ads",
+    metaTitle: "How to Improve Lead Quality from Meta Lead Ads (10% to 50%)",
+    metaDescription:
+      "Getting junk leads from Meta lead ads? Learn 7 fixes for lead quality, from form settings to CRM, and how one client hit 50% qualified leads.",
+    excerpt:
+      "If your sales team keeps calling Meta leads who don't pick up or were never going to buy, cheap leads may be your most expensive ones. Here are 7 fixes for better leads, and how one client went from 10% to 50% qualified.",
+    date: "2026-12-30",
+    author: "Kunal Mandal",
+    authorRole: "Co-founder, Acquirely",
+    authorBio: KUNAL_BIO,
+    authorUrl: "https://www.linkedin.com/in/kunal-meta-ads",
+    authorImage: "/ecommerce/img/kunal-mandal.jpg",
+    coverImage: "/blog/improve-lead-quality-meta-lead-ads.webp",
+    image: {
+      src: "/blog/improve-lead-quality-meta-lead-ads.webp",
+      alt: "How to improve lead quality from Meta lead ads",
+      title: "How to Improve Lead Quality from Meta Lead Ads",
+      description: "7 fixes for better leads from Meta lead ads, from form settings and ad copy to CRM feedback and fast follow-up.",
+      width: 1200,
+      height: 628,
+    },
+    content: [
+      "If your sales team keeps calling Meta leads who don't pick up, don't remember filling the form or were never going to buy, keep reading, because cheap leads are often the most expensive ones.",
+      {
+        type: "callout",
+        text: "**Quick answer:** To **improve lead quality from Meta lead ads**, add a little friction in the right places. Use a **Higher intent** form, ask one or two qualifying questions, and make the ad clear about who it is for. Then send lead outcomes from your CRM back to Meta and optimise for **conversion leads**, not just form fills. Call new leads fast.",
+      },
+      "**The proof that it's fixable:** for one Acquirely client, we raised the **qualified lead rate from 10% to 50%**. Five times more of their leads became worth a sales call.",
+      "In this guide, you will learn:",
+      {
+        type: "ul",
+        items: [
+          "Why Meta lead ads often bring low-quality leads",
+          "How to define a \"qualified lead\" for your business",
+          "The form settings, questions and ad copy that filter out junk leads",
+          "How to teach Meta which leads actually turn into customers",
+          "How to measure lead quality properly",
+        ],
+      },
+      "This is part of how we run [lead generation at Acquirely](/lead-gen), for B2B and B2C brands in education, [EdTech](/edtech), fintech, real estate and healthcare.",
+      { type: "toc" },
+
+      { type: "h2", text: "Why Meta lead ads bring low-quality leads" },
+      "Meta lead ads make it very easy to submit a form. That is their strength, and their biggest weakness.",
+      {
+        type: "ul",
+        items: [
+          "**Autofill does the work.** Meta fills in names, emails and phone numbers automatically, so people can submit in two taps without really thinking.",
+          "**Meta optimises for what you ask for.** If your goal is \"leads\", Meta finds people who fill in forms, not people who buy.",
+          "**The ad doesn't filter.** A vague ad like \"Get a free consultation\" attracts everyone, including people who will never qualify.",
+          "**Slow follow-up.** A lead who filled in a form an hour ago may have already forgotten about you, or spoken to a competitor.",
+        ],
+      },
+      "The result: low cost per lead in Ads Manager, but a sales team chasing people who were never real prospects.",
+
+      { type: "h2", text: "First, define what a \"qualified lead\" means for you" },
+      "You can't improve lead quality if nobody agrees what quality means. Sit down with the sales team and write it down.",
+      {
+        type: "table",
+        head: ["Criteria", "Example: an EdTech company selling to schools", "Example: a home loan provider"],
+        rows: [
+          ["Right person", "School principal, owner or academic head", "Salaried applicant in the right income range"],
+          ["Right need", "Looking for a solution this academic year", "Planning to buy a home in the next 6 months"],
+          ["Reachable", "Answers the phone and confirms interest", "Picks up and confirms details"],
+          ["Next step", "Books a demo", "Submits documents"],
+        ],
+      },
+      "Then track one simple number: **qualified lead rate = qualified leads ÷ total leads**. This is the number that went from 10% to 50% for our client.",
+
+      { type: "h2", text: "How to improve lead quality: 7 fixes" },
+      { type: "h3", text: "Fix 1: Use the Higher intent form type" },
+      "Meta's instant forms come in three types: **More volume** (the default), **Higher intent** and **Rich creative**.",
+      "Higher intent adds a **review screen**, where people check their details before they submit. That one extra step filters out many accidental and careless submissions.",
+      "One thing to know: Higher intent forms only show on Facebook and Instagram feeds on mobile, not desktop.",
+      { type: "h3", text: "Fix 2: Ask one or two qualifying questions" },
+      "Add questions that only a real prospect can answer well. Keep it to one or two, so you don't lose good leads too.",
+      {
+        type: "table",
+        head: ["Type of business", "Example qualifying question"],
+        rows: [
+          ["EdTech for schools", "\"What is your role at the school?\" (multiple choice)"],
+          ["Real estate", "\"When are you planning to buy?\" (Within 3 months / 3 to 6 months / Just exploring)"],
+          ["Fintech or loans", "\"What is your monthly income range?\" (multiple choice)"],
+          ["Healthcare", "\"Which treatment are you interested in?\" (multiple choice)"],
+          ["B2B services", "\"What is your monthly marketing budget?\" (ranges)"],
+        ],
+      },
+      "Use **multiple-choice answers** where you can. They are faster to answer, and you can use the answers to route or score leads.",
+      { type: "h3", text: "Fix 3: Use short-answer questions for intent" },
+      "A short-answer question, such as \"What's the main challenge you want help with?\", takes a little effort. People who bother to answer are usually more serious. Use it on high-value offers only, because it does reduce volume.",
+      { type: "h3", text: "Fix 4: Make the ad say who it's for, and who it isn't for" },
+      "Your ad copy is your first filter. Be specific:",
+      {
+        type: "ul",
+        items: [
+          "❌ \"Get a free consultation today!\"",
+          "✅ \"For school principals planning a new curriculum for next academic year. Book a 20-minute walkthrough.\"",
+        ],
+      },
+      "Naming the right person, a price point or a requirement in the ad stops many of the wrong people from clicking at all.",
+      { type: "h3", text: "Fix 5: Set expectations on the form" },
+      "On the form's intro and thank-you screens, say clearly what happens next: \"Our team will call you within 30 minutes from a +91 number.\" People who know a call is coming are more likely to answer it.",
+      { type: "h3", text: "Fix 6: Teach Meta which leads actually convert" },
+      "This is the most powerful fix, and the one most advertisers skip.",
+      "By default, Meta optimises for **form submissions**. It has no idea which of those leads your sales team qualified, and which were junk. So it keeps finding more people like your average lead, good and bad.",
+      "The fix is to **send lead outcomes from your CRM back to Meta** using the **Conversions API for CRM**, and then switch your campaign to the **Conversion Leads** performance goal. Meta then optimises for people likely to reach the stage you care about, not just anyone who fills in a form.",
+      "How to set it up:",
+      {
+        type: "ol",
+        items: [
+          "**Map your sales stages** in your CRM, for example: New lead → Contacted → Qualified → Demo booked → Customer.",
+          "**Choose the stage to optimise for.** Pick one that predicts revenue, and that most leads reach fairly quickly after submitting, usually within a few weeks. \"Qualified\" or \"Demo booked\" often works well.",
+          "**Connect your CRM to Meta** through the Conversions API, directly or through an integration tool.",
+          "**Update lead stages consistently.** The sales team must mark leads correctly in the CRM, or Meta learns from bad data.",
+          "**Switch the performance goal** to Conversion Leads once enough stage events are flowing back.",
+        ],
+      },
+      "Note that the Conversion Leads goal currently works with **instant forms** (lead ads), not with forms on your own website.",
+      "Depending on your account, Meta may also offer extra quality features in the form settings, such as turning off autofill or adding SMS verification for phone numbers. Test them on campaigns where junk leads are a big problem.",
+      { type: "h3", text: "Fix 7: Call new leads fast" },
+      "Lead quality isn't only about who fills in the form. It's also about how quickly you reach them.",
+      {
+        type: "ul",
+        items: [
+          "**Send leads straight to your CRM** or sales team, not into a spreadsheet someone checks once a day",
+          "**Call or WhatsApp within minutes**, while the person still remembers your ad",
+          "**Use an instant auto-reply**, such as an SMS or WhatsApp message confirming you'll call shortly",
+          "**Track contact rate**: the share of leads your team actually speaks to",
+        ],
+      },
+      "A good lead who is called the next day can easily look like a bad lead in your CRM.",
+
+      { type: "h2", text: "Case study: from 10% to 50% qualified leads" },
+      {
+        type: "table",
+        head: ["", "Before", "After"],
+        rows: [
+          ["Qualified lead rate", "10%", "50%"],
+          ["Qualified leads per 100 leads", "10", "50"],
+          ["Cost per qualified lead", "₹1,500", "₹300"],
+        ],
+      },
+      "**The client:** RSA Aviation, a pilot training academy in Mumbai.",
+      "**The problem:** pilot training is a high-ticket decision, and most leads were students who couldn't fund it. The sales team was flooded with calls that went nowhere.",
+      "**What we changed:** we moved lead capture from WhatsApp to a website form, so the extra step filtered out casual enquiries. We also rebuilt targeting around who can actually enrol, with income-screened audiences and Grade 9 and 10 students excluded. The form was on their website, not a Meta instant form, but the principle is the same: the right friction filters out the wrong people.",
+      "**The result:** the qualified lead rate rose from 10% to 50%, while cost per lead stayed around ₹150. You can see this and other client results on our [lead generation page](/lead-gen).",
+
+      { type: "h2", text: "Why a higher cost per lead can be a good thing" },
+      "When you add friction, your **cost per lead usually goes up**. That scares many advertisers into undoing the changes. Look at **cost per qualified lead** instead.",
+      "An illustration with round numbers, using the same ₹2,00,000 budget:",
+      {
+        type: "table",
+        head: ["", "Before (easy form)", "After (quality setup)"],
+        rows: [
+          ["Leads", "1,000", "500"],
+          ["Cost per lead", "₹200", "₹400"],
+          ["Qualified lead rate", "10%", "50%"],
+          ["Qualified leads", "100", "250"],
+          ["Cost per qualified lead", "₹2,000", "₹800"],
+        ],
+      },
+      "The cost per lead doubled, but the cost per qualified lead fell by 60%, and the sales team had 150 more good conversations from the same budget.",
+
+      { type: "h2", text: "How to measure lead quality" },
+      "Track these every week, together:",
+      {
+        type: "ul",
+        items: [
+          "**Qualified lead rate:** qualified leads ÷ total leads",
+          "**Cost per qualified lead:** ad spend ÷ qualified leads",
+          "**Contact rate:** the share of leads your team actually speaks to",
+          "**Lead-to-customer rate:** the share of leads that become paying customers",
+        ],
+      },
+      "Ads Manager shows cost per lead. Only your CRM shows the rest, which is why the CRM connection matters so much.",
+
+      { type: "h2", text: "5 mistakes that keep lead quality low" },
+      {
+        type: "ol",
+        items: [
+          "**Judging campaigns on cost per lead alone.** The cheapest leads are often the worst.",
+          "**Asking too many questions.** One or two good qualifying questions beat a long form that scares off real prospects too.",
+          "**Using vague ad copy.** If the ad speaks to everyone, the form will be filled by everyone.",
+          "**Leaving the CRM disconnected.** Meta can't find more good leads if it never learns which leads were good.",
+          "**Following up slowly.** A great lead called a day later can look like a junk lead.",
+        ],
+      },
+
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "Why are my Meta lead ads giving bad leads?",
+            a: "Meta lead ads often give bad leads because the forms are very easy to submit, autofill does most of the work, and Meta optimises for form fills rather than real prospects. Vague ad copy and slow follow-up make it worse. Adding the right friction and connecting your CRM usually improves quality.",
+          },
+          {
+            q: "What is the Higher intent form on Meta?",
+            a: "The Higher intent form is a Meta instant form type that adds a review screen before people submit. They have to check their details first, which filters out many accidental or careless submissions. It usually lowers lead volume slightly but improves quality. It shows only on Facebook and Instagram feeds on mobile.",
+          },
+          {
+            q: "What is the Conversion Leads performance goal?",
+            a: "Conversion Leads is a Meta performance goal for lead ads that optimises for leads likely to reach a later sales stage, such as qualified or demo booked, instead of just form submissions. To use it, you connect your CRM to Meta with the Conversions API for CRM, so Meta learns which leads actually convert.",
+          },
+          {
+            q: "How many questions should a Meta lead form have?",
+            a: "Most Meta lead forms work best with contact details plus one or two qualifying questions. Use multiple-choice answers where possible, because they are quick to answer and easy to score. Add a short-answer question only for high-value offers, since it filters harder but also reduces lead volume.",
+          },
+          {
+            q: "Is a higher cost per lead bad?",
+            a: "Not always. A higher cost per lead can be a good sign if more of those leads are qualified. Judge campaigns on cost per qualified lead instead. For example, paying twice as much per lead is worthwhile if five times as many leads turn out to be real prospects.",
+          },
+        ],
+      },
+
+      { type: "h2", text: "Tired of chasing junk leads?" },
+      "We help B2B and B2C lead-gen brands fix lead quality, from the ad and form to the CRM connection.",
+      `[Book a Growth Diagnosis Call with Acquirely](${BOOKING_URL}). We will review your lead ads, forms and follow-up process, and show you where lead quality is being lost.`,
+    ],
+  },
   {
     slug: "meta-ads-clicks-no-sales",
     title: "Why Your Meta Ads Get Clicks but No Sales: A Funnel Checklist",
@@ -1687,7 +1910,7 @@ export const blogPosts: BlogPost[] = [
       "Then, for each weekday, add up the total spend and total revenue across all 90 days.",
       { type: "h3", text: "Step 3: Calculate ROAS for each weekday" },
       "For each weekday, divide **total revenue by total spend**. Don't average the daily ROAS figures, because one tiny-spend day with a lucky sale can distort the average.",
-      "For lead-gen accounts, use cost per lead instead: total spend divided by total leads.",
+      `For lead-gen accounts, use cost per lead instead: total spend divided by total leads. If many of those leads are junk, [improve lead quality](${LEAD_QUALITY_POST}) first.`,
       { type: "h3", text: "Step 4: Check that the pattern is consistent" },
       "A strong total can still come from one or two unusual days, such as a sale or a holiday. So for each weekday, count how many of the 13 weeks it beat or missed that week's average.",
       "A day that came in below average in most weeks is a genuine weak day. A day that was only weak because of one bad week is not.",

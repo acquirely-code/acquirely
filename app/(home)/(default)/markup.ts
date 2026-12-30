@@ -398,6 +398,7 @@ ${siteNav(true, true, CTA)}
         <div><p class="hm-sub">B2B · reach decision-makers</p>${chips(["Education Publishers", "EdTech for Schools", "Industrial &amp; Safety Supplies", "Wholesale Fashion"], ["B2B SaaS &amp; Services"])}</div>
         <div><p class="hm-sub">B2C · high-intent consumers</p>${chips(["Admissions &amp; Courses", "Fintech &amp; Financial Services", "Real Estate", "Healthcare &amp; Clinics", "Home Services"], ["Interiors &amp; Architects", "Coaching &amp; Consulting"])}</div>
         <a class="btn line" href="/lead-gen">Explore lead generation →</a>
+        <p style="font-size:14px">Getting junk leads? <a href="/blog/improve-lead-quality-meta-lead-ads" style="color:var(--blue);text-decoration:underline">How to improve lead quality from Meta lead ads</a></p>
       </div>
     </div>
   </div>

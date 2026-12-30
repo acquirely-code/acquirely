@@ -279,7 +279,7 @@ export default function EdTechLanding() {
       </section>
 
       <section className={styles.faqSection}>
-        <div className={`${styles.wrap} ${styles.faqWrap}`}><div className={`${styles.sectionHead} ${styles.center}`}><span className={styles.eyebrow}>Questions</span><h2>Quick answers.</h2></div><div className={styles.faqList}>{faqs.map((faq) => <details key={faq.question}><summary>{faq.question}<span>+</span></summary><p>{faq.answer}</p></details>)}</div></div>
+        <div className={`${styles.wrap} ${styles.faqWrap}`}><div className={`${styles.sectionHead} ${styles.center}`}><span className={styles.eyebrow}>Questions</span><h2>Quick answers.</h2><p>Chasing junk leads today? Read <a href="/blog/improve-lead-quality-meta-lead-ads" style={{ color: "var(--blue)", textDecoration: "underline" }}>how to improve lead quality from Meta lead ads</a>.</p></div><div className={styles.faqList}>{faqs.map((faq) => <details key={faq.question}><summary>{faq.question}<span>+</span></summary><p>{faq.answer}</p></details>)}</div></div>
       </section>
 
       <section className={styles.applySection} id="book"><div className={`${styles.wrap} ${styles.applyPanel}`}><span className={styles.eyebrow}>Let&apos;s talk</span><h2>Get in front of the people who sign off.</h2><p>A short call to see how you reach schools today and how to get decision-makers booking meetings with you.</p><a className={styles.primaryButton} href={bookingUrl}>Book an Appointment <ArrowRight aria-hidden="true" /></a><div className={styles.chips}><span>✓ No lock-in</span><span>✓ Qualified-meeting floor guarantee</span><span>✓ Full transparency</span></div></div></section>
