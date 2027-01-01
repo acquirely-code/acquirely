@@ -736,7 +736,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "break-even-roas",
     title: "What Is Break-Even ROAS? (With Examples)",
-    metaTitle: "What Is Break-Even ROAS? Formula and Examples (2026)",
+    metaTitle: "What Is Break-Even ROAS? Formula and Examples (2027)",
     metaDescription:
       "Learn what break-even ROAS is, how to calculate it with a simple formula, and see worked examples, including GST and COD adjustments for India.",
     excerpt:
@@ -996,7 +996,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "meta-ad-hook-examples-d2c",
     title: "25+ Meta Ad Hook Examples for D2C Brands",
-    metaTitle: "25+ Meta Ad Hook Examples for D2C Brands (2026)",
+    metaTitle: "25+ Meta Ad Hook Examples for D2C Brands (2027)",
     metaDescription:
       "Ready-to-use Meta ad hooks for D2C brands: 30 templates with examples for skincare, fashion, food and home, plus how to test them on Meta.",
     excerpt:
@@ -1593,7 +1593,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-test-meta-ad-creatives",
     title: "How to Test Meta Ad Creatives in 7 Easy Steps",
-    metaTitle: "How to Test Meta Ad Creatives in 7 Easy Steps (2026)",
+    metaTitle: "How to Test Meta Ad Creatives in 7 Easy Steps (2027)",
     metaDescription:
       "Learn how to test Meta ad creatives with a weekly Pack system: build distinct ads, launch them in a new ad set, and give each a fair 7-day test.",
     excerpt:
@@ -2476,7 +2476,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "abo-vs-cbo-meta-ads",
     title: "ABO vs CBO on Meta Ads: What's the Difference?",
-    metaTitle: "ABO vs CBO on Meta Ads: What's the Difference? (2026)",
+    metaTitle: "ABO vs CBO on Meta Ads: What's the Difference? (2027)",
     metaDescription:
       "ABO or CBO on Meta Ads? See how each budget option works, the pros and cons, when to use which, and how we test and scale inside one CBO campaign.",
     excerpt:
@@ -2859,8 +2859,8 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "broad-targeting-vs-interest-targeting-meta",
-    title: "Broad Targeting vs Interest Targeting on Meta: Which Wins in 2026?",
-    metaTitle: "Broad vs Interest Targeting on Meta: Which Is Best in 2026?",
+    title: "Broad Targeting vs Interest Targeting on Meta: Which Wins in 2027?",
+    metaTitle: "Broad vs Interest Targeting on Meta: Which Is Best in 2027?",
     metaDescription:
       "Broad or interest targeting on Meta? Compare both side by side, see what changed in 2026, and learn which one fits your brand, from 20+ ad accounts.",
     excerpt:
@@ -2875,14 +2875,14 @@ export const blogPosts: BlogPost[] = [
     image: {
       src: "/blog/broad-targeting-vs-interest-targeting-meta.webp",
       alt: "Broad targeting vs interest targeting on Meta Ads comparison",
-      title: "Broad Targeting vs Interest Targeting on Meta: Which Is Best in 2026?",
+      title: "Broad Targeting vs Interest Targeting on Meta: Which Is Best in 2027?",
       description:
         "Broad targeting vs interest targeting on Meta Ads: who picks the audience, what changed in 2026, and which one fits your brand.",
       width: 1200,
       height: 628,
     },
     content: [
-      "Read this before you build your next ad set, because choosing the wrong targeting in 2026 can quietly cap your results no matter how good your ads are.",
+      "Read this before you build your next ad set, because choosing the wrong targeting in 2027 can quietly cap your results no matter how good your ads are.",
       {
         type: "callout",
         text: "**Quick answer:** The main difference between **broad targeting** and **interest targeting** on Meta is who chooses the audience. With broad targeting, you set only the basics, like location and age, and Meta's AI finds buyers through your creative. With interest targeting, you pick interests yourself, which Meta now mostly treats as suggestions, not strict filters.",
@@ -2930,7 +2930,7 @@ export const blogPosts: BlogPost[] = [
         rows: [
           ["Who picks the audience", "Meta's AI, guided by your creative", "You, through chosen interests"],
           ["Audience size", "Very large", "Smaller, but Meta may expand it"],
-          ["How Meta treats your inputs", "Basic hard controls only", "Mostly as suggestions in 2026"],
+          ["How Meta treats your inputs", "Basic hard controls only", "Mostly as suggestions in 2027"],
           ["Works best with", "Strong, varied creative and good conversion data", "New accounts with little data, very niche offers"],
           ["Setup effort", "Low: one broad ad set", "High: many ad sets, many interest stacks"],
           ["Risk of audience overlap", "Low", "High when ad sets share similar interests"],
@@ -2939,7 +2939,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
 
-      { type: "h2", text: "Why broad targeting usually wins in 2026" },
+      { type: "h2", text: "Why broad targeting usually wins in 2027" },
 
       { type: "h3", text: "1. Your creative is now the targeting" },
       'After the Andromeda update, Meta reads what is inside your ad and works out who it suits. A video about busy mums meal-prepping already tells Meta who to show it to. Adding a "cooking" interest on top mostly narrows where it is allowed to look.',
@@ -3002,11 +3002,11 @@ export const blogPosts: BlogPost[] = [
         items: [
           {
             q: "Is broad targeting better than interest targeting on Meta?",
-            a: "For most brands in 2026, broad targeting is better than interest targeting on Meta. Meta's AI now finds buyers mainly through your creative, and treats interests mostly as suggestions anyway. Across the 20+ accounts we manage, broad setups with strong, varied creative have outperformed interest-based ones after the Andromeda update.",
+            a: "For most brands in 2027, broad targeting is better than interest targeting on Meta. Meta's AI now finds buyers mainly through your creative, and treats interests mostly as suggestions anyway. Across the 20+ accounts we manage, broad setups with strong, varied creative have outperformed interest-based ones after the Andromeda update.",
           },
           {
-            q: "Does interest targeting still work on Meta in 2026?",
-            a: "Interest targeting still exists on Meta in 2026, but it works far less reliably. Many interests were merged or removed, interest exclusions are gone, and Meta mostly treats your selections as suggestions. It can still help brand-new accounts or very niche offers get a starting point before switching to broad.",
+            q: "Does interest targeting still work on Meta in 2027?",
+            a: "Interest targeting still exists on Meta in 2027, but it works far less reliably. Many interests were merged or removed, interest exclusions are gone, and Meta mostly treats your selections as suggestions. It can still help brand-new accounts or very niche offers get a starting point before switching to broad.",
           },
           {
             q: "What is Advantage+ audience?",
@@ -3031,7 +3031,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "meta-andromeda-update-explained",
     title: "Meta Andromeda Update Explained: What Changed for Advertisers",
-    metaTitle: "Meta Andromeda Update Explained: What Changed 2026",
+    metaTitle: "Meta Andromeda Update Explained (2027): What Changed",
     metaDescription:
       "Meta's Andromeda update changed how Facebook and Instagram ads get delivered. Learn what it is, what changed for advertisers, and real examples.",
     excerpt:
@@ -3237,7 +3237,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "best-meta-ad-structure-after-andromeda-update",
-    title: "Best Meta Ad Structure After Andromeda: The A3 Flywheel (2026)",
+    title: "Best Meta Ad Structure After Andromeda: The A3 Flywheel (2027)",
     metaTitle: "Best Meta Ad Structure After Andromeda Update",
     metaDescription:
       "Interest targeting stopped working after Andromeda. See the Meta Ads structure we now run across 20+ accounts, from creative Packs to day-of-week budgets.",
@@ -3547,7 +3547,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "meta-ai-ad-tools-conversational-ads",
     title: "How Meta's New AI Ad Tools Are Rewriting the Playbook",
-    metaTitle: "Meta AI Ad Tools 2026: From Static to Conversational Ads",
+    metaTitle: "Meta AI Ad Tools 2027: From Static to Conversational Ads",
     metaDescription:
       "Meta's new AI tools turn static ads into conversations. See what's live, what's still testing, and how D2C brands should adapt their Meta Ads playbook.",
     excerpt:
@@ -3562,7 +3562,7 @@ export const blogPosts: BlogPost[] = [
     image: {
       src: "/blog/meta-ai-ad-tools-conversational-ads.webp",
       alt: "Meta AI ad tools turning a static ad into a WhatsApp conversation",
-      title: "Meta AI Ad Tools 2026: From Static to Conversational Ads",
+      title: "Meta AI Ad Tools 2027: From Static to Conversational Ads",
       description:
         "A static shoe ad on Facebook becomes a chat where Meta's AI answers colour, size and price questions and recommends products.",
       width: 1200,
@@ -3684,7 +3684,7 @@ export const blogPosts: BlogPost[] = [
 
       { type: "h2", text: "Where AI still needs a human" },
       "Meta's AI can execute faster than any media buyer. It cannot decide your positioning, invent a better offer or tell you the truth about incrementality, because Meta still grades its own homework.",
-      "The winning setup for 2026 is AI for execution and humans for strategy, creative direction and independent measurement. Channel choice still depends on your order value and catalog, not on which platform has the shinier AI.",
+      "The winning setup for 2027 is AI for execution and humans for strategy, creative direction and independent measurement. Channel choice still depends on your order value and catalog, not on which platform has the shinier AI.",
 
       { type: "h2", text: "Frequently asked questions" },
       {
