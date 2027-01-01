@@ -3596,7 +3596,7 @@ export const blogPosts: BlogPost[] = [
           ["Catalog product video", "Converts catalog product images into product videos at scale", "Beta, eligible advertisers"],
           ["Meta Business Agent", "AI sales and support agent in WhatsApp, Messenger and Instagram DMs", "Available globally"],
           ["Customer Lifecycle Strategy", "Recommends excluding existing customers from acquisition campaigns", "Available to all advertisers"],
-          ["AI audience discovery", "Lets you describe your ideal customer in plain language", "Due by end of 2026"],
+          ["AI audience discovery", "Lets you describe your ideal customer in plain language", "Announced for end of 2026; check Detailed Targeting in your Ads Manager"],
           ["In-chat checkout", "Purchase inside Business Agent and Meta AI (Shopify, PayPal, Stripe, Adyen)", "Testing"],
         ],
       },
@@ -3634,7 +3634,7 @@ export const blogPosts: BlogPost[] = [
       "Click-to-message ads send shoppers straight into this agent. Meta is also testing direct checkout inside Business Agent on Messenger with Shopify, so discovery, consultation and purchase can happen in one thread. Larger businesses will pay based on usage, through WhatsApp Business Premium tiers and token-based pricing.",
 
       { type: "h2", text: "4. Targeting becomes a conversation too" },
-      "By the end of 2026, AI audience discovery will let you describe your ideal customer in plain language and get matching audiences in seconds. Customer Lifecycle Strategy, already live, recommends keeping existing buyers out of your acquisition budget.",
+      "AI audience discovery is built to let you describe your ideal customer in plain language and get matching audiences in seconds. Meta said it would reach Detailed Targeting by the end of 2026, so check your Ads Manager to see if you have it. Customer Lifecycle Strategy, already live, recommends keeping existing buyers out of your acquisition budget.",
       "Two quieter changes matter more. Since December 16, 2025, Meta has used people's conversations with Meta AI to personalise the ads they see. And from October 28, 2026, Meta turns product browsing on by default for existing ads unless you opt out.",
       "The takeaway: interest targeting matters less every quarter. Your creative is now your targeting.",
 
